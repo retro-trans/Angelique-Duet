@@ -1,0 +1,920 @@
+159:05bb7	1	Girls cry all the time and get mad over nothin'. They're a real pain. So I end up bein' harsh with 'em.	Girls cry all the time and get mad over nothing. They're a real pain. So I end up being harsh with 'em.	script-wide: Zephel uses full -ing forms
+159:05d76	1	It kinda threw me off. And I guess that's why... {143:500}{64:F3}Well... {143:750}{64:F4}Why I ended up wantin' to protect you...	It kinda threw me off. And I guess that's why... {143:500}{64:F3}Well... {143:750}{64:F4}Why I ended up wanting to protect you...	script-wide: Zephel uses full -ing forms
+159:06006	1	And after that, bit by bit, I started seein' you differently.	And after that, bit by bit, I started seeing you differently.	script-wide: Zephel uses full -ing forms
+159:06045	1	Then after a while, I noticed somethin'. Your smile's, uh... {143:500}{64:F4}It's beautiful...	Then after a while, I noticed something. Your smile's, uh... {143:500}{64:F4}It's beautiful...	script-wide: Zephel uses full -ing forms
+161:00514	1	"I figured I should've known better than to do somethin' that ain't like me. But hey, I've got it, so you can have it.	"I figured I should've known better than to do something that ain't like me. But hey, I've got it, so you can have it.	script-wide: Zephel uses full -ing forms
+161:00ed3	1	"So, uh, how do I put this... You went and gave me somethin', so... Yeah, anyway, I'll use it and take care of it."	"So, uh, how do I put this... You went and gave me something, so... Yeah, anyway, I'll use it and take care of it."	script-wide: Zephel uses full -ing forms
+161:05b51	1	But, well, I figured I wouldn't mind goin' somewhere with you again."	But, well, I figured I wouldn't mind going somewhere with you again."	script-wide: Zephel uses full -ing forms
+161:06029	2	And I guess I wouldn't mind goin' out somewhere again."	And I guess I wouldn't mind going out somewhere again."	script-wide: Zephel uses full -ing forms
+161:06c6a	1	"That stuff you made was pretty good. Good enough that I wouldn't mind eatin' it again.	"That stuff you made was pretty good. Good enough that I wouldn't mind eating it again.	script-wide: Zephel uses full -ing forms
+161:06cc7	1	And, y'know, you didn't have to bother writin' me a letter.{143:500}{64:F1} Well, guess we'll go somewhere again."	And, y'know, you didn't have to bother writing me a letter.{143:500}{64:F1} Well, guess we'll go somewhere again."	script-wide: Zephel uses full -ing forms
+164:01355	1	You want somethin' from me, right?/I have a favor to ask.../Hello!	You want something from me, right?/I have a favor to ask.../Hello!	script-wide: Zephel uses full -ing forms
+164:01759	1	I already heard your request. You're askin' anyway?	I already heard your request. You're asking anyway?	script-wide: Zephel uses full -ing forms
+164:02282	4	Doin' that takes 1 point of your power, y'know.	Doing that takes 1 point of your power, y'know.	script-wide: Zephel uses full -ing forms
+164:028a4	4	Yeah? Droppin' it, huh.	Yeah? Dropping it, huh.	script-wide: Zephel uses full -ing forms
+164:04544	1	What, you're ditchin'/your request?/I'll drop it/I'm not dropping it	What, you're ditching/your request?/I'll drop it/I'm not dropping it	script-wide: Zephel uses full -ing forms
+166:00ea2	2	...Actually, I'm waiting for {30}. She's takin' forever.	...Actually, I'm waiting for {30}. She's taking forever.	script-wide: Zephel uses full -ing forms
+166:01156	2	What, you want somethin'? {30} still hasn't shown up. She's so damn slow, jeez.	What, you want something? {30} still hasn't shown up. She's so damn slow, jeez.	script-wide: Zephel uses full -ing forms
+166:0258d	2	'Kay, let's get goin', {29}.	'Kay, let's get going, {29}.	script-wide: Zephel uses full -ing forms
+166:02837	1	You sayin' today's date/is off?/I'm sorry.../No, not at all	You saying today's date/is off?/I'm sorry.../No, not at all	script-wide: Zephel uses full -ing forms
+166:02f51	1	So, where're we goin'?/The Park is fine/I want to go to the Forest Lake!	So, where're we going?/The Park is fine/I want to go to the Forest Lake!	script-wide: Zephel uses full -ing forms
+166:033c8	1	What, somethin' wrong?/I'm sorry!/No, it's nothing	What, something wrong?/I'm sorry!/No, it's nothing	script-wide: Zephel uses full -ing forms
+166:03b23	1	I keep runnin' into you today.	I keep running into you today.	script-wide: Zephel uses full -ing forms
+166:04311	1	Hey, you're still slackin' off?	Hey, you're still slacking off?	script-wide: Zephel uses full -ing forms
+166:04b69	2	You want somethin' from me? Well, that day's no good. It's already taken.	You want something from me? Well, that day's no good. It's already taken.	script-wide: Zephel uses full -ing forms
+166:0533f	2	I'll be waitin' here in the Park. Don't you forget.	I'll be waiting here in the Park. Don't you forget.	script-wide: Zephel uses full -ing forms
+166:055b3	2	I'll come all the way to your room. You'd better be there waitin'.	I'll come all the way to your room. You'd better be there waiting.	script-wide: Zephel uses full -ing forms
+166:057fd	2	I'll be waitin' in my office. Don't you forget.	I'll be waiting in my office. Don't you forget.	script-wide: Zephel uses full -ing forms
+166:060cb	1	Oh, it's just you. If you want somethin', come to my office.	Oh, it's just you. If you want something, come to my office.	script-wide: Zephel uses full -ing forms
+166:06621	1	{30}, I'm goin' home for today.	{30}, I'm going home for today.	script-wide: Zephel uses full -ing forms
+166:06995	1	Yikes, {29}. About our date today, it's off. I'm seein' Rosalia today.	Yikes, {29}. About our date today, it's off. I'm seeing Rosalia today.	script-wide: Zephel uses full -ing forms
+166:0819b	1	Never mind that. Right now {29}'s winnin' at nurturing, yeah? Kinda didn't see that comin'.	Never mind that. Right now {29}'s winning at nurturing, yeah? Kinda didn't see that coming.	script-wide: Zephel uses full -ing forms
+166:08744	1	Looks like {29}'s draggin' her feet with the nurturing.	Looks like {29}'s dragging her feet with the nurturing.	script-wide: Zephel uses full -ing forms
+166:08cec	2	Well, of course she is. I'm rootin' for her, y'know. ...{143:750}That's a secret, though.	Well, of course she is. I'm rooting for her, y'know. ...{143:750}That's a secret, though.	script-wide: Zephel uses full -ing forms
+166:09791	2	Quit your yappin'. {143:500}{64:F0}Somethin' like this is nothin' to her. Just you watch.	Quit your yapping. {143:500}{64:F0}Something like this is nothing to her. Just you watch.	script-wide: Zephel uses full -ing forms
+166:09d16	1	Quit beatin' around the bush. You're sayin' {30}'s winnin', right? 'Course she is.	Quit beating around the bush. You're saying {30}'s winning, right? 'Course she is.	script-wide: Zephel uses full -ing forms
+166:0c1bd	1	Shaddup. Don't bug me when I'm nappin'.	Shaddup. Don't bug me when I'm napping.	script-wide: Zephel uses full -ing forms
+166:0c211	2	...{143:750}{163}{64:F0}Hm? Oh, it's just you. You want somethin'?	...{143:750}{163}{64:F0}Hm? Oh, it's just you. You want something?	script-wide: Zephel uses full -ing forms
+166:0c282	1	Can't you tell by lookin'? Quit botherin' me. {143:500}{164}...{143:500}...	Can't you tell by looking? Quit bothering me. {143:500}{164}...{143:500}...	script-wide: Zephel uses full -ing forms
+166:0c2ed	1	...{143:750}{163}{64:F0}Oh, it's you, {29}. I'm takin' a nap.	...{143:750}{163}{64:F0}Oh, it's you, {29}. I'm taking a nap.	script-wide: Zephel uses full -ing forms
+166:0c39a	1	I said, shaddup! You want somethin' or what?	I said, shaddup! You want something or what?	script-wide: Zephel uses full -ing forms
+166:0c3f6	1	...{143:750}{163}{64:F0}I'm nappin'. Quit botherin' me.	...{143:750}{163}{64:F0}I'm napping. Quit bothering me.	script-wide: Zephel uses full -ing forms
+167:10bea	1	Is that so? Well, it's got nothin' much to do with me.	Is that so? Well, it's got nothing much to do with me.	script-wide: Zephel uses full -ing forms
+167:1217e	2	Nothin' to be embarrassed about. You two seriously look good together.	Nothing to be embarrassed about. You two seriously look good together.	script-wide: Zephel uses full -ing forms
+167:14d4d	2	...While we're takin' a breather, I'll tell you some stuff.	...While we're taking a breather, I'll tell you some stuff.	script-wide: Zephel uses full -ing forms
+167:14db0	2	Her Majesty the Queen's always in her palace on the main planet, thinkin' about the whole world there. That's what they say.	Her Majesty the Queen's always in her palace on the main planet, thinking about the whole world there. That's what they say.	script-wide: Zephel uses full -ing forms
+167:14e11	2	You're a Queen Candidate too, so you might become Queen and end up doin' that kinda thing.	You're a Queen Candidate too, so you might become Queen and end up doing that kinda thing.	script-wide: Zephel uses full -ing forms
+167:15145	2	Hey, you were just thinkin' about my height, weren't you?! Jeez, bein' tall isn't everything, y'know!	Hey, you were just thinking about my height, weren't you?! Jeez, being tall isn't everything, y'know!	script-wide: Zephel uses full -ing forms
+167:1623c	1	...Okay, we're goin' now./That all right with you?/Yeah, I guess so.../Just a little longer together...	...Okay, we're going now./That all right with you?/Yeah, I guess so.../Just a little longer together...	script-wide: Zephel uses full -ing forms
+167:167a2	4	...What, you're sayin' you won't go home? Jeez, you're hopeless. Fine, follow me.	...What, you're saying you won't go home? Jeez, you're hopeless. Fine, follow me.	script-wide: Zephel uses full -ing forms
+167:16801	2	What're you doin'? Not comin'?/I'll go!/Today's not so good...	What're you doing? Not coming?/I'll go!/Today's not so good...	script-wide: Zephel uses full -ing forms
+167:17b2d	1	When I look at the water flowin' in this fountain, it kinda makes me think of your heart.	When I look at the water flowing in this fountain, it kinda makes me think of your heart.	script-wide: Zephel uses full -ing forms
+167:17c74	1	...Okay, let's get goin', {29}.	...Okay, let's get going, {29}.	script-wide: Zephel uses full -ing forms
+167:187fa	1	Y'know, seein' you like this, flowers suit you better than I'd have figured.	Y'know, seeing you like this, flowers suit you better than I'd have figured.	script-wide: Zephel uses full -ing forms
+167:1886b	1	What, are you blushin'? It's true. To me, you looked like you were damn near shining.	What, are you blushing? It's true. To me, you looked like you were damn near shining.	script-wide: Zephel uses full -ing forms
+167:188cc	1	Tch, you're so dazzling I can't even look. {143:500}{64:F1}...Let's get goin', {29}, more dazzling than the flowers.	Tch, you're so dazzling I can't even look. {143:500}{64:F1}...Let's get going, {29}, more dazzling than the flowers.	script-wide: Zephel uses full -ing forms
+167:19389	1	Bein' alone with you in the shade of the trees like this, I get kinda embarrassed.	Being alone with you in the shade of the trees like this, I get kinda embarrassed.	script-wide: Zephel uses full -ing forms
+167:19421	1	What, are you blushin'? ...You might be kinda cute when you blush, too.	What, are you blushing? ...You might be kinda cute when you blush, too.	script-wide: Zephel uses full -ing forms
+167:19477	1	...Okay, let's get goin', {29}.	...Okay, let's get going, {29}.	script-wide: Zephel uses full -ing forms
+167:1a06c	2	Dunno why, but I feel like bein' with you a little longer.	Dunno why, but I feel like being with you a little longer.	script-wide: Zephel uses full -ing forms
+167:1af57	2	Well, it was fun. If there's another chance, I wouldn't mind goin' again.	Well, it was fun. If there's another chance, I wouldn't mind going again.	script-wide: Zephel uses full -ing forms
+167:1afa1	2	Okay, I'm goin' home. Later.	Okay, I'm going home. Later.	script-wide: Zephel uses full -ing forms
+167:1b648	2	You're a pretty interestin' person, too. Walkin' in the Park with you again wouldn't be bad.	You're a pretty interesting person, too. Walking in the Park with you again wouldn't be bad.	script-wide: Zephel uses full -ing forms
+168:003e9	3	What, it's just you? If you need somethin', come to my office.	What, it's just you? If you need something, come to my office.	script-wide: Zephel uses full -ing forms
+168:00a09	1	Guess there's no helpin' it. {30}, we're goin' home.	Guess there's no helping it. {30}, we're going home.	script-wide: Zephel uses full -ing forms
+168:01b92	2	What're you doin' in a place like this? {143:500}Not that I care.	What're you doing in a place like this? {143:500}Not that I care.	script-wide: Zephel uses full -ing forms
+168:02066	2	Yeah? You too, huh? I dunno why, but I kinda felt like seein' your face, too.	Yeah? You too, huh? I dunno why, but I kinda felt like seeing your face, too.	script-wide: Zephel uses full -ing forms
+168:024d8	2	I like it here. 'Cause here I can feel what it's like to be free, with nothin' tyin' me down.	I like it here. 'Cause here I can feel what it's like to be free, with nothing tying me down.	script-wide: Zephel uses full -ing forms
+168:02d6d	2	It was kinda buggin' me, y'know. What a waste of worryin'.	It was kinda bugging me, y'know. What a waste of worrying.	script-wide: Zephel uses full -ing forms
+168:03417	1	You're off havin' fun, too, so I'm gonna have fun with {30} today.	You're off having fun, too, so I'm gonna have fun with {30} today.	script-wide: Zephel uses full -ing forms
+168:03ed1	2	Hey, {30}. You're goin' too far.	Hey, {30}. You're going too far.	script-wide: Zephel uses full -ing forms
+168:0450b	2	Hey, that's goin' a bit too far. ...{143:1000}{64:F3}But I guess I'm the one who made you say it, huh.	Hey, that's going a bit too far. ...{143:1000}{64:F3}But I guess I'm the one who made you say it, huh.	script-wide: Zephel uses full -ing forms
+168:0457d	2	Sorry, {29}. I'm goin' home for today.	Sorry, {29}. I'm going home for today.	script-wide: Zephel uses full -ing forms
+168:076d7	1	This is a good spot, huh? ...{143:500}Still, you've got weird taste, comin' to a place like this with me.	This is a good spot, huh? ...{143:500}Still, you've got weird taste, coming to a place like this with me.	script-wide: Zephel uses full -ing forms
+168:07761	1	But, y'know, I like it here a lot. So comin' here with you ain't half bad, I figure.	But, y'know, I like it here a lot. So coming here with you ain't half bad, I figure.	script-wide: Zephel uses full -ing forms
+168:07851	1	Is it 'cause you're so nice? ...{143:750}{64:F4}What am I sayin'? {143:750}{64:F0}This is your fault, y'know.	Is it 'cause you're so nice? ...{143:750}{64:F4}What am I saying? {143:750}{64:F0}This is your fault, y'know.	script-wide: Zephel uses full -ing forms
+168:098f0	1	It's weird callin' you a friend, but I really do think you're a great person, y'know.	It's weird calling you a friend, but I really do think you're a great person, y'know.	script-wide: Zephel uses full -ing forms
+168:0afc4	1	What're you doin'? 'Course it's cold!	What're you doing? 'Course it's cold!	script-wide: Zephel uses full -ing forms
+179:01771	1	Somethin' happen to Rosalia?	Something happen to Rosalia?	script-wide: Zephel uses full -ing forms
+179:0186c	1	What, she's bein' stubborn again?{143:500}{64:F0} Geez, what a pain.	What, she's being stubborn again?{143:500}{64:F0} Geez, what a pain.	script-wide: Zephel uses full -ing forms
+182:00c26	1	"Of course the sky's blue"...{143:750} I just assumed that without even lookin', and never thought about what kinda blue it was.	"Of course the sky's blue"...{143:750} I just assumed that without even looking, and never thought about what kinda blue it was.	script-wide: Zephel uses full -ing forms
+182:01734	1	I kept thinkin' that I had to show it to you. Wanna stay like this a bit longer?	I kept thinking that I had to show it to you. Wanna stay like this a bit longer?	script-wide: Zephel uses full -ing forms
+182:0222a	1	I dunno what, but I can't help thinkin' that I wanna wait like this just a little longer and see.	I dunno what, but I can't help thinking that I wanna wait like this just a little longer and see.	script-wide: Zephel uses full -ing forms
+187:00520	1	"Can't believe I went and made somethin' like this. I know it ain't like me, but you can have it.	"Can't believe I went and made something like this. I know it ain't like me, but you can have it.	script-wide: Zephel uses full -ing forms
+187:00ed3	1	"You gave me somethin' pretty nice yesterday. I'll, uh, use it and take care of it."	"You gave me something pretty nice yesterday. I'll, uh, use it and take care of it."	script-wide: Zephel uses full -ing forms
+187:05d17	1	"A thank-you letter's pretty formal, but it kinda made me happy. {143:500}{64:F1}I started thinkin' I wouldn't mind goin' again."	"A thank-you letter's pretty formal, but it kinda made me happy. {143:500}{64:F1}I started thinking I wouldn't mind going again."	script-wide: Zephel uses full -ing forms
+187:06847	1	"Hey, thanks for everything yesterday. You gave me somethin' nice, and then a letter, too.	"Hey, thanks for everything yesterday. You gave me something nice, and then a letter, too.	script-wide: Zephel uses full -ing forms
+187:06fc7	1	"That stuff you make's actually pretty good. Your letter came while I was eatin' it. Kinda surprised me.	"That stuff you make's actually pretty good. Your letter came while I was eating it. Kinda surprised me.	script-wide: Zephel uses full -ing forms
+190:01429	1	You want somethin' from me?/I have a request to make.../Good day to you	You want something from me?/I have a request to make.../Good day to you	script-wide: Zephel uses full -ing forms
+190:047a6	1	What, you're ditchin'/your request?/I shall withdraw it/I shall not withdraw it	What, you're ditching/your request?/I shall withdraw it/I shall not withdraw it	script-wide: Zephel uses full -ing forms
+192:029f1	1	You sayin' today's date/is off?/My apologies.../I meant nothing of the sort	You saying today's date/is off?/My apologies.../I meant nothing of the sort	script-wide: Zephel uses full -ing forms
+192:0312f	1	So, where're we goin'?/Would the Park not do?/Might we go to the Forest Lake?	So, where're we going?/Would the Park not do?/Might we go to the Forest Lake?	script-wide: Zephel uses full -ing forms
+192:035b8	1	What, somethin' wrong?/I think, for today, I'd rather.../It is nothing	What, something wrong?/I think, for today, I'd rather.../It is nothing	script-wide: Zephel uses full -ing forms
+192:03d85	1	Oh, it's you. I keep runnin' into you today.	Oh, it's you. I keep running into you today.	script-wide: Zephel uses full -ing forms
+192:04628	1	Hey, don't tell me you're slackin' off? Well, not like I'm one to talk.	Hey, don't tell me you're slacking off? Well, not like I'm one to talk.	script-wide: Zephel uses full -ing forms
+192:04d38	1	Yo. Good for you, bein' so full of energy.	Yo. Good for you, being so full of energy.	script-wide: Zephel uses full -ing forms
+192:06463	3	Oh, it's you. You doin' your nurturing like a good girl? Must be rough.	Oh, it's you. You doing your nurturing like a good girl? Must be rough.	script-wide: Zephel uses full -ing forms
+192:06a1a	2	My bad, {30}. I'm goin' home for today.	My bad, {30}. I'm going home for today.	script-wide: Zephel uses full -ing forms
+192:08651	1	Looks like {29}'s winnin' at nurturing right now. Well, guess that figures, though.	Looks like {29}'s winning at nurturing right now. Well, guess that figures, though.	script-wide: Zephel uses full -ing forms
+192:08bdc	1	Looks like {29}'s havin' a bit of trouble with nurturing. Everyone expects stuff from her. Must be tough bein' an honor student.	Looks like {29}'s having a bit of trouble with nurturing. Everyone expects stuff from her. Must be tough being an honor student.	script-wide: Zephel uses full -ing forms
+192:0ca94	1	...{143:750}{163}{64:F0}What? Quit botherin' me, will ya?	...{143:750}{163}{64:F0}What? Quit bothering me, will ya?	script-wide: Zephel uses full -ing forms
+193:156ee	1	...Okay, we're goin' now./That all right with you?/Yes, I suppose we should.../Let us stay a while longer...	...Okay, we're going now./That all right with you?/Yes, I suppose we should.../Let us stay a while longer...	script-wide: Zephel uses full -ing forms
+193:15d31	2	What're you doin'? Not comin'?/Please allow me to join you/I must decline for today	What're you doing? Not coming?/Please allow me to join you/I must decline for today	script-wide: Zephel uses full -ing forms
+193:1729e	1	When I look at the water flowin' in this fountain, it reminds me of someone. Kinda ticks me off, though.	When I look at the water flowing in this fountain, it reminds me of someone. Kinda ticks me off, though.	script-wide: Zephel uses full -ing forms
+193:173b4	1	The folks in {29:_LAND} must be happy, bein' nurtured by you. {143:1000}{64:F2}...N-Not that I'm jealous or anything.	The folks in {29:_LAND} must be happy, being nurtured by you. {143:1000}{64:F2}...N-Not that I'm jealous or anything.	script-wide: Zephel uses full -ing forms
+193:1743a	1	Anyway, what I'm sayin' is, do your best at nurturing, for their sake too.	Anyway, what I'm saying is, do your best at nurturing, for their sake too.	script-wide: Zephel uses full -ing forms
+193:17473	1	...Okay, let's get goin', {29}.	...Okay, let's get going, {29}.	script-wide: Zephel uses full -ing forms
+193:184eb	1	Even in the middle of all these flowers... Y'know... {143:750}you're the one shinin' the brightest.	Even in the middle of all these flowers... Y'know... {143:750}you're the one shining the brightest.	script-wide: Zephel uses full -ing forms
+193:1853e	1	You're so dazzling my eyes hurt. ...Let's get goin', {29}.	You're so dazzling my eyes hurt. ...Let's get going, {29}.	script-wide: Zephel uses full -ing forms
+193:19252	1	There's somethin' I've been wantin' to tell you. I'm gonna take this chance and say it.	There's something I've been wanting to tell you. I'm gonna take this chance and say it.	script-wide: Zephel uses full -ing forms
+193:192fd	1	Don't go blushin'. {143:750}I mean, sure, you get even cuter when you blush, but still.	Don't go blushing. {143:750}I mean, sure, you get even cuter when you blush, but still.	script-wide: Zephel uses full -ing forms
+194:0107b	1	You doin' your nurturing right? {143:750}If you are, then fine.	You doing your nurturing right? {143:750}If you are, then fine.	script-wide: Zephel uses full -ing forms
+194:017df	1	Whoa, again? I sure am runnin' into you a lot today.	Whoa, again? I sure am running into you a lot today.	script-wide: Zephel uses full -ing forms
+194:0336e	1	But you're havin' fun right now too, yeah? So it's all good.	But you're having fun right now too, yeah? So it's all good.	script-wide: Zephel uses full -ing forms
+194:07508	1	This is a good spot, huh? It just, like, feels so refreshin'.	This is a good spot, huh? It just, like, feels so refreshing.	script-wide: Zephel uses full -ing forms
+194:0776f	1	Standin' here with you again like this... I kinda can't believe it.	Standing here with you again like this... I kinda can't believe it.	script-wide: Zephel uses full -ing forms
+194:09716	1	If you wanna go, I don't mind goin' with you again. It was fun enough, I guess.	If you wanna go, I don't mind going with you again. It was fun enough, I guess.	script-wide: Zephel uses full -ing forms
+194:097df	1	You've got all kinds of stuff to do, don't you? Quit sayin' dumb things and get on with it.	You've got all kinds of stuff to do, don't you? Quit saying dumb things and get on with it.	script-wide: Zephel uses full -ing forms
+194:0af08	1	Don't get all happy over somethin' that obvious.	Don't get all happy over something that obvious.	script-wide: Zephel uses full -ing forms
+204:00295	1	Oh, it's you. You got nothin' better to do than walk around here?	Oh, it's you. You got nothing better to do than walk around here?	script-wide: Zephel uses full -ing forms
+204:00753	1	I'm not exactly one to talk, but is it okay for you to be goofin' off?	I'm not exactly one to talk, but is it okay for you to be goofing off?	script-wide: Zephel uses full -ing forms
+204:00799	1	A continent's not somethin' you can just leave alone, right? Go and nurture it properly.	A continent's not something you can just leave alone, right? Go and nurture it properly.	script-wide: Zephel uses full -ing forms
+204:01f6f	1	We're pretty far into the exam, but I gotta say, you're really doin' a good job.	We're pretty far into the exam, but I gotta say, you're really doing a good job.	script-wide: Zephel uses full -ing forms
+204:02c37	1	I couldn't care less, but there's somebody who won't stop naggin' me, so I'll tell you.	I couldn't care less, but there's somebody who won't stop nagging me, so I'll tell you.	script-wide: Zephel uses full -ing forms
+204:02c81	1	Hey, are you gettin' along with that {53}?	Hey, are you getting along with that {53}?	script-wide: Zephel uses full -ing forms
+204:02d12	1	If you don't want to, that's fine by me.{143:750}{64:F4} ...But, y'know, it's pretty good havin' somebody you get along with.	If you don't want to, that's fine by me.{143:750}{64:F4} ...But, y'know, it's pretty good having somebody you get along with.	script-wide: Zephel uses full -ing forms
+204:02d98	1	I'm not sayin' you've got to, but I think you could at least give it some thought.	I'm not saying you've got to, but I think you could at least give it some thought.	script-wide: Zephel uses full -ing forms
+204:03574	1	...Oh, crap. I forgot I've got somethin' to do at {156:2002}'s place today.	...Oh, crap. I forgot I've got something to do at {156:2002}'s place today.	script-wide: Zephel uses full -ing forms
+205:00e4e	1	{53} made such a big deal of it, I was sure you had somethin' really serious.	{53} made such a big deal of it, I was sure you had something really serious.	script-wide: Zephel uses full -ing forms
+205:01702	1	She came bargin' into my office. Man, was she ever noisy.	She came barging into my office. Man, was she ever noisy.	script-wide: Zephel uses full -ing forms
+208:003a6	1	Surprised, huh? Nobody talks too openly about there bein' a place like this behind the Sanctuary.	Surprised, huh? Nobody talks too openly about there being a place like this behind the Sanctuary.	script-wide: Zephel uses full -ing forms
+208:018ae	1	They're, how do I put it, pretty. I can't say it all that well, but...{143:750} I just end up wantin' to look at 'em forever.	They're, how do I put it, pretty. I can't say it all that well, but...{143:750} I just end up wanting to look at 'em forever.	script-wide: Zephel uses full -ing forms
+208:02379	1	I like stayin' up late, so I love the night. Night's the best time for makin' stuff and thinkin'.	I like staying up late, so I love the night. Night's the best time for making stuff and thinking.	script-wide: Zephel uses full -ing forms
+208:023dc	1	'Specially when it's just turned night, I get this feelin' that somethin' special's gonna happen.	'Specially when it's just turned night, I get this feeling that something special's gonna happen.	script-wide: Zephel uses full -ing forms
+208:02428	1	I lose track of time, and before I know it, I'm starin' at the night sky.	I lose track of time, and before I know it, I'm staring at the night sky.	script-wide: Zephel uses full -ing forms
+208:0246a	1	And when I do, I start feelin' kinda relaxed and good. You should try it, too.	And when I do, I start feeling kinda relaxed and good. You should try it, too.	script-wide: Zephel uses full -ing forms
+162:00ead	1	Green Tea: {155:0} left./You've just got to serve this in a proper Japanese teacup.	Green Tea: {155:0} left./This one just has to be served in a proper handleless teacup.	"Japanese" does not exist in the setting
+162:014cf	2	Oh, thank you! Down the hatch!	Oh, thank you! I'll drink it right up!	voice: "Down the hatch" is wrong for Marcel
+162:028c1	1	I can't believe a person's worth changes with their title or how they look.	I just don't think a person's worth depends on their title or how they look.	"can't believe" read as disbelief
+162:0417c	1	My home is a planet of eternal ice... {143:750}{65:F1}Just kidding, I made that up! It wasn't frozen all the time. Well, more or less.	My home is a planet of eternal ice... {143:750}{65:F1}Just kidding, I made that up! It wasn't frozen all the time. Not quite, anyway.	last sentence contradicted the one before
+162:04882	1	To me, every woman is a fine woman, {143:750}...and if she's fond of me, then I like every one of them, little lady.	To me, every woman is a fine woman, {143:750}...and as long as they're fond of me, I like every one of them, little lady.	number agreement
+162:04d4b	1	That again? {143:1000}...Well, very well.	That again? {143:1000}...Oh, very well.	"Well, very well"
+162:05026	1	I mean, isn't that so? {143:500}{62:F1}Every woman is a wonderful, fine woman.	I mean, isn't that so? {143:500}{62:F1}Each and every woman is a marvelously fine woman.	awkward repetition
+162:07170	1	I love animals and flowers, so we probably wouldn't have anything to talk about.	I love animals and flowers, so I probably wouldn't have much to talk about with a girl who hates living things.	missing detail
+162:072f0	1	Oh, that... {143:750}There's no helping you. If you want to hear it that badly, I'll tell you just a little.	Oh, that... {143:750}What am I going to do with you? If you want to hear it that badly, I'll tell you just a little.	stiff for Olivie
+162:07e22	1	I do wonder about myself for saying such a thing, but, hmm, let me see...	I'm not sure I should be the one to say such a thing, but, hmm, let me see...	unclear English
+167:01d36	1	So that's what happened. What makes me sad is that your heart could be like that.	So that's what happened. What makes me sad is that you'd have it in your heart to do that.	clearer
+167:0350e	1	You weren't thinking/you envied them, were you?/Um, a little.../No, not one bit	You weren't feeling/jealous of them, were you?/Um, a little.../No, not one bit	awkward doubled verb
+167:03e86	1	If you envy that stuff, then I can't keep up with you.	If that's the kind of thing you envy, then you've lost me.	idiom: tsuite ikenai
+167:0506a	2	You are here with me now, but you must also need to hear from the various Guardians. If you were to hear from one of them...	You are here with me now, but you will also need to hear from the various Guardians. If you were to hear from one of them...	"must also need" misread darou
+167:0534f	2	I may be a fine man, but you ought to hear from the other Guardians sometimes, too. So, if you were going to...	I may be a fine man, but you ought to hear from the other Guardians sometimes, too. So, if you had to listen to one...	unfinished phrase did not join the choice
+167:079a8	2	I, too, shall follow the example of your attitude.	I, too, shall take your attitude as an example.	stilted
+167:07b77	2	I feel that I, too, must follow the example of your attitude.	I feel that I, too, must learn from your attitude.	stilted
+167:07e80	2	I really must follow the example of your attitude myself.	I really must learn from that attitude of yours myself.	stilted
+167:08f6c	2	The number of buildings in {29:_LAND}, which you are nurturing... Compared with {30:_LAND}...	If one compares {29:_LAND}, the land you are nurturing, with {30:_LAND}...	join with the choice was broken
+174:00218	2		Then shall we go, {29}?	was empty
+174:0025c	2		Shall we walk for a little while?	was empty
+178:00113	1		{29}...	was empty
+176:0039a	1	Don't be silly. Of course it's hopeless. I'm the one who will be Queen. Why not quit now and go home?	Foolish girl. Of course it's hopeless. I'm the one who will be Queen. Why not quit now and go home?	insult was softened
+177:001e8	1	Yeah. I'm sure even {54} will see what's so great about {53}.	Yeah. I'm sure {54} will come to see what's so great about {53}, too.	"even" added a slight
+177:00f5e	1	Rosalia's so stubborn, isn't she? I'd like to be there to understand her.	Rosalia's so stubborn, isn't she? I want to be someone who understands her.	awkward phrase
+178:00d5d	2	I wonder what's wrong. I've never seen Rosalia so angry.	What could have gotten Rosalia that angry? I wonder what's wrong.	removed added detail
+179:00529	1	I am telling you, that is precisely what is none of your business.	And I am telling you that that is precisely what's none of your business.	garbled
+180:008d4	1	Rosalia, you're so.../Feisty, aren't you?/Stubborn, aren't you?/You like taking care of people, huh?	Rosalia.../You're pretty feisty/You're so stubborn/You like taking care of people, huh?	question and options did not join
+168:03c65	2		{30}...	line had no English (same text elsewhere, other speaker)
+168:045b6	2		{30}...	line had no English (same text elsewhere, other speaker)
+168:04965	1		Wait, {29}. It is true that I had a date with {30}.	line had no English (same text elsewhere, other speaker)
+168:0499f	1		However, as of this moment, that date is called off.	line had no English (same text elsewhere, other speaker)
+168:049e3	2		{30}, it is as you heard. You will forget about our date on Sunday.	line had no English (same text elsewhere, other speaker)
+168:04a3b	1		...{29}. It is true that I had a date with {30}.	line had no English (same text elsewhere, other speaker)
+168:04a6f	1		But here and now, let us say that date never was.	line had no English (same text elsewhere, other speaker)
+168:04ab7	1		{30}, it is as you heard. Consider our Sunday together called off.	line had no English (same text elsewhere, other speaker)
+168:04b11	1		Calm down, {29}. It's true I had a date with {30}.	line had no English (same text elsewhere, other speaker)
+168:04b59	1		But I've changed my mind now.	line had no English (same text elsewhere, other speaker)
+168:04be2	1		{29}, please calm yourself. My date with {30} has hurt you, hasn't it?	line had no English (same text elsewhere, other speaker)
+168:04c33	1		I understand. Let us wipe the slate clean of my date with {30}.	line had no English (same text elsewhere, other speaker)
+168:04c76	1		{30}, I am terribly sorry, but I must call off my date with you.	line had no English (same text elsewhere, other speaker)
+168:04cd6	1		Don't be jealous, little lady. Sure, I had a date with {30}, but I've changed my mind.	line had no English (same text elsewhere, other speaker)
+168:04d34	1		{30}, sorry, but our date's off. Some other time.	line had no English (same text elsewhere, other speaker)
+168:04d79	1		{29}, don't be mad. {143:500}{63:F1}Okay?	line had no English (same text elsewhere, other speaker)
+168:04e17	1		{30}, I'm calling off our Sunday date. Another time, okay?	line had no English (same text elsewhere, other speaker)
+168:04e6b	1		C'mon, just calm down.	line had no English (same text elsewhere, other speaker)
+168:04e85	1		Yeah, I did have a date with {30}, but I've changed my mind now.	line had no English (same text elsewhere, other speaker)
+168:04ee4	2		{30}, our Sunday date's off, got it?	line had no English (same text elsewhere, other speaker)
+168:04f21	1		Calm down, {29}. It's true I had a date with {30}.	line had no English (same text elsewhere, other speaker)
+168:04f60	1		But I've changed my mind. Let's just say there never was a date.	line had no English (same text elsewhere, other speaker)
+168:04fb1	1		So that's how it is, {30}. Sorry, but be a dear and forget about Sunday.	line had no English (same text elsewhere, other speaker)
+168:05013	1		Please calm down, {29}. It's true that I had a date with {30}.	line had no English (same text elsewhere, other speaker)
+168:0505c	1		I understand why you're angry. So I'll call off my date with {30}.	line had no English (same text elsewhere, other speaker)
+168:050c2	1		Um, {30}, I'm truly sorry. Please forget about our date on Sunday.	line had no English (same text elsewhere, other speaker)
+194:01818	1		We meet again, {29}.	line had no English (same text elsewhere, other speaker)
+194:0487d	1		Here and now, let us wipe the slate clean of that date.	line had no English (same text elsewhere, other speaker)
+194:0498d	1		{30}, I have changed my mind. I will have you consider our Sunday together called off...	line had no English (same text elsewhere, other speaker)
+194:04a4d	1		{30}, I'm sorry, but let's call off our date. It wouldn't be fair to {29}, or to you.	line had no English (same text elsewhere, other speaker)
+194:04b3e	1		{30}, I am terribly sorry, but please allow me to call off my date with you.	line had no English (same text elsewhere, other speaker)
+194:04ba6	1		Jealous? {143:500}{62:F4}You've got me there, little lady. All right, all right. Don't look at me like that.	line had no English (same text elsewhere, other speaker)
+194:04c52	1		{30}, sorry, but our date's off. If there's another chance, then.	line had no English (same text elsewhere, other speaker)
+194:04d1a	1		I'm sorry, {30}. Let's call off our Sunday date, okay?	line had no English (same text elsewhere, other speaker)
+194:04e92	1		{30}, so that's how it is. Sorry, but be a dear and forget about Sunday.	line had no English (same text elsewhere, other speaker)
+194:04ef2	1		Yes, of course. Of course it bothers you.	line had no English (same text elsewhere, other speaker)
+194:11ce9	1		{29}...	line had no English (same text elsewhere, other speaker)
+194:11cfd	1		Yes?	line had no English (same text elsewhere, other speaker)
+194:1505b	1		Pardon?	line had no English (same text elsewhere, other speaker)
+194:18704	1		I'll pretend I didn't hear anything, okay?	line had no English (same text elsewhere, other speaker)
+168:0185a	1	Oh, {29}! We met again!	Oh, {29}! We ran into each other again!	unidiomatic
+168:05993	2	Next time, I hope we can take things more slowly.	Next time, I would like us to have more time to relax together.	"take things more slowly" read as slowing the relationship
+168:0796f	1	And here I figured I'd never come here again, just the two of us.	And here I figured I'd never come here with you again, just the two of us.	"with you" missing
+168:08d2a	1	You let me enjoy myself today. I am grateful.	You have given me an enjoyable day. I am grateful.	unidiomatic
+162:07f97	1	Think it over carefully. How many times have you asked me this? It is by no means a pleasant topic.	Think it over carefully. How many times have you asked me this? The women one has trouble with are by no means a pleasant topic.	topic was left out
+162:096ed	1	But there seem to be more things than fish where I live. The other day I felt a strong pull, and it was the bottom.	But there seem to be more things than fish where I live. The other day I felt a strong pull, and it turned out to be the bottom.	joke unclear
+162:0a9c8	1	There are many things one might say one likes... {143:750}When it comes to coffee, I am fondest of espresso.	I could name many things that I like... {143:750}When it comes to coffee, I am fondest of espresso.	awkward
+162:0ae3a	1	What I usually drink is mineral water, most of the time.	Most of the time, I just drink mineral water.	redundant "usually ... most of the time"
+162:0bb97	1	But how your manners are, how your conversation is... I'm just not that interested.	Manners this, conversation that... I'm just not all that interested in any of it.	awkward
+162:0cb42	1	Do you say that what I dislike has something to do with you? {143:750}...You are a strange one.	Do you mean to say that what I dislike has something to do with you? {143:750}...You are a strange one.	awkward
+162:0d10e	1	What will you do with the knowledge of what I dislike?{143:750} ...Well, very well. I shall answer you.	What will you do with the knowledge of what I dislike?{143:750} ...Still, very well. I shall answer you.	"Well, very well"
+162:0eaef	1	Or so I said, but actually there isn't a reason. I guess it's just there to make me look cool.	I made it sound like a big deal, but actually there isn't a reason. I guess it's just there to make me look cool.	"Or so I said" unclear
+162:10c6f	1	If I had to choose, I prefer to spend my time indoors.	If I had to choose, I would prefer to spend my time indoors.	grammar
+162:11937	1	Guardians, too. Myself among them, since I am one.	The Guardians, too. And the Guardian that I am.	unclear fragment; terse self-dislike restored
+162:11bb7	1	Like hell I'd like something that much of a pain.	No way in hell I'd enjoy something that much of a pain.	"like hell I'd like"
+181:000cc	2		...{143:500}...	was empty
+182:0006b	1	This is the place in the Sanctuary with the best view of the sky. Few ever come here, but it is ideal for a change of mood.	This is the place in the Sanctuary with the best view of the sky. Few ever come here, but it is ideal for refreshing the mind.	"change of mood" is not idiomatic
+182:00fcf	1	There is nothing that does not change. ...{143:750}To think only that is shallow.	There is nothing that does not change. ...{143:750}Yet to think so is shallow.	"only" was added
+182:0106d	1	When I think of it so, I come to want to watch this sky for eternity...	When I think of it that way, I come to want to watch this sky for eternity...	stilted
+182:01b98	1	When I think of it so, I come to feel that I want to go on looking at this sky forever.	When I think of it that way, I come to feel that I want to go on looking at this sky forever.	stilted
+182:021d2	1	It's like...{143:750} I can't really put it right, but it feels like somethin's about to happen.	It's like...{143:750} I can't really put it right, but it feels like something's about to happen.	Zephel uses full -ing forms
+183:0057b	1	No more "Your Majesty". Call me Angelique, Dia. The way you did back then...	No more "Your Majesty." Call me Angelique, Dia. The way you did back then...	punctuation style
+183:0064e	2	from the old universe was completed.	from the old universe was safely done.	"safely" was missing
+183:006d8	2	People learned of the danger, and that	All who learned of the crisis, and of	"all" was missing, phrase obscure
+183:00700	2	it was past, with wonder and with joy.	its end, were amazed and overjoyed.	follows the line before
+183:02685	1	But now, as I look upon the world that was saved, and upon Your Majesty, it seems that at the least I was not wrong.{143:2750}	But now, as I look upon the world that was saved, and upon Your Majesty, it seems that I was, at the very least, not wrong.{143:2750}	idiom
+183:02db2	1	But I want you to remember this. {143:500}There was one person, at the least, who was always watching you...{143:2750}	But I want you to remember this. {143:500}There was at least one person who was always watching you...{143:2750}	idiom
+183:04d27	1	But, {29}, you'll always be my greatest rival and my best friend, however long it's been. {143:750}I won't forget you.	But, {29}, no matter how much time passes, you'll always be my greatest rival and my best friend. {143:750}I won't forget you.	wrong sense of "itsumade tattemo"
+183:0548a	2	Many long years went by, and the story became a legend. But the people did not forget.{143:3500}	Many long years went by, and the story became a legend. But the people never forgot{143:3500}	joins the next line
+183:054e1	2	Long, long ago, there was an angel who named this land {29:_LAND} and helped it to grow{143:500}...{143:500}...{143:500}...{143:2500}	that long, long ago there was an angel who named this land {29:_LAND} and helped it to grow{143:500}...{143:500}...{143:500}...{143:2500}	object of "forgot"
+162:15ef2	1	I imagine it will be difficult, but do your best with all your might. That is all that I can say to you.	I imagine it will be difficult, but give it all of your might. That is all that I can say to you.	redundant "best with all your might"
+162:16ede	1	Well, that's all from me. Are you satisfied, little lady?	Well, that's all from me. I trust you're satisfied?	"little lady" is not in the source
+162:173a7	1	He did say Sunday, didn't he? Maybe I'll go and see him this time.	He did mention Sunday, didn't he? Maybe I'll go and see him.	"this time" did not fit
+162:17d41	1	There once was a man who never smiled. Why? Because he believed that nothing was any fun for him, and that he was unhappy.	There once was a man who never smiled. Why? Because he believed there was no fun in his life, and that he was unhappy.	"nothing was any fun for him" changed the sense
+162:17f55	1	You should try it on someone, too, little lady. {143:500}{62:F1}With that cute smile of yours. I don't mind if it's me.	You should try it on someone, too, little lady. {143:500}{62:F1}With that cute smile of yours. And I don't mind being that someone.	unclear English
+162:1855a	1	The harder things get, the more it's you who's best at cheering yourself up.	When things are at their toughest, nobody can cheer you up better than you can.	awkward
+167:07959	1	Oh, so you are properly informed about the continent {30} is developing, too.	Oh, so you are properly informed about the continent {30} is nurturing, too.	term: nurture
+167:079e8	1	So you know about the land {30} is developing as well.	So you know about the land {30} is nurturing as well.	term: nurture
+167:07a6f	1	You even know all about the continent {30} is developing.	You even know all about the continent {30} is nurturing.	term: nurture
+167:07b22	1	Even the continent {30} is developing... I would expect no less of a Queen Candidate, {29}.	Even the continent {30} is nurturing... I would expect no less of a Queen Candidate, {29}.	term: nurture
+167:07bc1	1	So you even know about the continent {30} is developing.	So you even know about the continent {30} is nurturing.	term: nurture
+167:07c64	1	{29}, you even know about the continent {30} is developing!	{29}, you even know about the continent {30} is nurturing!	term: nurture
+167:0e143	1	I'm a little annoyed now./Maybe I should just go home?/I'm going home!/That's a bit much...	I'm a little annoyed now./Maybe I should just go home?/I'm going home!/I wouldn't go that far...	second option was turned into a complaint
+167:0f0d0	2	Oh, what should I do?/Ask him about it/Don't let it bother me	Oh, what should I do?/I'll ask him about it/I won't let it bother me	option ungrammatical
+167:0f429	1	I understand. Let us wipe the slate clean of my date with {30}.	I understand. Let us call off my date with {30}.	wrong idiom (wipe the slate clean)
+167:10a2e	1	I knew it. It's best to hear from the other Guardians too, not just me.	Yeah, it really is best to hear from the other Guardians too, not just me.	yappari is not "I knew it" here
+167:130d9	1	The power of a Guardian is not without limit. The day will come, sometime, when it begins to wane.	The power of a Guardian is not without limit. Someday, the time will come when it begins to wane.	clumsy
+167:14830	2	...{29}, listen to my story, okay?	...{29}, listen to me for a bit, okay?	he tells facts, not his story
+167:0e59c	2	If that is what you say, it cannot be helped. Let us go home for today.	If that is what you say, it cannot be helped. Let us go home for the day.	consistent with first half of bank
+167:0ed40	2	I am sorry to do this to you, but I am going home for today.	I am sorry to do this to you, but I am going home for the day.	consistent with first half of bank
+167:0ed78	2	...I am sorry to do this to you, but I am going home for today.	...I am sorry to do this to you, but I am going home for the day.	consistent with first half of bank
+167:0edb0	4	{29}, I'm sorry. I'm going to head home for today.	{29}, I'm sorry. I'm going to head home for the day.	consistent with first half of bank
+167:0ede8	2	I am very sorry, but let us end here and go home for today.	I am very sorry, but let us end here and go home for the day.	consistent with first half of bank
+167:0ee6c	2	{29}, I just don't feel like it anymore. Let's go home for today.	{29}, I just don't feel like it anymore. Let's go home for the day.	consistent with first half of bank
+167:0eec2	2	Looks like you've got some kinda complaint. I don't like it. I'm going home for today.	Looks like you've got some kinda complaint. I don't like it. I'm going home for the day.	consistent with first half of bank
+167:0ef20	2	{29}, sorry, but I've decided to go home for today.	{29}, sorry, but I've decided to go home for the day.	consistent with first half of bank
+167:0ef69	2	...Um, I'm sorry, but I've decided to go home for today.	...Um, I'm sorry, but I've decided to go home for the day.	consistent with first half of bank
+167:0fc0c	3	This is nothing for you to complain about. ...I am going home for today.	This is nothing for you to complain about. ...I am going home for the day.	consistent with first half of bank
+167:0fc9c	4	That's enough, isn't it? Let's go home for today.	That's enough, isn't it? Let's go home for the day.	consistent with first half of bank
+167:0fde5	4	This is awkward. Let's head home for today.	This is awkward. Let's head home for the day.	consistent with first half of bank
+167:0fe74	4	Fine, then. If you're going to say things like that, I'm going home for today.	Fine, then. If you're going to say things like that, I'm going home for the day.	consistent with first half of bank
+167:0feca	4	Shut up. Who I make dates with is my business. I'm going home for today.	Shut up. Who I make dates with is my business. I'm going home for the day.	consistent with first half of bank
+167:0ff91	4	I'm just gonna go home for today.	I'm just gonna go home for the day.	consistent with first half of bank
+167:10033	4	...I'll be going home for today.	...I'll be going home for the day.	consistent with first half of bank
+167:10de4	2	So I, Julious, am to be taken so lightly. This is most unpleasant. I am going home for today.	So I, Julious, am to be taken so lightly. This is most unpleasant. I am going home for the day.	consistent with first half of bank
+167:10e3b	2	...So that is how it is. Hearing that, I can hardly feel pleased. ...I am going home for today.	...So that is how it is. Hearing that, I can hardly feel pleased. ...I am going home for the day.	consistent with first half of bank
+167:10e9f	2	So that's how it is... I don't really like that sort of thing. Sorry, but I'm going home for today.	So that's how it is... I don't really like that sort of thing. Sorry, but I'm going home for the day.	consistent with first half of bank
+167:10f68	2	...Let us go home for today.	...Let us go home for the day.	consistent with first half of bank
+167:10ff8	2	That killed the mood. I'm going home for today.	That killed the mood. I'm going home for the day.	consistent with first half of bank
+167:1102a	2	{29}, I kinda don't like that. I'm going home for today.	{29}, I kinda don't like that. I'm going home for the day.	consistent with first half of bank
+167:110d1	2	I'm going home for today.	I'm going home for the day.	consistent with first half of bank
+167:110f2	2	You're talking to me now, and you've got a date like that lined up? I don't like it. I'm going home for today.	You're talking to me now, and you've got a date like that lined up? I don't like it. I'm going home for the day.	consistent with first half of bank
+167:111b7	2	...I'll be going home for today.	...I'll be going home for the day.	consistent with first half of bank
+167:11758	2	Do you mean to evade my question? This is most unpleasant. I am going home for today.	Do you mean to evade my question? This is most unpleasant. I am going home for the day.	consistent with first half of bank
+167:117ba	2	You seem to be hiding something. ...I can tell that much. If so, then I am going home for today.	You seem to be hiding something. ...I can tell that much. If so, then I am going home for the day.	consistent with first half of bank
+167:11891	2	That you will not answer my question is... a disappointment. ...Let us go home for today.	That you will not answer my question is... a disappointment. ...Let us go home for the day.	consistent with first half of bank
+167:11900	2	Keeping secrets from me? Don't underestimate me, now. {143:500}{62:F0}Guess we'll go home for today.	Keeping secrets from me? Don't underestimate me, now. {143:500}{62:F0}Guess we'll go home for the day.	consistent with first half of bank
+167:119c6	2	Quit beating around the bush. I can't stand that stuff. I'm going home for today.	Quit beating around the bush. I can't stand that stuff. I'm going home for the day.	consistent with first half of bank
+167:11af4	2	...Let's go home for today.	...Let's go home for the day.	consistent with first half of bank
+186:01703	1	Also, when you face two choices and cannot decide on an answer, you can choose the answer of "neither".	Also, when you face two choices and cannot decide on an answer, you can choose the answer of "neither."	punctuation style
+186:04c9b	2	It is the "Spirit of Time", who will help you to record your story and to read it.	It is the "Spirit of Time," who will help you to record your story and to read it.	punctuation style
+186:047c0	2	What? L-Lovers'... {143:750}...? {143:500}{66:F0}I had heard that strange things happen here, but that it has a name like that...	What? L-Lovers... {143:750}...? {143:500}{66:F0}I had heard that strange things happen here, but that it has a name like that...	the settled name is Lake of Lovers
+168:104a4	1	Thank you. Do you know how much it supports my heart that you are the way you are?	Thank you. Do you know just how much you sustain me, simply by being the way you are?	awkward phrasing obscured the meaning
+168:1066c	1	I wish to heal the hearts of a great many people. And you are healing my heart, which wishes for that.	I wish to heal the hearts of a great many people. And this heart of mine, which holds that wish, is being healed by you.	awkward "which wishes for that"
+168:12db9	1	Not like a friend, and not like a big sister, either. You're...	Not like a friend, and not like a big sister, either. The way I like you is...	"You're..." broke off in the wrong direction
+168:1307a	1	Huh...? You are? {144:246}{143:500}{63:F3}You mean you didn't really like me...?	Huh...? So that's how it is? {144:246}{143:500}{63:F3}You mean you didn't really like me...?	"You are?" misread as an answer about being sorry
+168:13aca	1	Could it be that Lord Zephel... with me... {143:750}Eek, my heart's pounding!	Could it be that Lord Zephel... thinks of me as... {143:750}Eek, my heart's pounding!	"with me" gave the wrong sense
+168:14988	1	I mean, you're just so cute! There's no need to stretch yourself trying to learn beauty.	I mean, you're just so cute! There's no need to strain yourself trying to pick up beauty on top of that.	"stretch yourself trying to learn beauty" unidiomatic
+168:16502	1	Would you choose a path of living/together with me?/Yes, I'd love to!/Um... I'm sorry...	Would you choose to walk life's path/together with me?/Yes, I'd love to!/Um... I'm sorry...	unidiomatic
+168:1667e	1	I've never said something like this or been told something like this before, so it doesn't feel quite real...	I've never said anything like this before, or had it said to me, so it doesn't feel quite real...	repetitive
+186:02a5a	1	Oh, Mr. Pastha!	Oh, Pastha!	-san is dropped for Sara and Pastha everywhere else
+194:03028	1	So we would do well to pretend that we know nothing of each other...	So it would be best for us both to feign ignorance...	"know nothing of each other" overstated the source
+194:04c52	1	{30}, sorry, but our date's off. If there's another chance, then.	{30}, sorry, but our date's off. Another time, if we get the chance.	sentence broke off unclearly
+194:077fa	1	It's really pretty and pleasant here, isn't it? I can relax from the bottom of my heart.	It's really pretty and pleasant here, isn't it? I can really unwind here, heart and soul.	"relax from the bottom of my heart" unidiomatic
+194:0db69	1	and to live my life/for your sake.../Am I not enough if not as Queen?/So you will watch over me	and to live my life/for your sake.../Am I not enough unless I am Queen?/So you will watch over me	unclear option
+201:0022c	1		My name is...	was empty
+200:0032f	1	In those days I was always in a hurry, and I made mistake after mistake. Looking back, I may have been a failure as a Candidate.	In those days I let impatience get the better of me, and I made mistake after mistake. Looking back, I may have been a failure as a Candidate.	"in a hurry" missed the point
+204:00cb7	1	If it's all right with you, little/lady... how about a short walk?/Please allow me to join you/I do have my nurturing...	If you don't mind, little lady.../how about a short walk with me?/Please allow me to join you/I do have my nurturing...	"little/lady" was split over two lines
+204:020c6	1	It really is lovely weather, isn't it? I love days like this. They're such a relief.	It really is lovely weather, isn't it? I love days like this. They put me at ease.	"such a relief" is the wrong sense
+165:00172	1	Going to see how it is once more?/Yes, I'm going!/Never mind	Will you go and see it once more?/Yes, I'm going!/Never mind	subject restored
+191:0017e	1	Going to see how it is once more?/Yes, I shall go/I believe I shall refrain	Will you go and see it once more?/Yes, I shall go/I believe I shall refrain	subject restored
+165:00b5b	1	Really...? So you don't bother looking at each and every one of our faces, Angel.	Really...? So you don't pay attention to every little thing about us, like my face, do you, Angel.	the resident means their own face, not everybody's
+165:01228	1	Right now, I think {29:_LAND} needs strength that won't lose to anything.	Right now, I think {29:_LAND} needs strength that can stand up to anything.	literal phrase, unnatural English
+191:0134b	1	What {29:_LAND} needs now is a heart that will not be broken.	What {29:_LAND} needs now is a heart that never gives up.	"will not be broken" read as heartbreak; the source means perseverance
+191:0138e	1	With Lord Oscar's power of Fire, please give us strength that never loses, no matter when!!	With Lord Oscar's power of Fire, please give us strength that never gives way, whatever happens!!	literal phrase, unnatural English
+165:05c29	1	What do they wish for now, and what must be done about it? To see to that properly is the duty of one who would be Queen.	To go and see properly for herself what is wished for now, and what must be done, is the duty of one who would be Queen.	the duty is to observe, not to handle it
+166:02606	1	Are we to treat today's date/as if it was never made?/I'm sorry.../No, not at all	Are we to treat today's date/as if it were never made?/I'm sorry.../No, not at all	grammar, formal speaker
+192:027cc	1	Are we to treat today's date/as if it was never made?/My apologies.../I meant nothing of the sort	Are we to treat today's date/as if it were never made?/My apologies.../I meant nothing of the sort	grammar, formal speaker
+166:0294d	2	Then we shall treat our date as if it was never made.	Then we shall treat our date as if it were never made.	grammar, formal speaker
+166:02786	1	You mean we're calling off/today's date, little lady?/I'm sorry.../No, not at all	You mean we're calling off/today's date?/I'm sorry.../No, not at all	added address not in the source
+192:02944	1	You mean we're calling off/today's date, little lady?/My apologies.../I meant nothing of the sort	You mean we're calling off/today's date?/My apologies.../I meant nothing of the sort	added address not in the source
+166:04107	1	I see. So you're taking a break too? {143:500}{60:F1}Once you've had a good change of pace, do your best on the exam again from tomorrow.	I see. So you're taking a break too? {143:500}{60:F1}Once you've had a good change of pace, get back to giving the exam your best tomorrow.	"again from tomorrow" is not idiomatic
+192:043f8	1	Sometimes you need a break too, huh? Take it easy today, then do your best again from tomorrow.	Sometimes you need a break too, huh? Take it easy today, then get back to doing your best tomorrow.	"again from tomorrow" is not idiomatic
+166:04392	1	You're still here, I see. It's so comfortable here that one ends up staying a long time, doesn't one?	You're still here, I see. It's so comfortable here that I just can't help staying too long, you know.	stilted "doesn't one"; Luva means himself
+192:04717	1	You're still here, I see. So am I. It's so comfortable here that one just can't help taking it easy, can one?	You're still here, I see. So am I. It's so comfortable here that you just can't help taking it easy, can you?	stilted "can one"
+166:0405c	1	We meet again, don't we?	So we meet again.	unnatural tag question
+166:0b46e	1	Ah, {29}. Hello. {143:500}{61:F1}We meet again, do we not?	Ah, {29}. Hello. {143:500}{61:F1}We meet again.	unnatural tag question
+192:03dda	1	Why, if it isn't {29}. We meet again, don't we?	Why, if it isn't {29}. So we meet again.	unnatural tag question
+192:0d4f6	1	Oh, {29}. We meet again, don't we?	Oh, {29}. So we meet again.	unnatural tag question
+166:08a90	2	That is... {143:750}because her kind heart has reached {29:_LAND} as well, I suppose.	Well... {143:750}I suppose it means that her kind heart has reached {29:_LAND} as well.	the line draws a conclusion, it does not give a reason
+166:0b35a	1	Does it grate on your ears?	Did it grate on your ears?	past tense: the playing has stopped
+192:06208	4	I trust that you are not neglecting your duties as a Queen Candidate, but do not let your guard down.	I trust that you are not neglecting your duties as a Queen Candidate, but keep up your efforts and do not let your guard down.	missing "do your best" restored
+192:06463	3	Oh, it's you. You doing your nurturing like a good girl? Must be rough.	Oh, it's you. Bet you're being all serious about your nurturing. Sure is a lot of trouble to go to.	added "like a good girl" removed; sarcasm of the source kept
+192:088d2	1	You know, maybe too much was expected of {29} as a Queen Candidate, and she's gotten impatient with her nurturing.	You know, maybe too much was expected of {29} as a Queen Candidate, and now she's feeling rushed in her nurturing.	she is anxious to get results, not impatient with the work
+192:09fd3	1	{29} may be a little impatient.	{29} may be rushing things a little.	same sense as 088d2
+192:089a6	1	{29}'s continent seems to be lagging a little in its development. It would be better if she took things more lightly...	{29}'s continent seems to be lagging a little in its development. It would be better if she could feel more at ease...	"took things more lightly" suggests not being serious
+192:09de1	1	That is so. Even so, {30} is doing better than I had expected.	That is true. Still, {30} is doing better than I had expected.	"so ... Even so" repetition
+192:0aaad	1	You... {143:1000}Yes, you must understand how great Her Majesty is, do you not?	You... {143:1000}Yes, you of all people understand how great Her Majesty is, do you not?	"must ... do you not" did not agree; emphasis on the listener restored
+192:0d747	1	I've broken our date. I wonder if I have done something dreadful to him...	I've broken our date. I wonder if I have done him wrong...	"something dreadful" overstated the source
+162:0981d	1	It is that there is another party involved. To consider the other... {143:750}That can be applied to anything.	Neither can be done without another. To consider that other... {143:750}That can be applied to anything.	stiff "It is that there is another party involved"
+162:0a0c1	1	Hobbies... {143:750}Do you have any hobby? I consider them important for enriching the heart...	Hobbies... {143:750}Do you have any? I consider them important for enriching the heart...	"Do you have any hobby?"
+162:0bc5f	1	Things that smell pleasant and look lovely... {143:750}...A salad of fresh herbs, for example, is a very good thing.	Something that smells pleasant and looks lovely... {143:750}a salad of fresh herbs, for example, is a very good thing.	broken sentence, double ellipsis
+187:0449d	1	Poetry Book: "If this voice should reach you, would something change?" ...A slightly suggestive poem.	Poetry Book: "If this voice should reach you, would something change?" ...That poem seems to hint at something.	"suggestive" has the wrong connotation
+187:00f29	1	"Thanks. That made me so happy. Not so much that I got something nice, but the thought you put into it."	"Thanks. That made me so happy. Not so much the nice gift itself as the thought you put into it."	grammar
+154:03126	1	Because I want you to shut up!	Like I said, shut up!	"dakara" repeats his demand, it does not answer "why"
+158:0006a	1	Welcome, {29}. You come here often today, don't you?	Welcome, {29}. You have come here often today, haven't you?	tense
+158:006f5	1	There is someone there who has been thinking of you a great deal, you know.	He has been thinking about you a great deal, you know.	continues 006b0: the Guardian just named, not some other person there
+158:016eb	1	Let me see... {143:750}I think it would be nice to invite your guest to your room.	Let me see... {143:750}I think it would be nice to offer an invitation to your room.	"your guest" was not in the source and unclear
+159:02394	1	Whose memories with you would you like to see?	I see... That's a pity.	mistranslation: carried the English of 159:02424
+159:02424	1	Whose memories with you would you like to see?	Who is in the memories you would like to see?	unclear English
+160:000cc	1	Shall I tell your fortune, just once?/Yes/No	Shall I do you a special reading?/Yes/No	"tokubetsu ni": a favor on her day off, not "just once"
+161:01dd7	1	Sending an invitation takes 1 of my power, doesn't it?	Sending an invitation takes 1 point of my power, doesn't it?	settled wording for power costs
+161:07770	1	Or perhaps I should have a charm cast. {143:500}Love-Love Flash!{143:750}{57:F1} Just like that.	Or perhaps I should have a charm cast. {143:500}Love-Love Flash!{143:750}{57:F1} Only joking.	"nante ne" mistranslated as "Just like that"
+163:00cac	1	I figured you'd be bored, so I came to get you. You oughta be grateful.	I figured you had nothing to do, so I did you a favor and came to get you.	removed the invented "You oughta be grateful"
+164:00116	1	Oh, {29}. You certainly come by a lot today. Did you want to borrow the power of the stars again?	Oh, {29}. You've certainly been by a lot today. Did you want to borrow the power of the stars again?	tense
+164:04412	1	You withdraw it?/I'll drop it/I'm not dropping it	Do you withdraw it?/I'll drop it/I'm not dropping it	awkward question
+192:08bdc	1	Looks like {29}'s having a bit of trouble with nurturing. Everyone expects stuff from her. Must be tough being an honor student.	Looks like {29}'s having a bit of trouble with nurturing. Guess they all expect a lot from her. Must be tough, being an honor student.	weight of the expectations and his guess restored
+158:007ba	1	In that case, why not go to Forest Lake?	In that case, why not go to the Forest Lake?	article: the rest of the script has "the Forest Lake", like "the Park"
+158:01500	1	How about going somewhere quiet, like Forest Lake?	How about going somewhere quiet, like the Forest Lake?	article: the rest of the script has "the Forest Lake", like "the Park"
+158:017f4	1	I think Forest Lake would be a nice place to suggest. Its beauty seems to wash the heart clean.	I think the Forest Lake would be a nice place to suggest. Its beauty seems to wash the heart clean.	article: the rest of the script has "the Forest Lake", like "the Park"
+163:0508e	1	Then we shall go to Forest Lake./Yes, let's!/Maybe the Park instead...?	Then we shall go to the Forest Lake./Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:050dd	1	...Is Forest Lake all right?/Yes, let's!/Maybe the Park instead...?	...Is the Forest Lake all right?/Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05128	1	Then how about Forest Lake?/Yes, let's!/Maybe the Park instead...?	Then how about the Forest Lake?/Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05179	1	Then shall we try/Forest Lake?/Yes, let's!/Maybe the Park instead...?	Then shall we try/the Forest Lake?/Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:051d7	1	I see, little lady. Then shall/we head for Forest Lake?/Yes, let's!/Maybe the Park instead...?	I see, little lady. Then shall/we head for the Forest Lake?/Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05296	1	Then... let's go to Forest Lake!/Yes, let's!/Maybe the Park instead...?	Then... let's go to the Forest Lake!/Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:052e9	1	Then how about we go/to Forest Lake?/Yes, let's!/Maybe the Park instead...?	Then how about we go/to the Forest Lake?/Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05345	1	Hmm, let's see. Shall we make it/Forest Lake?/Yes, let's!/Maybe the Park instead...?	Hmm, let's see. Shall we make it/the Forest Lake?/Yes, let's!/Maybe the Park instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:053a5	1	Then shall we go to the Park?/Yes, let's!/Maybe Forest Lake instead...?	Then shall we go to the Park?/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:053f6	1	Shall we go to the Park?/Yes, let's!/Maybe Forest Lake instead...?	Shall we go to the Park?/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:0543f	1	Okay, then shall we go to the Park?/Yes, let's!/Maybe Forest Lake instead...?	Okay, then shall we go to the Park?/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05496	1	Then would the Park suit you?/Yes, let's!/Maybe Forest Lake instead...?	Then would the Park suit you?/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:054ef	1	Little lady, how about the Park?/Yes, let's!/Maybe Forest Lake instead...?	Little lady, how about the Park?/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05546	1	I'd like to go to the Park!/Yes, let's!/Maybe Forest Lake instead...?	I'd like to go to the Park!/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05595	1	Guess we've got no choice./...Okay, the Park! The Park it is!/Yes, let's!/Maybe Forest Lake instead...?	Guess we've got no choice./...Okay, the Park! The Park it is!/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:055f9	1	Let me see.../Then shall we make it the Park?/Yes, let's!/Maybe Forest Lake instead...?	Let me see.../Then shall we make it the Park?/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:0565b	1	Err, let me see... How would/the Park be, I wonder?/Yes, let's!/Maybe Forest Lake instead...?	Err, let me see... How would/the Park be, I wonder?/Yes, let's!/Maybe the Forest Lake instead...?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05735	1	Where do you wish to go?/Let's go to the Park!/Let's go to Forest Lake!	Where do you wish to go?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05785	1	Where shall we go?/Let's go to the Park!/Let's go to Forest Lake!	Where shall we go?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:057cd	1	The Park or Forest Lake./Which one shall we go to?/Let's go to the Park!/Let's go to Forest Lake!	The Park or the Forest Lake./Which one shall we go to?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05830	1	Let me see.../Where shall we go?/Let's go to the Park!/Let's go to Forest Lake!	Let me see.../Where shall we go?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05893	1	If we go out, it's the Park or/Forest Lake. What'll it be?/Let's go to the Park!/Let's go to Forest Lake!	If we go out, it's the Park or/the Forest Lake. What'll it be?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:058fe	1	{29},/where do you want to go?/Let's go to the Park!/Let's go to Forest Lake!	{29},/where do you want to go?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05957	1	Then hurry up and decide/where we're going./Let's go to the Park!/Let's go to Forest Lake!	Then hurry up and decide/where we're going./Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:059ba	1	Will you tell me where/you'd like to go?/Let's go to the Park!/Let's go to Forest Lake!	Will you tell me where/you'd like to go?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05a17	1	Hmm.../Where shall we go?/Let's go to the Park!/Let's go to Forest Lake!	Hmm.../Where shall we go?/Let's go to the Park!/Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05a73	1	Let's go to Forest Lake!	Let's go to the Forest Lake!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05ad9	1	Forest Lake, huh? Did you know? {143:500}{60:F1}That place has another name, and it's a lovely one! Well, let's go!	The Forest Lake, huh? Did you know? {143:500}{60:F1}That place has another name, and it's a lovely one! Well, let's go!	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05b45	1	Yes, indeed. Forest Lake is a very quiet and restful place. Then shall we go?	Yes, indeed. The Forest Lake is a very quiet and restful place. Then shall we go?	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05ba4	1	Do you know what they call Forest Lake, and still you say that? {143:750}...Well, never mind. {143:500}{62:F1}Let's go, little lady.	Do you know what they call the Forest Lake, and still you say that? {143:750}...Well, never mind. {143:500}{62:F1}Let's go, little lady.	article: the rest of the script has "the Forest Lake", like "the Park"
+163:05cb1	1	Yep, yep. Forest Lake it is. Shall we head out, then?	Yep, yep. The Forest Lake it is. Shall we head out, then?	article: the rest of the script has "the Forest Lake", like "the Park"
+194:10165	1	That is a Queen Candidate for you.	Just what one would expect of a Queen Candidate.	"That is a Queen Candidate for you" could read as disparaging
+194:13849	1	I really do... you... No. Never mind. ...Bye-bye, {29}.	The way I really feel about you... No. Never mind. ...Bye-bye, {29}.	"I really do... you..." was garbled
+194:1564a	1	Would I not be enough for you?/Oh, but...{157}/What a thing for a Guardian/to say!?	Wouldn't I be good enough for you?/Oh, but...{157}/What a thing for a Guardian/to say!?	voice: Olivie is contracted
+194:189d3	1	You don't have to be Queen.../Is that what you're saying?/...Yes/Oh... Well, I...	You don't mind not being Queen.../Is that what you're saying?/...Yes/Oh... Well, I...	the original asks about her willingness, not permission
+194:14bdf	1	I just want you to know there are all sorts of ways to enjoy life.	I just want you to know more about all the different ways there are to enjoy life.	"more" missing
+222:00d1a	1		So, what do you want with me?/Might you lend me your power?/I have come to talk with you	was empty
+222:02312	2		Let's see...	was empty
+222:03df8	2		About {30}, huh?	was empty
+222:04715	1	You and I had plans today,/didn't we, little lady?/I shall invite him somewhere/I shall decline	You and I have a date today,/don't we, little lady?/I shall invite him somewhere/I shall decline	settled term "date"
+222:04775	1	Lord Oscar, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Oscar, I am terribly sorry, but something has come up. Please allow me to cancel today's date.	settled term "date"
+223:01f70	2		As for {155:0}...	was empty
+223:01fe3	2	I know I shouldn't think things like that, but I'm kinda not very good with him.	I know I shouldn't think things like that, but he kinda makes me uneasy.	"not good with him" was unclear
+223:02785	2	He's a kind person. But you know, he's not just kind. When I'm wrong, he scolds me for it like he should.	He's a kind person. But you know, he's not just kind. When I'm wrong, he really does scold me for it.	"like he should" changed the sense
+223:02bcb	2	He's really, really kind, you know. Sure, he's got a bad mouth. But everybody's got him all wrong.	He's really, really kind, you know. Sure, he talks pretty rough. But everybody's got him all wrong.	literal "bad mouth"
+223:02e55	2	He's a real worrier, and when he sees somebody who's truly in trouble, he can't leave them alone. Don't you think he's nice?	He's a real worrier, and when he sees somebody who's truly in trouble, he can't just leave them like that. Don't you think he's nice?	"can't leave them alone" read as pestering
+223:04027	1	Today's the day we promised to/meet, right, {29}?/I'll ask him to go somewhere/I'll turn him down	{29}, you and I have a date/today, right?/I'll ask him to go somewhere/I'll turn him down	settled term "date"
+223:04082	1	Um, Lord Marcel, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Marcel, about our date today... Something's come up, so... {143:750}I'm sorry.	settled term "date"
+223:04589	2	You'd better go home and get some sleep for today.	You'd better go on home and get some sleep today.	awkward "sleep for today"
+223:0494b	2	I'm calling off our plans for today, okay?	I'm calling off our date today, okay?	settled term "date"
+223:04c2a	2	I don't really get it, but I'm not going this time. And let's call off our plans for today, too.	I don't really get it, but I'm not going this time. And let's call off our date today, too.	settled term "date"
+224:04181	1	It's Chupi's feather. Isn't it pretty? It makes a little sound when it catches the wind. I hope you'll take good care of it.	It's one of Chupi's feathers. Isn't it pretty? It makes a little sound when it catches the wind. I hope you'll take good care of it.	one feather of many
+224:04227	1	Today's the day we promised to/meet, right, {29}?/I shall invite him somewhere/I shall decline	{29}, you and I have a date/today, right?/I shall invite him somewhere/I shall decline	settled term "date"
+224:04284	1	Lord Marcel, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Marcel, I am terribly sorry, but something has come up. Please allow me to cancel today's date.	settled term "date"
+225:020e9	2		Let's see...	was empty
+225:02188	2		As for {155:0}...	was empty
+225:0463c	2		The Park, huh...	was empty
+225:04803	2		The Forest Lake, huh...	was empty
+225:024f0	2	You ever hear one? They say he cracks jokes sometimes. I can't tell which parts are the jokes, though. Not a clue.	Have you heard? They say he cracks jokes sometimes. I can't tell which parts are the jokes, though. Not a clue.	"ever hear one" had nothing to refer to
+225:02a74	2	I can't even be bothered to fight him. Whatever I say, he just listens, cool as can be. That's kinda nice, you know?	I can't even work up the urge to pick a fight with him. Whatever I say, he just listens, cool as can be. That's kinda nice, you know?	"can't be bothered" sounded dismissive
+225:03213	2	Well, he seems to be putting up with you Queen Candidates without getting too into it.	Well, seems like he's humoring you Queen Candidates and just going through the motions.	"putting up with" added dislike
+225:03fd1	1	You and me had plans today, right?/I'll ask him to go somewhere/I'll turn him down	You and me have a date today, right?/I'll ask him to go somewhere/I'll turn him down	settled term "date"
+225:04022	1	Um, Lord Zephel, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Zephel, about our date today... Something's come up, so... {143:750}I'm sorry.	settled term "date"
+225:04725	2	I'm not in the mood today. {143:500}{64:F2}If you get that, then hurry up and go home.	I'm not in the mood today. {143:500}{64:F2}Got that? Then hurry up and go home.	stiff "if you get that"
+225:0487e	2	I don't feel like going to the lake. Today's plans are off.	I don't feel like going to the lake. Today's date is off.	settled term "date"
+225:04b80	2	I'm calling off today's plans.	I'm calling off today's date.	settled term "date"
+226:03872	1	I gotta hand it to her, she's amazingly clueless. And even somebody like that gets to be a Queen Candidate.	I gotta hand it to her, she's unbelievably happy-go-lucky. And even somebody like that gets to be a Queen Candidate.	carefree, not clueless
+226:03911	1	There's something about {30}. I just can't leave her alone. {143:500}She's working hard at the exam, too.	There's something about {30}. I can't help wanting to look out for her. {143:500}She's working hard at the exam, too.	"can't leave her alone" was ambiguous
+226:040a7	1	You and me had plans today, right?/I shall invite him somewhere/I shall decline	You and me have a date today, right?/I shall invite him somewhere/I shall decline	settled term "date"
+226:040fa	1	Lord Zephel, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Zephel, I am terribly sorry, but something has come up. Please allow me to cancel today's date.	settled term "date"
+227:021b2	2		As for {155:0}...	was empty
+227:022f7	2	Looking like that, even the fun things will run away from him.	With a face like that, even the fun things will run away from him.	dangling modifier
+227:0423c	1	Hi there, {29}. Today's the day/we made plans for, isn't it?/I'll ask him to go somewhere/I'll turn him down	Hi there, {29}. You and I/have a date today, don't we?/I'll ask him to go somewhere/I'll turn him down	settled term "date"
+227:0429d	1	Um, Lord Olivie, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Olivie, about our date today... Something's come up, so... {143:750}I'm sorry.	settled term "date"
+227:04737	2	Why don't you go home and get some sleep for today?	Why don't you go on home and get some sleep today?	awkward "sleep for today"
+227:04aee	2	Hmm, it's nice of you to ask, but I don't feel like going all the way to the lake. Let's say we never made any plans.	Hmm, it's nice of you to ask, but I don't feel like going all the way to the lake. Let's say we never made a date.	settled term "date"
+227:04e0d	2	I'll pass this time, so let's say we never made any plans, either.	I'll pass this time, so let's say we never made a date, either.	settled term "date"
+228:007a8	1		We meet again, {29}.	was empty
+228:0057e	1	I do think being a Queen Candidate is a big deal, but does it really have to mean being so tense all the time?	I do think it's tough being a Queen Candidate, but does it really have to mean being so tense all the time?	"a big deal" missed the hardship
+228:0424a	1	Hi there, {29}. Today's the day/we made plans for, isn't it?/I shall invite him somewhere/I shall decline	Hi there, {29}. You and I/have a date today, don't we?/I shall invite him somewhere/I shall decline	settled term "date"
+228:042ad	1	Lord Olivie, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Olivie, I am terribly sorry, but something has come up. Please allow me to cancel today's date.	settled term "date"
+229:022a5	2		As for {155:0}...	was empty
+229:0412f	1		Hello, {29}.	was empty
+229:04722	1	Today is the day we made plans/for, if I'm not mistaken?/I'll ask him to go somewhere/I'll turn him down	If I'm not mistaken, you and I/have a date today, don't we?/I'll ask him to go somewhere/I'll turn him down	settled term "date"
+229:04786	1	Um, Lord Luva, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Luva, about our date today... Something's come up, so... {143:750}I'm sorry.	settled term "date"
+229:04f48	2	Um, I'm not in that sort of mood today. And after you went and invited me, too. I'm so very sorry.	Um, I'm not in that sort of mood today. And after you were kind enough to invite me, too. I'm so very sorry.	"went and invited me" sounded like a complaint
+229:050ee	2	I'm sorry, but please consider today's plans canceled.	I'm sorry, but please consider today's date canceled.	settled term "date"
+229:0518d	2	I'm sorry, after you went and invited me.	I'm sorry, when you were kind enough to invite me.	"went and invited me" sounded like a complaint
+229:053f7	2	I'm very sorry, but please consider today's plans canceled as well.	I'm very sorry, but please consider today's date canceled as well.	settled term "date"
+230:018bd	1		Do you wish with all your heart/to become Queen?/Of course. I am a Queen Candidate/In truth, I have wavered...	was empty
+230:04859	1	Today is the day we made plans/for, if I'm not mistaken?/I shall invite him somewhere/I shall decline	If I'm not mistaken, you and I/have a date today, don't we?/I shall invite him somewhere/I shall decline	settled term "date"
+230:048bf	1	Lord Luva, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Luva, I am terribly sorry, but something has come up. Please allow me to cancel today's date.	settled term "date"
+187:04c5c	1	With this, I shall.../Place it on top of the cabinet/Send it home	I shall take this and.../Place it on top of the cabinet/Send it home	question line did not lead into the options
+187:073f7	1	I am quite tired for today./Shall I go home and rest?/Yes, I believe I shall/No, I'd rather not	I am quite worn out for today./Shall I go home and rest?/Yes, I believe I shall/No, I'd rather not	"tired for today"
+163:05241	1	Really? Then how about Forest Lake?/Yes, let's!/Maybe the Park instead...?	Oh? Then how about the Forest Lake?/Yes, let's!/Maybe the Park instead...?	article; first word shortened to fit one line
+193:03a4b	1	But you know, I want no part of carrying on like that. Let's go home today and try again some other time.	But you know, I want no part of carrying on like that. I'll head home today and try again some other time.	subject: he decides for himself
+193:03bcb	1	Somehow our feelings just don't seem to mesh today.	Somehow our feelings just don't seem to mesh.	added "today" removed
+193:055b1	1	Even to me, he's a good guy.	Even I think he's a good guy.	unnatural phrase
+193:17ac5	1	You look only ahead, always. Seen by anyone's eyes, that bearing of yours is beautiful.	You look only ahead, always. In anyone's eyes, that bearing of yours is beautiful.	awkward passive
+193:188e3	1	Unlike the resolute girl you always are... Even this side of you, when you blush, begins to seem cute to me.	So unlike your usual resolute self... Even this side of you, when you blush, begins to seem cute to me.	dangling comparison
+171:038a0	1	I used to think big flowers just stink too strong, and they're too loud and stuff.	I used to think big flowers smelled too strong, and they were too loud and stuff.	grammar
+172:03ac8	1	I don't drink it all that often, so that's how I feel even more.	I don't drink it all that often, so I feel that way all the more.	garbled comparison
+172:03cdb	1	I love it, too. Looks like you and I get along.	I love it, too. Looks like you and I have the same tastes.	wrong sense of the term: shared taste, not friendliness
+172:04e57	1		Oh, I see.	was untranslated
+173:01403	2		See ya.	was untranslated
+173:028cd	1	Does it not look as though Her Majesty is telling us never to forget hope, whatever the time?	Does it not look as though Her Majesty is telling us never to forget hope, no matter how things may stand?	"whatever the time" read as the hour
+198:00f90	1	I thought it over in my own way and decided, let's go somewhere different from usual. {143:750}That's all.	I thought it over in my own way. Let's go somewhere different from usual... {143:750}That's what I came up with.	dismissive "That's all" was added
+198:013a9	1	Yes, that is so.	Yes, indeed I am.	did not answer "aren't you?"
+198:03bb4	1	But you look like you get that. I guess that's you for you.	But you look like you get that. Gotta hand it to you.	unidiomatic
+198:03c0b	1	It's a little bitter, or, like, tart, but this taste just gets me.	It's a little bitter, or, like, tart, but I just can't get enough of this taste.	"gets me" unclear
+199:0083d	1		What is it?	was untranslated
+199:00e11	1	Huh!	Huh?!	read as a scoff
+199:04fc6	1	I see. An answer worthy of you. That is as a Queen Candidate should be.	I see. An answer so very like you. That is how a Queen Candidate should be.	"worthy of" was not in the source
+213:0376b	1	You did this? You made it for my sake...	This is your own work? You made it for my sake...	"You did this?" read as an accusation
+214:0395f	1	You did this? You went to the trouble of making it just for me...	This is your own work? You went to the trouble of making it just for me...	"You did this?" read as an accusation
+214:01999	1	To make your own position clear, and to your advantage, you would do well to know what others are doing.	To make your own position both clear and advantageous, you would do well to know what others are doing.	"clear, and to your advantage" did not attach to "position"
+167:1b1c8	2	I meant to be questioning you as a Guardian, yet a little of my personal feelings crept in. In me, of all people.	I meant to be questioning you as a Guardian, yet a little of my personal feelings crept in. I, of all people.	"In me" did not parse
+167:025f9	2	I'm really happy I could come to the park with you like this.	I'm really happy I could come to the Park with you like this.	term: Park
+167:0268f	2	I am so glad I could come to the park with you. Shall we go over to that bench?	I am so glad I could come to the Park with you. Shall we go over to that bench?	term: Park
+167:02704	2	To think I'd be coming to the park with you, little lady.	To think I'd be coming to the Park with you, little lady.	term: Park
+167:027ef	2	Well, since we came all the way to the park, might as well have a look around.	Well, since we came all the way to the Park, might as well have a look around.	term: Park
+167:05405	2	Right now you're taking a walk in the park with me, and we're talking lots and lots, right, {29}?	Right now you're taking a walk in the Park with me, and we're talking lots and lots, right, {29}?	term: Park
+167:05760	2	It's fun to have a leisurely talk in the park like this, but you are one of the Queen Candidates, after all.	It's fun to have a leisurely talk in the Park like this, but you are one of the Queen Candidates, after all.	term: Park
+167:05e5b	1	I think there are many things you ought to do before coming to the park alone with someone. Let us go home for the day.	I think there are many things you ought to do before coming to the Park alone with someone. Let us go home for the day.	term: Park
+215:00cd8	2	You cancel your earlier request?/Yes!/No!	Cancel your earlier request, then?/Yes!/No!	broken question
+215:018ba	1	But do not forget that without the efforts of the people themselves, there can be no development... {143:750}none.	But without the efforts of the people themselves, there can be no development. Take care not to forget... {143:750}that.	"there can be no development... none" was not in the source; pause belongs to "do not forget"
+215:0311b	1	When I visited your room the other day, we spoke of the sound a shooting star makes. Today, in place of a star...	When I visited your room the other day, we spoke of the sound a shooting star makes. Today, in place of a star, this...	object of the unfinished sentence restored
+215:03621	2	Out...	Going out...	"Out..." alone was unclear
+170:00050	1	Well, is that you? Do you have some question for me, the next Queen?	Well, if it isn't you. Do you have some question for me, the next Queen?	"is that you?" reads as not recognizing her
+170:00234	1	Is there something you need?/I want to hear you talk!/It's nothing	Is there something you need?/Tell me about something!/It's nothing	she asks for a story, not to hear the voice
+170:0430d	1	You had better go home and rest for today.	You had better go home for the day and rest.	"rest for today"
+170:0436f	1	Oh? You look very tired. You had better go home and rest for today.	Oh? You look very tired. You had better go home for the day and rest.	"rest for today"
+216:00df4	2	You cancel your earlier request?/Yes/No	Cancel your earlier request, then?/Yes/No	broken question
+216:0145e	1	Do you like/to go out?/Yes, I do/Not especially	Do you like/going out?/Yes, I do/Not especially	natural phrasing, same as the other banks
+216:03307	1	...In your room the other day, we spoke of the sky at dawn. The stars that shine at night fade fleetingly with the morning light.	...In your room the other day, we spoke of the sky at dawn. The stars that shine at night are fleeting, and vanish with the morning light.	"fade fleetingly" misused the adverb
+196:00ffc	1	She's what people's hearts can lean on, and she loves us all. She's a really wonderful person, isn't she?	She's someone people everywhere can lean on in their hearts, and she loves us all. She's a really wonderful person, isn't she?	clumsy
+196:0229a	1	You don't want to talk?/Yes, never mind/On the contrary, I shall hear it	You don't want to talk?/No, that is quite all right/On the contrary, I shall hear it	yes/no polarity was wrong in English
+196:03bec	1	I'd love to become a Queen that people say is just like me.	I'd love to become the kind of Queen where people say, "That's so like her."	meaning was unclear
+196:0431a	1	I think you should go home and rest for today.	I think you should go home for the day and rest.	"rest for today"
+196:0438a	1	Huh? {29}, you look really tired. I think you should go home and rest for today.	Huh? {29}, you look really tired. I think you should go home for the day and rest.	"rest for today"
+219:00a76	7		Yes, please, Lord Lumiale!	line had no translation
+219:023e1	2		As for {155:0}...	line had no translation
+219:00a09	14	Is that so...?	I see...	resigned acceptance, not doubt
+219:0496a	7	Let's go outside!	Let's go out!	repeats the option just chosen
+219:014b5	3	What shall we/talk about?/What I think/What Lord Lumiale thinks	What shall we/talk about?/What I think/What you think, Lord Lumiale	spoken to Lumiale; same form as the other Guardians
+220:01656	1	Do you like/to go out?/Yes, I do/Not especially	Do you like/going out?/Yes, I do/Not especially	natural phrasing, same as the other banks
+220:04d72	7	Shall we make it the Park?	Shall we go to the Park?	repeats the option just chosen
+221:00d0f	1		So, what can I do for you?/Please lend me your power!/I came to talk with you!	line had no translation
+221:030f4	2	I'm sure the day will come when you can see how he really feels too, little lady.	I'm sure the day will come, little lady, when you can see how he really feels, too.	"too" was attached to him instead of the listener
+221:03d0d	1	She's really not my type. I don't care for her.	She's really not my type. She rubs me the wrong way.	"I don't care for her" softened the dislike
+227:03d79	1	You do some awful things, too. I'll keep it a secret for you, but you think good and hard about what you've done. Good and hard, {143:750}okay?	That's a pretty awful thing you're doing. I'll keep it secret for you, but you think good and hard about what you did. Good and hard, {143:750}okay?	"some awful things, too" misread the particle
+223:01fe3	2	I know I shouldn't think things like that, but he kinda makes me uneasy.	I know I shouldn't think things like that, but I kinda have trouble with him.	same wording as Marcel's other lines on people
+226:03872	1	I gotta hand it to her, she's unbelievably happy-go-lucky. And even somebody like that gets to be a Queen Candidate.	I gotta hand it to her, she's an amazing airhead. And even somebody like that gets to be a Queen Candidate.	same word as in 168
+194:1204d	1	What a joke to make!? {143:500}{56:F3}Honestly, Lord Oscar...{157}	What a joke to make?! {143:500}{56:F3}Honestly, Lord Oscar...{157}	"?!" is the usual form
+194:1564a	1	Wouldn't I be good enough for you?/Oh, but...{157}/What a thing for a Guardian/to say!?	Wouldn't I be good enough for you?/Oh, but...{157}/What a thing for a Guardian/to say?!	"?!" is the usual form
+188:02370	1	For that reason, I too received a special education from an early age. It is no great matter.	For that reason, I too received an elite education from an early age. It is no great matter.	accuracy: "special education" has the wrong sense in English
+188:024bf	1	The truth is, my father's a nobleman, and my mother wasn't. So... {143:750}it sounds like they went through a lot.	The truth is, my father's a nobleman, but my mother isn't. So... {143:750}it sounds like they went through a lot.	editorial: tense clash
+188:028a4	1	My home? Y'know that {29:_LAND}... {143:750}you're raising now? {143:500}Maybe it's kinda like that.	My home? That place you're raising now, {29:_LAND}... {143:750}was it? {143:500}Maybe it's kinda like that.	accuracy: he is unsure of the name
+188:03173	1	Prize your honor. Despise cowardice and lingering regrets. My father was my guidepost.	Prize your honor. Despise cowardly, faint-hearted conduct. My father was my guidepost.	accuracy: the set phrase means craven conduct, not regrets
+188:04a31	1	...Let me see. As I thought, I find a gentle, considerate person pleasing.	...Let me see. A gentle, considerate person is what pleases me, after all.	editorial: stilted "As I thought"
+188:04c2f	1	If she comes to love me, then I like every one of them, {143:500}{62:F1}little lady.	As long as they'll fall for me, I love every one of them, {143:500}{62:F1}little lady.	editorial: she/them mismatch
+188:051c9	1	I like an intelligent person. Not only among women.	An intelligent person is agreeable. And I do not mean women alone.	editorial: broken fragment
+188:060c9	1	...Huh? Maybe that doesn't count as talking about my ideal woman. {143:500}{65:F1}Oh, well! Kyahaha!	...Huh? Maybe that doesn't count as talking about my ideal woman. {143:500}{65:F1}Oh, well! Ahahaha!	consistency: Olivie's laugh
+188:008e1	1	So you've still got it on display. That's a bit of a surprise, but... {143:500}{65:F1}Kyahaha! I'm happy, you know.	So you've still got it on display. That's a bit of a surprise, but... {143:500}{65:F1}Ahahaha! I'm happy, you know.	consistency: Olivie's laugh
+188:07237	1	That subject again...? {143:750}Let me see. It's not quite trouble, but there are people who are beyond my understanding.	That subject again...? {143:750}Let me see. Rather than having trouble with them, there are people who are beyond my understanding.	editorial: unclear English
+188:0d548	1	I cannot stop others from eating it, but as for myself, I doubt I shall ever have it again.	I cannot stop others from eating it, but as for myself, I doubt that I shall ever partake of it.	accuracy: "again" was added
+188:0deae	1	Oh my, that subject again? It really seems to be on your mind.	Well, well, that subject again? It really seems to be on your mind.	voice: Oscar's usual wording
+188:0e611	1	I, too, have foods that, rather than disliking, I would say I have trouble with.	I, too, have foods I have trouble with, though I would not go so far as to say I dislike them.	editorial: broken syntax
+188:0e6f7	1	neither can I think it a good thing to force oneself to eat what one dislikes.	I cannot think it a good thing, either, to force oneself to eat what one dislikes.	editorial: "but... neither can I" does not join
+188:0f119	1	A heart that hates injustice like fire, and one that judges sin like ice. Merciless, that's what I am. I'm the Guardian of Fire.	A heart that hates injustice, hot as fire, and one that judges sin, cold as ice. Merciless, that's what I am. I'm the Guardian of Fire.	accuracy: read as hating injustice the way one hates fire
+188:0fdae	1	Dressing up is my policy. That's the one thing I'm not about to give up for anyone.	Dressing up is a matter of principle for me. That's the one thing I'm not about to give up for anyone.	editorial: false friend "policy"
+188:1242e	1	Don't ask me things that are hard to answer, little lady. It does make it tough to get close to girls.	That's a hard thing to answer, little lady. It is a job that makes it tough to get close to girls.	accuracy: a remark, not a prohibition; he answers it
+188:13b62	1	Who I talk to and what about change with my mood, too, after all.	Who I want to talk to, and what about, depends on my mood, too, after all.	editorial: hard to parse
+188:1436a	1	How does {29:_LAND} look in your eyes, Lord {155:0}?	How does {29:_LAND} look to your eyes, Lord {155:0}?	editorial: "look in your eyes" misreads
+188:14bad	1	Their future rests in the palm of your hand. I would not have you neglect their nurturing.	Their future rests in the palm of your hand. I would not have you neglect to nurture them.	editorial: "neglect their nurturing"
+188:162dc	1	They never get boring to watch. I guess you'd call 'em selfish{143:750} ...Yeah, right, they've all got strong personalities.	They never get boring to watch. I guess you'd call 'em selfish{143:750} ...No, that's it, they've all got strong personalities.	accuracy: "Yeah, right" reads as sarcasm
+188:17589	1	You were both chosen as having the makings of a Queen. I am sure that you would be a splendid one.	You were both chosen as having the makings of a Queen. I am sure that either of you would be a splendid one.	editorial: both candidates are meant
+188:17641	1	And a Queen Candidate is a Queen in the egg. You should give your love to the people of your continent, little lady.	And a Queen Candidate is a Queen still waiting to hatch. You should give your love to the people of your continent, little lady.	editorial: image unclear
+188:1808e	1	Now that I think of it, he did say Sunday. Perhaps I shall pay him a visit this time.	Now that I think of it, he did say Sunday. Perhaps I shall pay him a visit then.	accuracy: next time, not "this time"
+189:00a2c	1	If you wish to pass your time worthwhile, will you come with me?	If you wish to spend your time in a worthwhile way, will you come with me?	editorial: ungrammatical
+189:00d55	1	I figured you might be bored, so I came to check on you. You oughta be grateful.	I figured you might be bored, so I did you a favor and came to check on you.	accuracy: added sentence removed, attitude kept
+189:01fb3	1	Oh my, marguerite daisies... For me?	Oh my, marguerites... For me?	term: flower table, bank 197
+189:020ff	1	Oh my, these are... {143:750}Cherry blossoms, aren't they? How beautiful.	Oh my, these are... {143:750}cherry blossoms, aren't they? How beautiful.	proof: capital in mid-sentence
+190:04137	1	Umm, you'd like to be closer/to {155:0}, right?/Yes/No, that is not it	Umm, I should be closer/to {155:0}, right?/Yes/No, that is not it	accuracy: direction reversed; Luva is the one who grows closer
+193:07824	1	I did not think you would not know...	To think that you do not know...	clumsy double negative
+193:12818	1	Dia was a Queen Candidate alongside Her Majesty. Now she serves admirably as Aide... I hear the two were the best of friends.	Dia was a Queen Candidate alongside Her Majesty. Now she serves admirably as Queen's Aide... I hear the two were the best of friends.	glossary term
+197:01a76	1	I'm not interested in flowers or anything, but... {143:750}{64:ACT_LAU_R}{64:F1}...if it makes you happy, I guess it's okay.	I'm not interested in flowers or anything, but... {143:750}{64:ACT_LAU_R}{64:F1}if it makes you happy, I guess it's okay.	doubled ellipsis
+175:0117f	2	Still, those little ladies might be a bit too young for Oscar of the Flames.	Still, those little ladies might be a bit too young for Oscar of Fire.	same epithet as in banks 154 and 209
+205:007fd	1	I must get well soon... The Queen's Exam, so important, and {29:_LAND} are waiting for me...	I must get well soon... The all-important Queen's Exam and {29:_LAND} are waiting for me...	clumsy word order
+205:00c33	1	...Don't make me worry so much. When {53} told me you'd collapsed, I thought my breath would stop.	...Don't make me worry so much. When {53} told me you'd collapsed, I thought I'd stop breathing.	unidiomatic
+205:0118f	1	Yes, it was. {29}, if you are unwell, you may as well take the whole day to rest.	Yes, it was. {29}, if you are unwell, it would do no harm to rest for a day.	"may as well" sounded grudging
+208:0222c	1	It gets pitch dark at night, right? You can't see your feet very well, and isn't it kind of scary?	It gets pitch dark at night, right? It's hard to see where you're stepping, and isn't it kind of scary?	"can't see your feet" is too literal
+209:00a2f	1		I most humbly accept the throne of the Queen.	was empty
+209:04fd7	1		I humbly accept the throne of the Queen.	was empty
+209:01516	1	{29}... {143:750}I'm glad I met you. I don't like exams, but this one was fun.	{29}... {143:750}I'm glad I met you. I never liked exams, but this one was fun.	tense
+209:0286c	1	"Little lady"... {143:750}I can't call you that anymore, can I. {143:750}Your Majesty, congratulations on your accession.{143:2750}	"Little lady"... {143:750}I can't call you that anymore, can I? {143:750}Your Majesty, congratulations on your accession.{143:2750}	punctuation
+209:02f02	1	So I want you to remember this. {143:500}There was one person, at the least, who was always watching you...{143:2750}	So I want you to remember this. {143:500}There was at least one person who was always watching you...{143:2750}	idiom, same as 183:02db2
+209:04a30	1	That's such a you choice to make. {143:750}You do your best, now. I'll be rooting for you.{143:3500}	Choosing that is just so like you. {143:750}You do your best, now. I'll be rooting for you.{143:3500}	ungrammatical slang
+209:04e4d	1	I see, so you're leaving. You choose your own destiny yourself... huh. {143:750}{65:F1}See you, {29}.	I see, so you're leaving. Choosing your own destiny... huh. {143:750}{65:F1}See you, {29}.	redundant wording
+210:001b0	1	My lady!! Lady {30} may have forgotten all about today.	My lady!! Miss {30} may have forgotten all about today.	Nanny calls Angelique "Miss"
+210:005c0	1		What will you do if coming to call for you becomes a habit of mine?	was empty
+210:00729	1		Honestly, you really are hopeless. Thanks to you, coming to call for you has become a habit of mine.	was empty
+212:018e3	1	If you use it then, you can choose the answer "neither one". ...But	If you use it then, you can choose the answer "neither one." ...But	punctuation style
+212:0193c	1	when you're choosing between "yes" and "no", using the X button means you've chosen "no".	when you're choosing between "yes" and "no," using the X button means you've chosen "no."	punctuation style
+212:02870	1	Do you wish to know?/If you would be so kind/Never mind, after all	Do you wish to know?/If you would be so kind/On second thought, no, thank you	unnatural option
+212:039fd	1		Good day to you.	was empty
+167:01263	2	Well, very well. Perhaps I was mistaken. If you will excuse me.	Very well. Perhaps I was mistaken. If you will excuse me.	"Well, very well"
+167:0d2c3	2	Yes? I'm glad I asked. I was getting tired of walking, too. Let's call it a day, okay?	Oh, you are? I'm glad I asked. I was getting tired of walking, too. Let's call it a day, okay?	"Yes?" did not answer the choice
+167:1587c	2	When I think that once I quit being a Guardian I can live so much more freely than now, I get all excited.	Once I quit being a Guardian, I can live so much more freely than I do now. Just thinking about it gets me all excited.	tangled sentence
+170:00201	1	Oh, {29}. We meet often today, don't we?	Oh, {29}. We keep running into each other today, don't we?	unnatural
+170:01dc8	1	But he may surprisingly be the type who will do anything for you if you flatter him.	But he may turn out to be the type who will do anything for you if you flatter him.	unnatural
+170:03b9e	1	He must be someone who cares for me more than for anything else. ...{143:750}After all, you know.	He must be someone who cares for me more than anything else. ...{143:750}After all, you know.	grammar
+213:02135	2	As one of the younger generation of Guardians, I hope he will continue to do his duty well.	I hope that he will continue to do his duty well, as one of the younger generation of Guardians.	opening phrase attached to Julious instead of the Guardian he describes
+213:01a7d	1	As a Queen Candidate, it is only natural that you take the exam seriously and always give it your all.	You are a Queen Candidate. It is only natural that you take the exam seriously and always give it your all.	dangling opening phrase
+214:03636	1	You come here often today, {29}.	You have come here often today, {29}.	tense
+215:023e5	2	For all appearances, he is very attentive... {143:750}He is quick to make a joke of it, but few can be so perceptive.	Despite appearances, he is very attentive... {143:750}He is quick to make a joke of it, but few can be so perceptive.	"For all appearances" lost the contrast in the source
+176:008d9	1	That Rosalia!{143:500}{80:F5} "May the best girl win, fair and square!"{143:500}{80:F0} she says.{143:500}{80:F4} Heehee.	That Rosalia!{143:500}{80:F5} "May the best girl win, fair and square!"{143:500}{80:F0} she says.{143:500}{80:F4} Hee hee.	consistent spelling of laughs and "?!"
+177:00c11	1	I really admire you.{56:ACT_LAU_R}{80:F1} Heehee. Let's do our best, both of us!	I really admire you.{56:ACT_LAU_R}{80:F1} Hee hee. Let's do our best, both of us!	consistent spelling of laughs and "?!"
+179:015e0	1	Really!? So, is she okay?	Really?! So, is she okay?	consistent spelling of laughs and "?!"
+180:00bc7	1	...Oh, there's just no talking to you. Me, "kind"...?{143:750} Are you stupid!?	...Oh, there's just no talking to you. Me, "kind"...?{143:750} Are you stupid?!	consistent spelling of laughs and "?!"
+181:00a40	1	Oh...{143:750} Rosalia!? Where in the world is she going?	Oh...{143:750} Rosalia?! Where in the world is she going?	consistent spelling of laughs and "?!"
+181:00acb	2	{53}!?	{53}?!	consistent spelling of laughs and "?!"
+182:020b9	1	It looks like something. Ummm...{143:500} Let's seeee...{143:500} Oh, I know!{143:500}{63:F1} Heehee.	It looks like something. Ummm...{143:500} Let's seeee...{143:500} Oh, I know!{143:500}{63:F1} Hee hee.	consistent spelling of laughs and "?!"
+202:003b4	1	Heehee, I'm so happy I get to chat with you, {54}.	Hee hee, I'm so happy I get to chat with you, {54}.	consistent spelling of laughs and "?!"
+202:00e95	1	Huh...!?	Huh...?!	consistent spelling of laughs and "?!"
+203:00768	1	But I'm not alone, am I? I've got you, {54}.{143:500}{80:F4} ...Heehee.	But I'm not alone, am I? I've got you, {54}.{143:500}{80:F4} ...Hee hee.	consistent spelling of laughs and "?!"
+203:00c81	1	Heehee, I'm going to try my very hardest, too.	Hee hee, I'm going to try my very hardest, too.	consistent spelling of laughs and "?!"
+204:02f4f	1	Heehee, I'm starting to sound like I'm lecturing you. It really doesn't matter to me either way, but...	Hee hee, I'm starting to sound like I'm lecturing you. It really doesn't matter to me either way, but...	consistent spelling of laughs and "?!"
+205:00380	1	{30}!?	{30}?!	consistent spelling of laughs and "?!"
+205:0087e	1	Lord {156:2001}!?{164}{143:75}{163}{143:75}{164}{143:75}{163}{143:125} Whatever are you doing here...?	Lord {156:2001}?!{164}{143:75}{163}{143:75}{164}{143:75}{163}{143:125} Whatever are you doing here...?	consistent spelling of laughs and "?!"
+205:00a87	1	{54}! Are you okay!?	{54}! Are you okay?!	consistent spelling of laughs and "?!"
+206:00b1c	1	That girl and I are rivals. We're meant to compete and kick each other down!?{143:750} And yet I like taking care of people?	That girl and I are rivals. We're meant to compete and kick each other down?!{143:750} And yet I like taking care of people?	consistent spelling of laughs and "?!"
+208:019de	1	Along with this color, your eyes will be burned into my heart, too. Heehee. Shall we stay like this for a while longer?	Along with this color, your eyes will be burned into my heart, too. Hee hee. Shall we stay like this for a while longer?	consistent spelling of laughs and "?!"
+217:0438c	2	I don't really feel like going all the way to the lake. Sorry, {29}, when you went to the trouble of inviting me.	I don't really feel like going all the way to the lake. Sorry, {29}, after you went to the trouble of inviting me.	"Sorry, when" did not join up
+218:018d0	1	If you want a change of pace, going outside's the best thing. It really clears your heart.	If you want a change of pace, going outside's the best thing. It really lifts your spirits.	"clears your heart" is not idiomatic
+218:019a1	1	The Queen's Exam is like sports. It's important to pace your strength.	The Queen's Exam is like sports. It's important to pace yourself.	"pace your strength" is not idiomatic
+219:04f0d	2	I do not feel inclined to go today. {143:750}I am sorry, when you were kind enough to invite me...	I do not feel inclined to go today. {143:750}I am sorry, after you were kind enough to invite me...	"I am sorry, when" did not join up
+188:07237	1	That subject again...? {143:750}Let me see. Rather than having trouble with them, there are people who are beyond my understanding.	That subject again...? {143:750}Let me see. There are people I'd say are beyond my understanding, rather than ones I have trouble with.	editorial: reads more clearly than the first fix
+166:0405c	1	So we meet again.	Looks like we meet again.	kept distinct from Rosalia's wording in 192:042c5
+227:02f8f	2	He's reeeally not honest with himself. When somebody's that contrary, it actually gets funny. He's worth teasing.	He's reeeally not honest with himself. When somebody's that contrary, it actually gets funny. He's such fun to tease.	"worth teasing" was too literal
+227:04d55	2	Since you went and asked, maybe I'll go.	Since you were nice enough to ask, maybe I'll go.	"went and asked" sounded like a complaint
+223:028b5	2	I wonder why? Maybe I'm just not good with people like him.	I wonder why? Maybe he's just the kind of person I have trouble with.	same wording as Marcel's other lines on people
+188:0613d	1	What my ideal woman is really is a difficult question. Yes, I do think so.	The question of my ideal woman really is a difficult one. Yes, I do think so.	editorial: "is really is" misreads
+188:04ae4	1	And so, a person who has that kind of gentleness is the one who is truly beautiful... {143:750}That is what I believe.	And so, a person who has such kindness is the one who is truly beautiful... {143:750}That is what I believe.	consistency: same word as "kindness" in the line before
+188:0d474	1	It is less a matter of dislike, but there is something I do not wish to eat. I am afraid I cannot manage foie gras.	There is something that I do not so much dislike as not wish to eat. I am afraid I cannot manage foie gras.	editorial: broken comparison
+188:1923f	1	No matter how hard things get, sleep a night and have a lovely dream, and the next day, you'll feel better.	However rough things are, sleep through the night and have a lovely dream, and you'll feel better the next day.	editorial: "sleep a night"
+212:01cbc	1	Okay, {29}, what/shall we talk about?/What I think/What Lord Randy thinks	Okay, {29}, what/shall we talk about?/What I think/What you think, Lord Randy	same menu as in banks 217 and 218
+175:01666	2	Ohh, so I have to go after all, don't I? But I've got a feeling this is going to be fun{143:750}{144:451}...maybe?	Ohh, so I have to go after all, don't I? But I've got a feeling this is going to be fun{143:750}{144:451}... maybe?	spacing
+179:00529	1	And I am telling you that that is precisely what's none of your business.	And I am telling you, that is exactly what I mean by "mind your own business."	answers her earlier line
+183:00060	2	Thank you, {29}. Because of you, the moving of the stars is safely complete. {143:750}The world has been saved.	Thank you, {29}. Thanks to you, the moving of the stars is safely complete. {143:750}The world has been saved.	"because of you" sounds like blame
+211:0008c	1	Her Majesty is?! {143:500}{56:F2}We are going, Angelique!!	Her Majesty is?! {143:500}{56:F2}Come along, Angelique!!	stiff for an order
+186:00c86	1	So, {29}, what do you/want me to explain?/Please lend me your power!/I came to talk!	So, {29}, what do you/want me to explain?/Please lend me your power!/I came to talk with you!	same menu as in banks 213-229
+212:00cb5	1	Now then, {29},/what shall I explain?/May I ask for your power?/I came to talk with you	Now then, {29},/what shall I explain?/Might you lend me your power?/I have come to talk with you	same menu as in banks 214-230
+186:00f66	1	You want to nurture a little. Leave it to me.	A little nurturing, right? Leave it to me.	same line as in bank 217
+186:00f9b	1	You want to nurture a lot. Leave it to me.	A lot of nurturing, right? Leave it to me.	same line as in bank 217
+186:01161	1	You want to sabotage a little. ...{143:750}Well, since it's you asking.	A little sabotage, right? ...{143:750}Well, since it's you asking.	matches bank 217
+186:011a2	1	You want to sabotage a lot. ...{143:750}Well, since it's you asking.	A lot of sabotage, right? ...{143:750}Well, since it's you asking.	matches bank 217
+188:00d43	1	Green Tea: {155:0} left./Green tea really must be served in a Japanese teacup. It has such character.	Green Tea: {155:0} left./Green tea really must be served in a proper handleless teacup. It has such character.	setting: no Japan in this world; same wording as bank 162
+188:16b4e	1	And having done so, I want you to do your best with all your might, so as not to be crushed by the expectations placed on you.	And having done so, I want you to give it all of your might, so as not to be crushed by the expectations placed on you.	editorial: "do your best with all your might" is redundant; as in 162
+188:029fe	1	That again? There's no helping you. {143:500}{65:F0}All right, I'll tell you. Just a little, though.	That again? What am I going to do with you? {143:500}{65:F0}All right, I'll tell you. Just a little, though.	voice: "There's no helping you" is stiff; as in 162
+188:0bf29	1	Food I like? You still haven't heard enough? There's no helping you.	Food I like? You still haven't heard enough? What am I going to do with you?	voice: "There's no helping you" is stiff; as in 162
+188:05cdf	1	You still want to hear more? {143:500}{62:F1}Heh, there's no helping you. {143:500}{62:F0}But I've got nothing left to say.	You still want to hear more? {143:500}{62:F1}Heh, what am I to do with you? {143:500}{62:F0}But I've got nothing left to say.	voice: "There's no helping you" sounds hopeless, he is indulgent
+188:06d18	1	Picking up from the other day? So you do want to hear it. {143:500}{62:F1}There's no helping you.	Picking up from the other day? So you do want to hear it. {143:500}{62:F1}What am I to do with you?	voice: "There's no helping you" sounds hopeless, he is indulgent
+188:0efc5	1	I am very fond of it, so from time to time I go to the Park fountain or Forest Lake for a change of pace.	I am very fond of it, so from time to time I go to the Park fountain or the Forest Lake for a change of pace.	article: "the Forest Lake" as in the rest of the script
+189:05112	1	Then we shall go to Forest Lake./Yes, let us do so/The Park might be preferable...	Then we shall go to the Forest Lake./Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:05161	1	...Is Forest Lake all right?/Yes, let us do so/The Park might be preferable...	...Is the Forest Lake all right?/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:051ac	1	Then how about Forest Lake?/Yes, let us do so/The Park might be preferable...	Then how about the Forest Lake?/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:051fd	1	Then shall we try/Forest Lake?/Yes, let us do so/The Park might be preferable...	Then shall we try/the Forest Lake?/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:0525b	1	I see, little lady. Then shall/we head for Forest Lake?/Yes, let us do so/The Park might be preferable...	I see, little lady. Then shall/we head for the Forest Lake?/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:052c5	1	Really? Then how about Forest Lake?/Yes, let us do so/The Park might be preferable...	Oh? Then how about the Forest Lake?/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script; first word shortened to fit one line, as in 163
+189:0531a	1	Then... let's go to Forest Lake!/Yes, let us do so/The Park might be preferable...	Then... let's go to the Forest Lake!/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:0536d	1	Then how about we go/to Forest Lake?/Yes, let us do so/The Park might be preferable...	Then how about we go/to the Forest Lake?/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:053c9	1	Hmm, let's see. Shall we make it/Forest Lake?/Yes, let us do so/The Park might be preferable...	Hmm, let's see. Shall we make it/the Forest Lake?/Yes, let us do so/The Park might be preferable...	article: "the Forest Lake" as in the rest of the script
+189:05429	1	Then shall we go to the Park?/Yes, let us do so/Forest Lake might be preferable...	Then shall we go to the Park?/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:0547a	1	Shall we go to the Park?/Yes, let us do so/Forest Lake might be preferable...	Shall we go to the Park?/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:054c3	1	Okay, then shall we go to the Park?/Yes, let us do so/Forest Lake might be preferable...	Okay, then shall we go to the Park?/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:0551a	1	Then would the Park suit you?/Yes, let us do so/Forest Lake might be preferable...	Then would the Park suit you?/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:05573	1	Little lady, how about the Park?/Yes, let us do so/Forest Lake might be preferable...	Little lady, how about the Park?/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:055ca	1	I'd like to go to the Park!/Yes, let us do so/Forest Lake might be preferable...	I'd like to go to the Park!/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:05619	1	Guess we've got no choice./...Okay, the Park! The Park it is!/Yes, let us do so/Forest Lake might be preferable...	Guess we've got no choice./...Okay, the Park! The Park it is!/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:0567d	1	Let me see.../Then shall we make it the Park?/Yes, let us do so/Forest Lake might be preferable...	Let me see.../Then shall we make it the Park?/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:056df	1	Err, let me see... How would/the Park be, I wonder?/Yes, let us do so/Forest Lake might be preferable...	Err, let me see... How would/the Park be, I wonder?/Yes, let us do so/The Forest Lake might be better...	article: "the Forest Lake" as in the rest of the script
+189:057b9	1	Where do you wish to go?/Shall we make it the Park?/Shall we make it Forest Lake?	Where do you wish to go?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:05805	1	Where shall we go?/Shall we make it the Park?/Shall we make it Forest Lake?	Where shall we go?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:05849	1	The Park or Forest Lake./Which one shall we go to?/Shall we make it the Park?/Shall we make it Forest Lake?	The Park or the Forest Lake./Which one shall we go to?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:058a8	1	Let me see.../Where shall we go?/Shall we make it the Park?/Shall we make it Forest Lake?	Let me see.../Where shall we go?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:05907	1	If we go out, it's the Park or/Forest Lake. What'll it be?/Shall we make it the Park?/Shall we make it Forest Lake?	If we go out, it's the Park or/the Forest Lake. What'll it be?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:0596e	1	{29},/where do you want to go?/Shall we make it the Park?/Shall we make it Forest Lake?	{29},/where do you want to go?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:059c3	1	Then hurry up and decide/where we're going./Shall we make it the Park?/Shall we make it Forest Lake?	Then hurry up and decide/where we're going./Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:05a22	1	Will you tell me where/you'd like to go?/Shall we make it the Park?/Shall we make it Forest Lake?	Will you tell me where/you'd like to go?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:05a7b	1	Hmm.../Where shall we go?/Shall we make it the Park?/Shall we make it Forest Lake?	Hmm.../Where shall we go?/Shall we go to the Park?/Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:05ad3	1	Shall we make it Forest Lake?	Shall we go to the Forest Lake?	article: "the Forest Lake" as in the rest of the script; option wording as in banks 214-230
+189:05b2e	1	Forest Lake, huh? Then let's go!	The Forest Lake, huh? Then let's go!	article: "the Forest Lake" as in the rest of the script
+189:05b57	1	Forest Lake is so quiet, and it has another name, a lovely one, doesn't it? Then shall we go?	The Forest Lake is so quiet, and it has another name, a lovely one, doesn't it? Then shall we go?	article: "the Forest Lake" as in the rest of the script
+189:05c26	1	Yeah, let's do that! {143:500}{63:F1}Forest Lake's full of nature, and it's so, so pretty!	Yeah, let's do that! {143:500}{63:F1}The Forest Lake's full of nature, and it's so, so pretty!	article: "the Forest Lake" as in the rest of the script
+190:00122	1	Oh, {29}. {143:750}You certainly come by a lot today. Did you want to borrow the power of the stars again?	Oh, {29}. {143:750}You've certainly been by a lot today. Did you want to borrow the power of the stars again?	editorial: tense; as in 164
+190:04660	1	You withdraw it?/I shall withdraw it/I shall not withdraw it	Do you withdraw it?/I shall withdraw it/I shall not withdraw it	editorial: awkward question; as in 164
+158:00e11	1	Go back to your room and get some rest. Then do your best again from tomorrow.	Go back to your room and get some rest. Then do your best again tomorrow.	script-wide: idiom
+159:06440	1	Say, doesn't anyone ever tell you you're fun to watch? Heehee, that's what I thought, anyway.	Say, doesn't anyone ever tell you you're fun to watch? Hee hee, that's what I thought, anyway.	script-wide: one spelling
+161:01af3	1	What should I do?/Go outside/Go to bed for today	What should I do?/Go outside/Go to bed for the night	script-wide: time of day
+162:0f334	1	...The Park fountain, for example, or Forest Lake. The glittering surface and the murmur let me feel how kind and pure water is.	...The Park fountain, for example, or the Forest Lake. The glittering surface and the murmur let me feel how kind and pure water is.	script-wide: article
+162:1808c	1	I guess you haven't, huh? {143:500}{63:F1}Heehee, I bet you'd be surprised if you saw it.	I guess you haven't, huh? {143:500}{63:F1}Hee hee, I bet you'd be surprised if you saw it.	script-wide: one spelling
+163:001b1	2	I see. Then I shall leave for today.	I see. Then I shall leave for the day.	script-wide: "for the day"
+163:00642	2	Very well. I shall go home for today.	Very well. I shall go home for the day.	script-wide: "for the day"
+163:015cb	2	Really? Can't be helped, then. {143:500}{65:F0}I'll head home for today. See you, {29}.	Really? Can't be helped, then. {143:500}{65:F0}I'll head home for the day. See you, {29}.	script-wide: "for the day"
+163:066cc	1	And what do you wish to do?/Let's go outside!/Let's talk here!	And what do you wish to do?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:06722	1	Well... what shall we do?/Let's go outside!/Let's talk here!	Well... what shall we do?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:0676c	1	So, what shall we do today?/Let's go outside!/Let's talk here!	So, what shall we do today?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:067c0	1	Then how shall we/spend today?/Let's go outside!/Let's talk here!	Then how shall we/spend today?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:06827	1	So, what do you want to do today?/Let's go outside!/Let's talk here!	So, what do you want to do today?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:06879	1	Then what shall we play today?/Let's go outside!/Let's talk here!	Then what shall we play today?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:068d3	1	So, what're we doing?/Let's go outside!/Let's talk here!	So, what're we doing?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:06921	1	Then, {29},/what do you want to do today?/Let's go outside!/Let's talk here!	Then, {29},/what do you want to do today?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+163:06983	1	Now then... what shall/we do today?/Let's go outside!/Let's talk here!	Now then... what shall/we do today?/Let's go out!/Let's talk here!	script-wide: matches the answer line
+164:00412	3	Oh, {29}. {143:750}It looks like you don't have enough power. Go home and get some rest for today.	Oh, {29}. {143:750}It looks like you don't have enough power. Go home and get some rest for the day.	script-wide: "for the day"
+164:00a8d	1	...Oh, {29}. {143:750}It looks like you don't have enough power. Go home and get some rest for today.	...Oh, {29}. {143:750}It looks like you don't have enough power. Go home and get some rest for the day.	script-wide: "for the day"
+165:05a18	2	You may go home for today.	You may go home for the day.	script-wide: "for the day"
+165:05a92	2	You may go home for today. Still... {143:750}{30} is late. I wonder what has happened.	You may go home for the day. Still... {143:750}{30} is late. I wonder what has happened.	script-wide: "for the day"
+166:016e2	1	Go back to your room and rest for today.	Go back to your room and rest for the day.	script-wide: "for the day"
+166:01788	1	Go home and rest for today.	Go home and rest for the day.	script-wide: "for the day"
+166:01816	1	It's too bad, but you'd better go home and rest for today.	It's too bad, but you'd better go home and rest for the day.	script-wide: "for the day"
+166:018c8	1	It is a pity, but please go home and rest for today.	It is a pity, but please go home and rest for the day.	script-wide: "for the day"
+166:01a48	1	Why don't you just go home and rest for today?	Why don't you just go home and rest for the day?	script-wide: "for the day"
+166:01b8d	1	Ahh, I don't need excuses. Just go home and rest for today.	Ahh, I don't need excuses. Just go home and rest for the day.	script-wide: "for the day"
+166:062f8	1	{30}, I am going home for today.	{30}, I am going home for the day.	script-wide: "for the day"
+166:0636b	1	{30}, I am going home for today...	{30}, I am going home for the day...	script-wide: "for the day"
+166:063ec	1	{30}, I'm sorry, but let's go home for today.	{30}, I'm sorry, but let's go home for the day.	script-wide: "for the day"
+166:06473	1	{30}, I am very sorry, but let us go home now for today.	{30}, I am very sorry, but let us go home now for the day.	script-wide: "for the day"
+166:065a6	1	Sorry, {30}, but let me go home for today, okay?	Sorry, {30}, but let me go home for the day, okay?	script-wide: "for the day"
+166:06621	1	{30}, I'm going home for today.	{30}, I'm going home for the day.	script-wide: "for the day"
+166:06697	1	Sorry to you too, {30}. Let's go home for today.	Sorry to you too, {30}. Let's go home for the day.	script-wide: "for the day"
+166:06726	2	{30}, I'm terribly sorry, but please let me go home now for today.	{30}, I'm terribly sorry, but please let me go home now for the day.	script-wide: "for the day"
+167:03d9e	1	But you know, I've got no desire to copy that couple. Let's go home today and try again some other time.	But you know, I've got no desire to copy that couple. I'll head home today and try again some other time.	script-wide: subject
+167:09bbf	1	You do not know even that? ...I thought better of you. I shall take my leave for today.	You do not know even that? ...I thought better of you. I shall take my leave for the day.	script-wide: "for the day"
+167:14be3	2	The two of them get along really, really well. Some people even say they've seen them together at Forest Lake.	The two of them get along really, really well. Some people even say they've seen them together at the Forest Lake.	script-wide: article
+168:0063f	1	We can hardly go on as we are. {58:DIR_R}I shall go home for today.	We can hardly go on as we are. {58:DIR_R}I shall go home for the day.	script-wide: "for the day"
+168:006db	1	{30}, let us go home for today...	{30}, let us go home for the day...	script-wide: "for the day"
+168:00762	1	Sorry, {30}. Let's go home for today.	Sorry, {30}. Let's go home for the day.	script-wide: "for the day"
+168:00826	1	{30}, this is unfair to you as well, so let us go home for today.	{30}, this is unfair to you as well, so let us go home for the day.	script-wide: "for the day"
+168:0097d	1	Umm, I'm sorry, {63:DIR_R}{30}. Let's go home for today.	Umm, I'm sorry, {63:DIR_R}{30}. Let's go home for the day.	script-wide: "for the day"
+168:00a8b	1	{30}, I hate to do this, but... {143:750}let's go home for today.	{30}, I hate to do this, but... {143:750}let's go home for the day.	script-wide: "for the day"
+168:00b36	1	Err, {30}. That being the case, let's go home for today, shall we?	Err, {30}. That being the case, let's go home for the day, shall we?	script-wide: "for the day"
+168:04185	2	{29}. I am sorry to do this to you, but I am going home for today.	{29}. I am sorry to do this to you, but I am going home for the day.	script-wide: "for the day"
+168:041fe	2	...{29}. I shall go home for today.	...{29}. I shall go home for the day.	script-wide: "for the day"
+168:044c3	2	{29}, I'm sorry. Let's go home for today.	{29}, I'm sorry. Let's go home for the day.	script-wide: "for the day"
+168:0457d	2	Sorry, {29}. I'm going home for today.	Sorry, {29}. I'm going home for the day.	script-wide: "for the day"
+168:045ca	2	You mustn't say things like that. You know that better than anybody, don't you? ...{143:1000}I'm going home for today.	You mustn't say things like that. You know that better than anybody, don't you? ...{143:1000}I'm going home for the day.	script-wide: "for the day"
+168:04654	2	{29}, sorry, but that's how it is, so I'm going home for today.	{29}, sorry, but that's how it is, so I'm going home for the day.	script-wide: "for the day"
+168:04714	2	...Um, {29}. I'm sorry, but I'm going home for today.	...Um, {29}. I'm sorry, but I'm going home for the day.	script-wide: "for the day"
+168:04c33	1	I understand. Let us wipe the slate clean of my date with {30}.	I understand. Let us call off my date with {30}.	script-wide: wrong idiom
+168:0af8c	1	Heehee. But it feels good, doesn't it?	Hee hee. But it feels good, doesn't it?	script-wide: one spelling
+168:0f708	1	But I wanted to say it... I wanted to at least let you know how I feel. {144:103}{143:1000}...I'll head home for today.	But I wanted to say it... I wanted to at least let you know how I feel. {144:103}{143:1000}...I'll head home for the day.	script-wide: "for the day"
+173:01017	1	...But a lady doesn't do this sort of thing. Let's go home for today.	...But a lady doesn't do this sort of thing. Let's go home for the day.	script-wide: "for the day"
+173:0106a	2	{29}, let's go home for today, okay?	{29}, let's go home for the day, okay?	script-wide: "for the day"
+173:0109c	2	...We're going home for today.	...We're going home for the day.	script-wide: "for the day"
+173:01136	1	If you're frightened, perhaps we should go home for today.	If you're frightened, perhaps we should go home for the day.	script-wide: "for the day"
+187:01b36	1	What shall I do?/Go outside/Retire for today	What shall I do?/Go outside/Retire for the night	script-wide: time of day
+187:01e6b	1	Sending an invitation takes 1 of my power, as I recall.	Sending an invitation takes 1 point of my power, as I recall.	script-wide: term
+187:05ede	1	...So it says. {143:500}{56:F1}Heehee, I do hope I may accompany him again{157}	...So it says. {143:500}{56:F1}Hee hee, I do hope I may accompany him again{157}	script-wide: one spelling
+188:17b93	1	I'll be heading home for today. ...{143:750}Give that charm a try, okay?	I'll be heading home for the day. ...{143:750}Give that charm a try, okay?	script-wide: "for the day"
+192:016dd	1	This is not like you. Go back to your room and rest for today.	This is not like you. Go back to your room and rest for the day.	script-wide: "for the day"
+192:0179e	1	This is not like you. Go home and rest for today.	This is not like you. Go home and rest for the day.	script-wide: "for the day"
+192:01841	1	You don't seem like yourself. You'd better go home and rest for today.	You don't seem like yourself. You'd better go home and rest for the day.	script-wide: "for the day"
+192:01cac	1	This just won't do, you know. You'd better go home and rest for today.	This just won't do, you know. You'd better go home and rest for the day.	script-wide: "for the day"
+192:06652	1	It cannot be helped, {30}. Let us end things here and go home for today.	It cannot be helped, {30}. Let us end things here and go home for the day.	script-wide: "for the day"
+192:066d6	1	I am going home for today. You do not mind, {30}?	I am going home for the day. You do not mind, {30}?	script-wide: "for the day"
+192:0676b	1	I kind of feel bad for both of you, but let's go home for today, {30}.	I kind of feel bad for both of you, but let's go home for the day, {30}.	script-wide: "for the day"
+192:06834	1	In this state of mind, I would only be discourteous to you both... {143:750}Let us go home now for today.	In this state of mind, I would only be discourteous to you both... {143:750}Let us go home for the day.	script-wide: "for the day"
+192:06a1a	2	My bad, {30}. I'm going home for today.	My bad, {30}. I'm going home for the day.	script-wide: "for the day"
+193:072c7	1	I would expect no less of you, to know about the continent {30} is developing as well.	I would expect no less of you, to know about the continent {30} is nurturing as well.	script-wide: term: nurture
+193:073ba	1	You even know about the continent {30} is developing...	You even know about the continent {30} is nurturing...	script-wide: term: nurture
+193:092af	1	You do not know even that? ...You are not so remarkable after all. I shall take my leave for today.	You do not know even that? ...You are not so remarkable after all. I shall take my leave for the day.	script-wide: "for the day"
+193:0e6fc	1	Here and now, let us wipe the slate clean of that date.	Here and now, let us call off that date.	script-wide: wrong idiom
+193:0ec80	1	{30}, sorry, but our date's off. If there's another chance, then.	{30}, sorry, but our date's off. Another time, if we get the chance.	script-wide: matches 194
+194:005c0	1	We can hardly stay here as we are... {143:1000}I am going home for today.	We can hardly stay here as we are... {143:1000}I am going home for the day.	script-wide: "for the day"
+194:0064a	1	{30}, I am sorry, but let us go home for today...	{30}, I am sorry, but let us go home for the day...	script-wide: "for the day"
+194:006c7	1	{30}, sorry, but I'm going home for today.	{30}, sorry, but I'm going home for the day.	script-wide: "for the day"
+194:008c5	1	{30}. Let's go home for today.	{30}. Let's go home for the day.	script-wide: "for the day"
+194:009d2	1	Sooorry, {30}. I'm going home for today.	Sooorry, {30}. I'm going home for the day.	script-wide: "for the day"
+194:00a7f	1	Err, {30}. I'm sorry, but please let me go home for today.	Err, {30}. I'm sorry, but please let me go home for the day.	script-wide: "for the day"
+194:0487d	1	Here and now, let us wipe the slate clean of that date.	Here and now, let us call off that date.	script-wide: wrong idiom
+194:050d5	1	This is nothing for you to complain about. ...{143:750}I am going home for today.	This is nothing for you to complain about. ...{143:750}I am going home for the day.	script-wide: "for the day"
+194:05f54	1	I am glad that we could come again. Take your breather here today, and do your best again from tomorrow.	I am glad that we could come again. Take your breather here today, and do your best again tomorrow.	script-wide: idiom
+194:08be4	1	I am going home for today. Farewell, {29}.	I am going home for the day. Farewell, {29}.	script-wide: "for the day"
+194:0aeaa	1	Heehee. The water in places like this is so clean, and it feels nice just to look at it, doesn't it?	Hee hee. The water in places like this is so clean, and it feels nice just to look at it, doesn't it?	script-wide: one spelling
+199:00f9b	1	It's still bothering you, though, right? Let's go home for today.	It's still bothering you, though, right? Let's go home for the day.	script-wide: "for the day"
+199:0104c	1	A lady shouldn't do this sort of thing. We're going home for today.	A lady shouldn't do this sort of thing. We're going home for the day.	script-wide: "for the day"
+213:03989	1	You and I had an engagement today,/did we not?/I'll ask him to go somewhere/I'll turn him down	You and I had a date today,/did we not?/I'll ask him to go somewhere/I'll turn him down	script-wide: term: date
+213:039e7	1	Um, Lord Julious, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Julious, about our date today... Something's come up, so... {143:750}I'm sorry.	script-wide: term: date
+213:03eac	2	You had best go home and get some sleep for today.	You had best go home and get some sleep for the day.	script-wide: "for the day"
+213:042a3	2	I have no intention of going to the lake. Let us consider today's engagement canceled.	I have no intention of going to the lake. Let us consider today's date canceled.	script-wide: term: date
+213:04578	2	...We did have an engagement, but I cannot think it proper for a Guardian to visit a Queen Candidate's room.	...We did have a date, but I cannot think it proper for a Guardian to visit a Queen Candidate's room.	script-wide: term: date
+213:045db	2	Let us consider today's engagement canceled.	Let us consider today's date canceled.	script-wide: term: date
+214:03b93	1	You and I had an engagement today,/did we not?/I shall invite him somewhere/I shall decline	You and I had a date today,/did we not?/I shall invite him somewhere/I shall decline	script-wide: term: date
+214:03bf3	1	Lord Julious, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Julious, I am terribly sorry, but something has come up. Please allow me to cancel our date today.	script-wide: term: date
+214:04334	27	How could this be... {143:750}We had an engagement...	How could this be... {143:750}We had a date...	script-wide: term: date
+215:03255	1	We had plans today, you and I./I'll ask him to go somewhere/I'll turn him down	We had a date today, you and I./I'll ask him to go somewhere/I'll turn him down	script-wide: term: date
+215:032a6	1	Um, Lord Clavis, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Clavis, about our date today... Something's come up, so... {143:750}I'm sorry.	script-wide: term: date
+215:0399e	2	I have no intention of going that far. Our engagement is canceled.	I have no intention of going that far. Our date is canceled.	script-wide: term: date
+215:03c3a	2	I shall decline this time. Let us forget our engagement as well.	I shall decline this time. Let us forget our date as well.	script-wide: term: date
+216:033fc	1	We had plans today, you and I./I shall invite him somewhere/I shall decline	We had a date today, you and I./I shall invite him somewhere/I shall decline	script-wide: term: date
+216:0344f	1	Lord Clavis, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Clavis, I am terribly sorry, but something has come up. Please allow me to cancel our date today.	script-wide: term: date
+217:039ce	1	We had plans/today, didn't we?/I'll ask him to go somewhere/I'll turn him down	We had a date/today, didn't we?/I'll ask him to go somewhere/I'll turn him down	script-wide: term: date
+217:03a20	1	Um, Lord Randy, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Randy, about our date today... Something's come up, so... {143:750}I'm sorry.	script-wide: term: date
+217:03f0a	2	It's a shame, but you'd better go home and sleep for today.	It's a shame, but you'd better go home and sleep for the day.	script-wide: "for the day"
+217:0431b	2	I'm sorry to do this to you, but let's call off our plans for today.	I'm sorry to do this to you, but let's call off our date today.	script-wide: term: date
+217:045bf	2	...I know we had plans, but... {143:750}the thing is, I haven't really been in girls' rooms much, so...	...I know we had a date, but... {143:750}the thing is, I haven't really been in girls' rooms much, so...	script-wide: term: date
+217:0462c	2	I'll come some other time. Sorry, but I'll have to call off our plans for today, too.	I'll come some other time. Sorry, but I'll have to call off our date today, too.	script-wide: term: date
+218:03bbb	1	Oh yeah, we had plans/today, didn't we?/I shall invite him somewhere/I shall decline	Oh yeah, we had a date/today, didn't we?/I shall invite him somewhere/I shall decline	script-wide: term: date
+218:03c1b	1	Lord Randy, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Randy, I am terribly sorry, but something has come up. Please allow me to cancel our date today.	script-wide: term: date
+219:04468	1	Today is the day of our/engagement, is it not?/I'll ask him to go somewhere/I'll turn him down	Today is the day of our/date, is it not?/I'll ask him to go somewhere/I'll turn him down	script-wide: term: date
+219:044c4	1	Um, Lord Lumiale, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Lumiale, about our date today... Something's come up, so... {143:750}I'm sorry.	script-wide: term: date
+219:04a05	2	It would be best if you went home and rested for today...	It would be best if you went home and rested for the day...	script-wide: "for the day"
+219:04e7d	2	I am sorry, but... {143:750}might I ask you to consider today's engagement canceled?	I am sorry, but... {143:750}might I ask you to consider today's date canceled?	script-wide: term: date
+219:051cb	2	I shall decline this time. {143:750}Please consider today's engagement canceled as well.	I shall decline this time. {143:750}Please consider today's date canceled as well.	script-wide: term: date
+220:0465f	1	Today is the day of our/engagement, is it not?/I shall invite him somewhere/I shall decline	Today is the day of our/date, is it not?/I shall invite him somewhere/I shall decline	script-wide: term: date
+220:046bd	1	Lord Lumiale, I am terribly sorry, but something has come up. Please allow me to cancel today's engagement.	Lord Lumiale, I am terribly sorry, but something has come up. Please allow me to cancel our date today.	script-wide: term: date
+221:04663	1	You and I had plans today,/didn't we, little lady?/I'll ask him to go somewhere/I'll turn him down	You and I had a date today,/didn't we, little lady?/I'll ask him to go somewhere/I'll turn him down	script-wide: term: date
+221:046c1	1	Um, Lord Oscar, about our plans for today... Something's come up, so... {143:750}I'm sorry.	Um, Lord Oscar, about our date today... Something's come up, so... {143:750}I'm sorry.	script-wide: term: date
+221:04c2f	2	You'd better go home and get some sleep for today.	You'd better go home and get some sleep for the day.	script-wide: "for the day"
+221:050aa	2	Little lady, I don't feel like going all the way to the lake today. {143:750}Sorry, but let's call off today's plans.	Little lady, I don't feel like going all the way to the lake today. {143:750}Sorry, but let's call off today's date.	script-wide: term: date
+221:05460	2	I'm just not quite in the mood. {143:750}Let's say today's plans are off, too.	I'm just not quite in the mood. {143:750}Let's say today's date is off, too.	script-wide: term: date
+165:0102d	1	Right now, everybody in {29:_LAND} has been working too much, and they're getting kinda tired.	Right now, everybody in {29:_LAND} is working too much, and they're getting kinda tired.	tense clash
+166:01bfa	1	Our date was for today, wasn't it? But you seem to be short of power. Am I just imagining it... {143:750}No, apparently I'm not.	Our date was for today, wasn't it? But you seem to be short of power. Am I just imagining it...? {143:750}No, apparently I'm not.	question mark
+188:0030e	1	Hehe! It makes me really happy that you've got it on display!	Hee hee! It makes me really happy that you've got it on display!	laugh spelling
+188:007f1	1	...Hehe, I'm really happy!	...Hee hee, I'm really happy!	laugh spelling
+188:01fbd	1	Thanks to all that green, it's full of the nice smell of plants and flowers. {143:500}{63:F1}Hehe, isn't it wonderful?	Thanks to all that green, it's full of the nice smell of plants and flowers. {143:500}{63:F1}Hee hee, isn't it wonderful?	laugh spelling
+188:0465e	1	...Do you get what I'm saying, I wonder? Hehe, that's all I'm telling you.	...Do you get what I'm saying, I wonder? Hee hee, that's all I'm telling you.	laugh spelling
+188:04e7e	1	Hehe! If you're curious about that sort of thing, then you really are a girl, too.	Hee hee! If you're curious about that sort of thing, then you really are a girl, too.	laugh spelling
+188:0b450	1	Hehe, just thinking about it's making me happy. The person who made cherry pie is amazing!	Hee hee, just thinking about it's making me happy. The person who made cherry pie is amazing!	laugh spelling
+188:0bde5	1	Hehe, that makes me kinda happy. My power can make people happy!	Hee hee, that makes me kinda happy. My power can make people happy!	laugh spelling
+188:0c6e5	1	Even though we were only talking about food I like. Hehe!	Even though we were only talking about food I like. Hee hee!	laugh spelling
+188:12645	1	You see, {29}, a Guardian's work is something the world can't do without, and,{143:750} ...in other words, well...	You see, {29}, a Guardian's work is something the world can't do without, and...{143:750} in other words, well...	ellipsis joined to the wrong word
+188:14788	1	Maybe it'll get to be fun if it develops more than it has now, but{143:750} ...I'm not really sure yet.	Maybe it'll get to be fun if it develops more than it has now, but...{143:750} I'm not really sure yet.	ellipsis joined to the wrong word
+188:15431	1	I know it really shouldn't be like this, but ...{143:750}it's not that easy.	I know it really shouldn't be like this, but...{143:750} it's not that easy.	ellipsis joined to the wrong word
+188:162dc	1	They never get boring to watch. I guess you'd call 'em selfish{143:750} ...No, that's it, they've all got strong personalities.	They never get boring to watch. I guess you'd call 'em selfish...{143:750} No, that's it, they've all got strong personalities.	ellipsis joined to the wrong word
+188:16681	1	And I feel like that's kind of lonely, somehow{143:750} ...Oh, sorry. That was a weird thing to say.	And I feel like that's kind of lonely, somehow...{143:750} Oh, sorry. That was a weird thing to say.	ellipsis joined to the wrong word
+188:1769a	1	To give your love without holding back{143:750} ...I'd say that's what a Queen is, and what a Queen Candidate is.	To give your love without holding back...{143:750} I'd say that's what a Queen is, and what a Queen Candidate is.	ellipsis joined to the wrong word
+190:04986	2	Hehe, we meet again.	Hee hee, we meet again.	laugh spelling
+192:01d23	1	Our date was for today, wasn't it? But you seem to be short of power. Am I just imagining it... {143:750}No, I can't be, can I?	Our date was for today, wasn't it? But you seem to be short of power. Am I just imagining it...? {143:750}No, I can't be, can I?	question mark
+193:1701f	1	That person's kind, and really dignified, and... Hehe, who do you think it is?	That person's kind, and really dignified, and... Hee hee, who do you think it is?	laugh spelling
+193:17615	1	...Okay, let's go, ...oh-so-beautiful {29}.	...Okay, let's go... oh-so-beautiful {29}.	ellipsis joined to the wrong word
+193:1b818	1	I have been to the Park with Lord {47}! It was so very enjoyable. {56:ACT_SHA_B}{56:DIR_F}{56:F1}Hehe{157}	I have been to the Park with Lord {47}! It was so very enjoyable. {56:ACT_SHA_B}{56:DIR_F}{56:F1}Hee hee{157}	laugh spelling
+194:1204d	1	What a joke to make?! {143:500}{56:F3}Honestly, Lord Oscar...{157}	What a joke to make! {143:500}{56:F3}Honestly, Lord Oscar...{157}	not a question in English
+196:0016a	1	Welcome, {29}! {162}{144:5}{143:500}{57:F1}Hehe, I was just thinking how nice it would be if you came over to visit!	Welcome, {29}! {162}{144:5}{143:500}{57:F1}Hee hee, I was just thinking how nice it would be if you came over to visit!	laugh spelling
+196:02144	1	Hehehe. I mean, he knows just about everything. It makes you want to call him that.	Hee hee. I mean, he knows just about everything. It makes you want to call him that.	laugh spelling
+196:02ae2	1	Like, he can't believe anyone would sit in a room reading a book on a fine day... {143:750}{80:F1}Hehe, that's so like Lord Randy, isn't it?	Like, he can't believe anyone would sit in a room reading a book on a fine day... {143:750}{80:F1}Hee hee, that's so like Lord Randy, isn't it?	laugh spelling
+196:03007	1	So he got startled because he heard a voice all of a sudden. {57:F4}Heeheehee!	So he got startled because he heard a voice all of a sudden. {57:F4}Hee hee hee!	laugh spelling
+196:03f3a	1	If they turn out well again next time, I'm thinking of having somebody try them. Hehe{157}	If they turn out well again next time, I'm thinking of having somebody try them. Hee hee{157}	laugh spelling
+160:0037b	1	As for how well those two go together, ...{143:750}{155:0}, I'd say.	As for how well those two go together...{143:750} {155:0}, I'd say.	stray comma before ellipsis
+202:0072c	1	Oh.../Don't strain yourself. You ought/to quit the exam and go home/Well, do try your best, by all means	Oh.../Don't strain yourself. You ought/to quit the exam and go home/Well, try your best, by all means	option over 35
+197:0345f	1	You know, flowers can't speak, but they're really big talkers. Hehe, do you get it? ...I mean,	You know, flowers can't speak, but they're really big talkers. Hee hee, do you get it? ...I mean,	laugh spelling
+197:038c3	1	Hehe, so we're just the same as the flowers.	Hee hee, so we're just the same as the flowers.	laugh spelling
+197:03e54	1	Hehe, and maybe that's not just true of flowers.	Hee hee, and maybe that's not just true of flowers.	laugh spelling
+162:01c96	2	No, thank you. {143:500}{66:F0}Well, I'll be going home now. Until next time.	I'm the one who should thank you. {143:500}{66:F0}Well, I'll be going home now. Until next time.	"No, thank you" read as a refusal
+162:0e1ce	1	I already told you what I hate, didn't I...{143:750} Other than that, there's really not much.	I already told you what I hate, didn't I...?{143:750} Other than that, there's really not much.	question mark
+162:13bb9	1	That is the continent you are nurturing, was it not... I am not without interest, but it goes no further than that.	That is the continent you are nurturing, was it not...? I am not without interest, but it goes no further than that.	question mark
+162:139fa	1	Not interested. {143:750}Huh!?	Not interested. {143:750}Huh?!	?! order as elsewhere
+162:13a22	1	You got a problem with that!? {143:500}{64:F0}I can't help it. I'm really not interested, okay?	You got a problem with that?! {143:500}{64:F0}I can't help it. I'm really not interested, okay?	?! order as elsewhere
+162:15ca1	1	Let's see... I'm only telling you this, but there's not one single good thing about being Queen, got it!?	Let's see... I'm only telling you this, but there's not one single good thing about being Queen, got it?!	?! order as elsewhere
+198:004b4	1	I bet you're surprised. {143:500}{63:F1}Hehe. Come on, sit down!	I bet you're surprised. {143:500}{63:F1}Hee hee. Come on, sit down!	laugh spelling
+198:0054d	1	Hehe, surprised? {143:750}Well, have a seat.	Hee hee, surprised? {143:750}Well, have a seat.	laugh spelling
+198:03571	1	Hehe, it feels like even the inside of my heart is going to turn into cocoa.	Hee hee, it feels like even the inside of my heart is going to turn into cocoa.	laugh spelling
+163:01627	2	I see. What a shame. I'll be on my way for today, then.	I see. What a shame. I'll be heading home for the day, then.	settled "for the day"
+199:0260b	1	Hehe. It looks like there's nothing here today.	Hee hee. It looks like there's nothing here today.	laugh spelling
+199:03616	1	This way, {29}! {143:500}{63:F1}Hehe. I'm so happy that I get to show you this.	This way, {29}! {143:500}{63:F1}Hee hee. I'm so happy that I get to show you this.	laugh spelling
+199:03723	1	Hehe, were you surprised? These flowers only bloom at night.	Hee hee, were you surprised? These flowers only bloom at night.	laugh spelling
+207:00cf9	1	But.../It might not be so bad/to think of it that way/That girl can't have thought it over	But.../It might not be so bad/to think of it that way/That girl hasn't thought it over	option over 35
+164:01ddc	1	I see. {143:750}Then I may keep your earlier request in mind.	I see. {143:750}Then I am to keep your earlier request in mind.	"may" read as "might"
+214:03e25	1	You are the one who wished for this./What is the matter?/Where shall I invite him, I wonder.../Perhaps I shall go home...	You are the one who wished for this./What is the matter?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+187:07772	1	{29} really is good at nurturing. I wish she'd go a little easy on me.	{29} really is good at nurturing. I wish she'd go a little easier on me.	grammar
+216:0360c	1	...What is it,/{29}?/Where shall I invite him, I wonder.../Perhaps I shall go home...	...What is it,/{29}?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+217:0077d	1	Hey, {29}. {60:ACT_LAU_RF}{60:F1}Ha ha, we meet again!	Hey, {29}. {60:ACT_LAU_RF}{60:F1}Haha, we meet again!	one spelling of laugh
+217:03b78	4	Ha ha, let's get going, then!	Haha, let's get going, then!	one spelling of laugh
+217:0402b	2	Ha ha ha, you want to go out after all, right? I figured as much.	Hahaha, you want to go out after all, right? I figured as much.	one spelling of laugh
+218:03e63	1	...Hm? What's wrong,/{29}?/Where shall I invite him, I wonder.../Perhaps I shall go home...	...Hm? What's wrong,/{29}?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+219:03fb8	1	This is... {61:ACT_DIS_RF}{61:F2}Something you received from someone else, is it not?	This is... {61:ACT_DIS_RF}{61:F2}something you received from someone else, is it not?	lower case inside sentence
+220:04900	1	Is something the matter,/{29}?/Where shall I invite him, I wonder.../Perhaps I shall go home...	Is something the matter,/{29}?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+221:01a1e	1	After all, if you just sit still, you'll never get the chance to meet anyone. {62:ACT_LAU_RF}{62:F1}Ha ha ha.	After all, if you just sit still, you'll never get the chance to meet anyone. {62:ACT_LAU_RF}{62:F1}Hahaha.	one spelling of laugh
+222:049bc	1	What's wrong, little lady?/What's troubling you?/Where shall I invite him, I wonder.../Perhaps I shall go home...	What's wrong, little lady?/What's troubling you?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+223:00612	1	Hehehe, you know, it feels kinda weird having you here! It makes me a little happy.	Hee hee hee, you know, it feels kinda weird having you here! It makes me a little happy.	settled: Hee hee
+223:007cb	1	Hehe, you really, really helped me out. Thank you!	Hee hee, you really, really helped me out. Thank you!	settled: Hee hee
+223:02592	2	I guess he's like a good big brother? Hehe, that's just how he looks, huh? But it's true, you know.	I guess he's like a good big brother? Hee hee, that's just how he looks, huh? But it's true, you know.	settled: Hee hee
+223:03ad0	1	Hehe, we meet again, {29}.	Hee hee, we meet again, {29}.	settled: Hee hee
+223:03ec3	2	Hehe, I got a present from {29}! Thank you. I'm really happy.	Hee hee, I got a present from {29}! Thank you. I'm really happy.	settled: Hee hee
+224:044d8	1	What's wrong, {29}?/Where shall I invite him, I wonder.../Perhaps I shall go home...	What's wrong, {29}?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+224:007ab	1	Hehe! We meet again!	Hee hee! We meet again!	settled: Hee hee
+224:00a4d	1	Oh, that... You picked it up for them, huh? {143:500}{63:F1}Hehe, I'll return it for you. {143:500}{63:F0}I'll be sure to say that you found it, {29}.	Oh, that... You picked it up for them, huh? {143:500}{63:F1}Hee hee, I'll return it for you. {143:500}{63:F0}I'll be sure to say that you found it, {29}.	settled: Hee hee
+224:03a64	1	Hehe, she and I are really good friends!	Hee hee, she and I are really good friends!	settled: Hee hee
+226:04336	1	Tch, what's the matter with you?/Make up your mind./Where shall I invite him, I wonder.../Perhaps I shall go home...	Tch, what's the matter with you?/Make up your mind./Where shall I invite him...?/Perhaps I shall go home...	option over 35
+228:044e1	1	Oh? Is something the matter?/Where shall I invite him, I wonder.../Perhaps I shall go home...	Oh? Is something the matter?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+230:04b18	1	Is something the matter,/{29}?/Where shall I invite him, I wonder.../Perhaps I shall go home...	Is something the matter,/{29}?/Where shall I invite him...?/Perhaps I shall go home...	option over 35
+166:04177	1	Breaks are important, are they not? With your mood refreshed, you can devote yourself to your duties as Queen Candidate again tomorrow.	Breaks are important, are they not? With your mood refreshed, you can devote yourself to your duties as a Queen Candidate again tomorrow.	missing article
+167:00b9f	1	Geez, you're hopeless. {143:500}{64:F0}Don't go doing it again. See ya, {29}.	Jeez, you're hopeless. {143:500}{64:F0}Don't go doing it again. See ya, {29}.	one spelling: Jeez
+167:1452a	2	Of the Guardians back then, only three are still Guardians now: Lord Julious, Lord Clavis, and Luva.	Of the Guardians back then, only three are still Guardians now: Lord Julious, Lord Clavis and Luva.	serial comma, as in the parallel lines
+171:00905	1	Do you know why this place is off-limits? Because somebody doesn't want you little ladies walking around alone.	Do you know why this place is off limits? Because somebody doesn't want you little ladies walking around alone.	one spelling: off limits
+171:009dd	2	It's such a pretty place, so why do you think they say it's off-limits?	It's such a pretty place, so why do you think they say it's off limits?	one spelling: off limits
+171:00b45	1	This is my favorite spot, you see. So I had them make it off-limits.	This is my favorite spot, you see. So I had them make it off limits.	one spelling: off limits
+171:034e2	1	What do you think my favorite flower is? {143:500}{63:ACT_LAU_R}{63:F1}Heeheehee, it's... tulips!	What do you think my favorite flower is? {143:500}{63:ACT_LAU_R}{63:F1}Hee hee hee, it's... tulips!	one spelling: Hee hee hee
+171:04065	1	What do I mean? {143:750}...That's a s-e-cret.	What do I mean? {143:750}...That's a s-e-c-r-e-t.	spelled-out word made regular
+172:002cf	1	Oh!? There's a place like this...?	Oh?! There's a place like this...?	?! order
+173:00b9c	2	Wh-what the heck!?	Wh-what the heck?!	?! order
+173:00bd0	1	What're you scared of? It's a cat, a cat. ...{143:750}{64:F3}How long are you gonna cling to me!?	What're you scared of? It's a cat, a cat. ...{143:750}{64:F3}How long are you gonna cling to me?!	?! order
+175:014a2	2	Geez, another one of Luva's lectures!	Jeez, another one of Luva's lectures!	one spelling: Jeez
+179:00909	1	You needn't pretend to be worried about me. Why don't you just laugh at me for not taking care of myself!	You needn't pretend to be worried about me. Why don't you just laugh at me for not taking care of myself?!	question mark
+179:0186c	1	What, she's being stubborn again?{143:500}{64:F0} Geez, what a pain.	What, she's being stubborn again?{143:500}{64:F0} Jeez, what a pain.	one spelling: Jeez
+167:101c7	1	My, how confident you are. But I'm the one who'll be Queen. {57:ACT_LAU_F}{143:500}{57:F1}Hehe, you haven't a chance of winning.	My, how confident you are. But I'm the one who'll be Queen. {57:ACT_LAU_F}{143:500}{57:F1}Hee hee, you haven't a chance of winning.	one spelling: Hee hee
+167:11c8c	2	So there are two of you today... {61:ACT_LAU_R}{61:F1}Hehe... No, it is nothing. You suit each other very well.	So there are two of you today... {61:ACT_LAU_R}{61:F1}Hee hee... No, it is nothing. You suit each other very well.	one spelling: Hee hee
+167:11eb5	1	How should I answer?/Oh, gosh!/Hehe{157}	How should I answer?/Oh, gosh!/Hee hee{157}	one spelling: Hee hee
+167:12258	1	Hehe{157}	Hee hee{157}	one spelling: Hee hee
+167:1957b	1	Hehe, you're blushing! You really are cute!	Hee hee, you're blushing! You really are cute!	one spelling: Hee hee
+167:1b0e4	1	I got to go to the Park with Lord {47}! {143:500}{56:F3}It was so much fun, hehe{157}	I got to go to the Park with Lord {47}! {143:500}{56:F3}It was so much fun, hee hee{157}	one spelling: Hee hee
+167:1b8bb	1	I got to go to the Park with Lord {47}! It was sooo much fun. {56:ACT_SHA_B}{56:DIR_F}{56:F4}Hehe{157}	I got to go to the Park with Lord {47}! It was sooo much fun. {56:ACT_SHA_B}{56:DIR_F}{56:F4}Hee hee{157}	one spelling: Hee hee
+168:0aee0	1	Are you all right? Hehe, your innocent smile makes people happy, you know.	Are you all right? Hee hee, your innocent smile makes people happy, you know.	one spelling: Hee hee
+171:0180d	2	Hehe, it's okay if you don't. But at a time like this, I just thought... {143:750}you know, somewhere a little special...	Hee hee, it's okay if you don't. But at a time like this, I just thought... {143:750}you know, somewhere a little special...	one spelling: Hee hee
+171:02f47	1	Hehe, they remind me of a certain someone.	Hee hee, they remind me of a certain someone.	one spelling: Hee hee
+171:03704	1	Hehe. So this is how we and the flowers can talk to each other.	Hee hee. So this is how we and the flowers can talk to each other.	one spelling: Hee hee
+171:04137	1	When I see freesias, I think of you. {143:500}{65:F4}Hehe, it's true!	When I see freesias, I think of you. {143:500}{65:F4}Hee hee, it's true!	one spelling: Hee hee
+172:0018c	1	Hehe. Let's go somewhere different from usual today!	Hee hee. Let's go somewhere different from usual today!	one spelling: Hee hee
+172:04e76	1	Hehe.	Hee hee.	one spelling: Hee hee
+173:0361d	1	This way, {29}! {143:500}{63:F1}Hehe. I'm so happy I get to show you this.	This way, {29}! {143:500}{63:F1}Hee hee. I'm so happy I get to show you this.	one spelling: Hee hee
+173:047a3	1	Hehe. That was so romantic. I bet I'll have sweet dreams tonight{157}	Hee hee. That was so romantic. I bet I'll have sweet dreams tonight{157}	one spelling: Hee hee
+154:01b98	1	Hehe.	Hee hee.	script-wide: one spelling
+154:02a88	1	Hehe. {143:500}{63:F0}So I made up my mind. I'm going to do my very best for the two Queen Candidates too!	Hee hee. {143:500}{63:F0}So I made up my mind. I'm going to do my very best for the two Queen Candidates too!	script-wide: one spelling
+154:03904	1	"Ha ha ha! Julious, the girls will never fall for you if you're that stiff!"	"Hahaha! Julious, the girls will never fall for you if you're that stiff!"	script-wide: one spelling
+162:00370	1	Hey, that's... {143:750}You put it out on display? {143:500}{64:DIR_B}{64:F4}Heheh. Feels kinda good.	Hey, that's... {143:750}You put it out on display? {143:500}{64:DIR_B}{64:F4}Heh heh. Feels kinda good.	script-wide: one spelling
+162:004d1	1	Somehow it warms my heart right through. Hehe.	Somehow it warms my heart right through. Hee hee.	script-wide: one spelling
+162:02422	1	Hehehe, it's a s-{143:250}e-{143:250}cret. {143:750}Just kidding!	Hee hee hee, it's a s-{143:250}e-{143:250}cret. {143:750}Just kidding!	script-wide: one spelling
+162:038e9	1	Hehe! Even so, it was my home, after all, so the things that were beautiful were truly beautiful.	Hee hee! Even so, it was my home, after all, so the things that were beautiful were truly beautiful.	script-wide: one spelling
+162:04b06	1	Hehe, but I'm not telling. It's no fun if you get a straight answer to this sort of thing right away.	Hee hee, but I'm not telling. It's no fun if you get a straight answer to this sort of thing right away.	script-wide: one spelling
+162:05a88	1	Hehe, that again? Begging me for the rest of the story... You really do have a cute side.	Hee hee, that again? Begging me for the rest of the story... You really do have a cute side.	script-wide: one spelling
+162:095df	1	Oh, I know! {29}, shall I do yours next time? Hehe, I bet you'd turn out super cute.	Oh, I know! {29}, shall I do yours next time? Hee hee, I bet you'd turn out super cute.	script-wide: one spelling
+162:0b787	1	Hmm, what are you going to do once you know what I like? {143:500}{65:F0}Hehe, all right, I'll tell you.	Hmm, what are you going to do once you know what I like? {143:500}{65:F0}Hee hee, all right, I'll tell you.	script-wide: one spelling
+163:004f7	2	Hehe! So we get to be together all day!	Hee hee! So we get to be together all day!	script-wide: one spelling
+167:02dc4	2	Ha ha ha, I can't stand you either. After all, it's your fault my heart aches so much I can't sleep at night.	Hahaha, I can't stand you either. After all, it's your fault my heart aches so much I can't sleep at night.	script-wide: one spelling
+167:0c6aa	1	Ha ha ha ha ha! When you hear something like that, all you can do is give it your best!	Hahahaha! When you hear something like that, all you can do is give it your best!	script-wide: one spelling
+168:0e085	1	Lord Clavis.../....../U-um...	Lord Clavis.../....../U-Um...	script-wide: one spelling
+168:0e168	1	U-um...	U-Um...	script-wide: one spelling
+168:136dd	1	{29}, y'know... {143:750}when I look/close, you're actually pretty cute./Y-you think so?/No, I'm not	{29}, y'know... {143:750}when I look/close, you're actually pretty cute./Y-You think so?/No, I'm not	script-wide: one spelling
+173:00b0d	1	J-just now, something made a noise, right?	J-Just now, something made a noise, right?	script-wide: one spelling
+173:00b4d	1	O-oh, it's just a kitty. {143:500}{63:F0}That was a surprise, huh?	O-Oh, it's just a kitty. {143:500}{63:F0}That was a surprise, huh?	script-wide: one spelling
+186:01ed9	2	Y-yes. It's nice to meet you, Lord Zephel!	Y-Yes. It's nice to meet you, Lord Zephel!	script-wide: one spelling
+188:00ff7	1	Never figured you'd have mineral water ready. {143:500}{64:ACT_LAU_RF}{64:F1}Heheh, thanks.	Never figured you'd have mineral water ready. {143:500}{64:ACT_LAU_RF}{64:F1}Heh heh, thanks.	script-wide: one spelling
+193:00b30	1	Geez, you're hopeless. Don't go doing it again. See ya, {29}.	Jeez, you're hopeless. Don't go doing it again. See ya, {29}.	script-wide: one spelling
+193:0bb21	1	Ha ha ha ha ha! When you hear something like that, you've got to try even harder!	Hahahaha! When you hear something like that, you've got to try even harder!	script-wide: one spelling
+194:0e6d3	1	O-oh...??	O-Oh...??	script-wide: one spelling
+194:0f51d	1	Y-yeah, you're right. Sorry, sorry. I've still got a lot to learn.	Y-Yeah, you're right. Sorry, sorry. I've still got a lot to learn.	script-wide: one spelling
+194:17375	1	Y-yes, of course. That's what you're here for, after all...	Y-Yes, of course. That's what you're here for, after all...	script-wide: one spelling
+194:18b56	1	U-um, does that mean...	U-Um, does that mean...	script-wide: one spelling
+194:18b72	1	P-please wait a moment. My heart isn't ready for this...	P-Please wait a moment. My heart isn't ready for this...	script-wide: one spelling
+197:004b5	1	Y-yes, Lord {47}.	Y-Yes, Lord {47}.	script-wide: one spelling
+197:0086e	1	As you know, this place is off-limits. Do you know why?	As you know, this place is off limits. Do you know why?	script-wide: one spelling
+197:00a94	1	This is my favorite spot. {143:500}You've been told it's off-limits, haven't you?	This is my favorite spot. {143:500}You've been told it's off limits, haven't you?	script-wide: one spelling
+186:02929	1	If you send us power, there get to be more people!	If you send us power, there'll be even more of us!	awkward wording seen in game
+164:00006	2	I have {29:_POW} power left. What should I do?	Power left: {29:_POW}. What should I do?	odd wording seen in game
+190:00006	2	I have {29:_POW} power left. What shall I do?	Power left: {29:_POW}. What shall I do?	odd wording seen in game
+163:028a7	4	I'm so, so happy you came!! Lord {155:0}!	I'm so, so happy you came, Lord {155:0}!!	more natural word order
+183:00632	2	And so the moving of the stars	And so the stars were safely moved	narration line lost its last word in game
+183:0064e	2	from the old universe was safely done.	out of the old universe.	narration line lost its last word in game
+175:02483	4	as the nurturing exam's first day came	as the first day of the exam came	narration line lost its last word in game
+175:02422	3	And, chosen for some unknown reason,	And, chosen for reasons unknown,	narration line too wide
+212:051f6	1	And, chosen for some unknown reason,	And, chosen for reasons unknown,	narration line too wide
+183:007c6	2	they came to new Queen {29}'s	they came to Queen {29}'s	room for ten-letter names
+161:05368	1	This song is {155:0}{157} Number {155:1} is {155:2}.	Now playing: {155:0}{157}/Number {155:1}: {155:2}.	playing and selected song on separate lines
+161:053a6	1	This song is {155:0}. Number {155:1} is {155:2}.	Now playing: {155:0}./Number {155:1}: {155:2}.	playing and selected song on separate lines
+187:05555	1	This piece is {155:0}{157} Number {155:1} is {155:2}.	Now playing: {155:0}{157}/Number {155:1}: {155:2}.	playing and selected song on separate lines
+187:05598	1	This piece is {155:0}. Number {155:1} is {155:2}.	Now playing: {155:0}./Number {155:1}: {155:2}.	playing and selected song on separate lines

@@ -1,0 +1,489 @@
+{
+ "game": "Angelique Duet",
+ "revision": "SLPS-01337",
+ "language": "en",
+ "sources": {
+  "publisher_cast": "https://www.gamecity.ne.jp/angelique/chara/charasho.htm",
+  "game_wiki": "https://koeitecmo.wiki/wiki/Angelique_Special_2",
+  "publisher_series_cast": "https://www.gamecity.ne.jp/products/products/ee/new/angemail/angechar.htm"
+ },
+ "speakers": {
+  "56": "current heroine",
+  "57": "rival heroine",
+  "58": "Julious",
+  "59": "Clavis",
+  "60": "Randy",
+  "61": "Lumiale",
+  "62": "Oscar",
+  "63": "Marcel",
+  "64": "Zephel",
+  "65": "Olivie",
+  "66": "Luva",
+  "67": "player's continent residents",
+  "68": "rival's continent residents",
+  "69": "Dia",
+  "70": "Sara",
+  "71": "Pastha",
+  "72": "Queen",
+  "80": "Angelique",
+  "81": "Rosalia"
+ },
+ "characters": [
+  {
+   "jp": "アンジェリーク・リモージュ",
+   "en": "Angelique Limoges",
+   "display": "Angelique",
+   "pronouns": "she/her",
+   "role": "Playable Queen Candidate, golden-haired",
+   "voice": "Cheerful, ordinary schoolgirl; casual, bubbly, easily flustered. Polite but unpolished to Guardians."
+  },
+  {
+   "jp": "ロザリア・デ・カタルヘナ",
+   "en": "Rosalia de Catargena",
+   "display": "Rosalia",
+   "pronouns": "she/her",
+   "role": "Playable Queen Candidate, blue-eyed",
+   "voice": "Proud aristocrat; elegant, haughty with her rival, impeccably polite to Guardians, kind underneath."
+  },
+  {
+   "jp": "女王",
+   "en": "the Queen",
+   "pronouns": "she/her",
+   "role": "Reigning Queen",
+   "voice": "Serene and commanding; tired warmth in private with Dia."
+  },
+  {
+   "jp": "ディア",
+   "en": "Dia",
+   "pronouns": "she/her",
+   "role": "Queen's Aide",
+   "voice": "Gentle, gracious, motherly guidance."
+  },
+  {
+   "jp": "大神官・大陸の民",
+   "en": "High Priest and continent residents",
+   "role": "Speakers 67 (player continent) and 68 (rival continent)",
+   "voice": "Childlike, adoring, quirky \"desu\" speech; simple eager sentences. Speaker 68 is sniffy with the player."
+  },
+  {
+   "jp": "ジュリアス",
+   "en": "Julious",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Light; presiding Guardian",
+   "voice": "Dignified and disciplined. Use measured, direct sentences.",
+   "source": "https://www.gamecity.ne.jp/angelique/chara/Jul.htm",
+   "presiding_role_evidence": {
+    "source": "https://www.gamecity.ne.jp/angelique/chara/Jul.htm",
+    "source_rows": [
+     "x0:c55000:0132:01",
+     "x0:c55000:0140:00"
+    ],
+    "English_term": "presiding Guardian"
+   }
+  },
+  {
+   "jp": "クラヴィス",
+   "en": "Clavis",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Darkness",
+   "voice": "Reserved and laconic. Give his pauses room.",
+   "source": "https://koeitecmo.wiki/wiki/Clavis"
+  },
+  {
+   "jp": "ランディ",
+   "en": "Randy",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Wind",
+   "voice": "Upbeat, friendly and straightforward. Gets flustered around girls; keep his interrupted confessions unfinished. His concern becomes earnest and protective.",
+   "source": "https://koeitecmo.wiki/wiki/Randy"
+  },
+  {
+   "jp": "リュミエール",
+   "en": "Lumiale",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Water",
+   "voice": "Gentle and tactful, with a courteous register. Preserve his water, warmth and sweetness imagery, hesitant admissions, and firm statements about duty.",
+   "source": "https://koeitecmo.wiki/wiki/Lumiale"
+  },
+  {
+   "jp": "オスカー",
+   "en": "Oscar",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Fire",
+   "voice": "Bold and openly flirtatious, with teasing confidence and theatrical self-importance. Keep the rosebud, knight, stage and flowing-time images, and the vulnerability beneath his confessions and gracious exits.",
+   "source": "https://koeitecmo.wiki/wiki/Oscar",
+   "address": "young lady",
+   "address_evidence": "Reviewed against existing daily-dialogue-04, 05, 10 and 11 English exports; character bank 83e800."
+  },
+  {
+   "jp": "マルセル",
+   "en": "Marcel",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Greenery",
+   "voice": "Open, boyish and affectionate, with a spoiled streak. Preserve his laughter, nature friends, dependence, jealousy and abrupt hurt; distinguish liking someone deeply from saying the grown-up words \"I love you.\"",
+   "source": "https://www.gamecity.ne.jp/ange_retour/character_marcel.html"
+  },
+  {
+   "jp": "ゼフェル",
+   "en": "Zephel",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Steel",
+   "voice": "Blunt, restless and defensive. Use casual contractions. Preserve angry outbursts and concealed concern; keep offers of help distinct from demands for exclusivity, and leave interrupted confessions unfinished.",
+   "source": "https://koeitecmo.wiki/wiki/Zephel"
+  },
+  {
+   "jp": "オリヴィエ",
+   "en": "Olivie",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Dreams",
+   "voice": "Playful, expressive and perceptive. Keep teasing, laughter and beauty advice conversational; preserve sharp criticism, dream imagery, earnest affection and gracious farewells.",
+   "source": "https://koeitecmo.wiki/wiki/Olivie"
+  },
+  {
+   "jp": "ルヴァ",
+   "en": "Luva",
+   "pronouns": "he/him",
+   "role": "Sacred Guardian of Earth",
+   "voice": "Warm, thoughtful and unhurried. Keep courteous hesitations, bookish explanations, homesickness and gentle advice; preserve sharp disappointment, romantic anxiety and unfinished admissions.",
+   "source": "https://www.gamecity.ne.jp/angelique/chara/luv.htm"
+  },
+  {
+   "jp": "サラ",
+   "en": "Sara",
+   "pronouns": "she/her",
+   "role": "Fire Dragon fortune teller; Mel's cousin and Pastha's partner",
+   "voice": "Fortune teller. Warm, worldly, teasing older-sister manner; romantic and frank.",
+   "source": "https://koei.fandom.com/wiki/Dragon",
+   "publisher_source": "https://www.gamecity.ne.jp/media/ova/ova2/ova2_cast.htm",
+   "source_rows": "x0:867000:0119:00–0125:02",
+   "native_address": "サラお姉ちゃん",
+   "address_note": "An affectionate elder-sister style address for the cousin explicitly identified in the source, not a claim of sibling relationship. Personal references use Sara in English."
+  },
+  {
+   "jp": "パスハ",
+   "en": "Pastha",
+   "pronouns": "he/him",
+   "role": "Sara's partner",
+   "voice": "Researcher at the Royal Institute; Sara's partner. Curt, formal, factual.",
+   "source": "https://koei.fandom.com/wiki/Fushigi_no_Kuni_no_Angelique",
+   "name_source": "https://koei.fandom.com/wiki/Dragon",
+   "publisher_source": "https://www.gamecity.ne.jp/media/ova/ova2/ova2_cast.htm",
+   "source_rows": "x0:867000:0125:00–02; 0167:00–0168:01",
+   "gender_evidence": "The wiki identifies Pastha at the Royal Institute with he/him. No gender is inferred from the name or voice actor."
+  },
+  {
+   "jp": "チュピ",
+   "en": "Chupi",
+   "pronouns": "it/its; gender unverified",
+   "role": "Marcel's pet bird",
+   "voice": "No spoken line here. Do not infer a gender or add a personality beyond the scene.",
+   "source": "https://www.rpgdl.org/sfc/ange.html",
+   "source_rows": "x0:bf1800:0488:00; x0:c98800:0149:00",
+   "name_note": "Project transliteration of the native name. English fan usage also has Chupi, but no official English localization spelling was verified. The wiki profile could not be accessed, and no conflicting wiki spelling was found.",
+   "name_usage_source": "https://www.goodreads.com/book/show/6928551-1",
+   "status": "provisional"
+  }
+ ],
+ "terms": [
+  {
+   "jp": "女王候補",
+   "en": "Queen Candidate"
+  },
+  {
+   "jp": "女王補佐官",
+   "en": "Queen's Aide"
+  },
+  {
+   "jp": "守護聖",
+   "en": "Sacred Guardian"
+  },
+  {
+   "jp": "聖地",
+   "en": "Holy Land"
+  },
+  {
+   "jp": "王立研究院",
+   "en": "Royal Institute"
+  },
+  {
+   "jp": "庭園",
+   "en": "Garden"
+  },
+  {
+   "jp": "公園",
+   "en": "Park"
+  },
+  {
+   "jp": "森の湖",
+   "en": "Forest Lake"
+  },
+  {
+   "jp": "占いの館",
+   "en": "Fortune-Telling Hall"
+  },
+  {
+   "jp": "私の部屋",
+   "en": "My Room"
+  },
+  {
+   "jp": "サクリア",
+   "en": "Sacrea"
+  },
+  {
+   "jp": "女王試験",
+   "en": "Queen's Exam"
+  },
+  {
+   "jp": "精神",
+   "en": "Spirit"
+  },
+  {
+   "jp": "品位",
+   "en": "Dignity"
+  },
+  {
+   "jp": "親密度",
+   "en": "Intimacy"
+  },
+  {
+   "jp": "相性",
+   "en": "Compatibility"
+  },
+  {
+   "jp": "育成",
+   "en": "nurture"
+  },
+  {
+   "jp": "妨害",
+   "en": "sabotage"
+  },
+  {
+   "jp": "時の精霊",
+   "en": "Spirit of Time"
+  },
+  {
+   "jp": "望み",
+   "en": "Wishes"
+  },
+  {
+   "jp": "占い",
+   "en": "fortune reading"
+  },
+  {
+   "jp": "おまじない",
+   "en": "charm"
+  },
+  {
+   "jp": "謁見の間",
+   "en": "Audience Chamber"
+  },
+  {
+   "jp": "ラブラブフラッシュ",
+   "en": "Love-Love Flash"
+  },
+  {
+   "jp": "王立スモルニィ女学院",
+   "en": "Royal Smolny Academy"
+  },
+  {
+   "jp": "スモルニィの精神",
+   "en": "the Smolny spirit"
+  },
+  {
+   "jp": "定期審査",
+   "en": "periodic review"
+  },
+  {
+   "jp": "女王の資質",
+   "en": "queenly qualities"
+  },
+  {
+   "jp": "牡羊",
+   "en": "Aries"
+  },
+  {
+   "jp": "牡牛",
+   "en": "Taurus"
+  },
+  {
+   "jp": "双子",
+   "en": "Gemini"
+  },
+  {
+   "jp": "蟹",
+   "en": "Cancer"
+  },
+  {
+   "jp": "獅子",
+   "en": "Leo"
+  },
+  {
+   "jp": "乙女",
+   "en": "Virgo"
+  },
+  {
+   "jp": "天秤",
+   "en": "Libra"
+  },
+  {
+   "jp": "蠍",
+   "en": "Scorpio"
+  },
+  {
+   "jp": "射手",
+   "en": "Sagittarius"
+  },
+  {
+   "jp": "山羊",
+   "en": "Capricorn"
+  },
+  {
+   "jp": "水瓶",
+   "en": "Aquarius"
+  },
+  {
+   "jp": "魚",
+   "en": "Pisces"
+  },
+  {
+   "jp": "主星",
+   "en": "main planet"
+  },
+  {
+   "jp": "土の曜日",
+   "en": "Saturday"
+  },
+  {
+   "jp": "飛空都市",
+   "en": "Floating City"
+  },
+  {
+   "jp": "エリューシオン",
+   "en": "Elysion"
+  },
+  {
+   "jp": "フェリシア",
+   "en": "Felicia"
+  },
+  {
+   "jp": "首座の守護聖",
+   "en": "presiding Guardian"
+  },
+  {
+   "jp": "執務室",
+   "en": "office"
+  },
+  {
+   "jp": "天使様",
+   "en": "Angel"
+  },
+  {
+   "jp": "大神官",
+   "en": "High Priest"
+  },
+  {
+   "jp": "次元回廊",
+   "en": "Dimensional Corridor"
+  },
+  {
+   "jp": "守護星座",
+   "en": "guardian constellation"
+  },
+  {
+   "jp": "遊星盤",
+   "en": "Planetary Disc"
+  },
+  {
+   "jp": "格言書",
+   "en": "Book of Maxims"
+  },
+  {
+   "jp": "システムデータ",
+   "en": "System Data"
+  },
+  {
+   "jp": "メモリーカード",
+   "en": "Memory Card"
+  },
+  {
+   "jp": "物語を記す",
+   "en": "record the story (save)"
+  },
+  {
+   "jp": "物語を読む",
+   "en": "read the story (load)"
+  },
+  {
+   "jp": "中の島",
+   "en": "central island"
+  },
+  {
+   "jp": "大陸",
+   "en": "continent"
+  },
+  {
+   "jp": "日の曜日",
+   "en": "Sunday"
+  },
+  {
+   "jp": "月の曜日",
+   "en": "Monday"
+  },
+  {
+   "jp": "力を送る",
+   "en": "send power"
+  },
+  {
+   "jp": "光",
+   "en": "Light"
+  },
+  {
+   "jp": "闇",
+   "en": "Darkness"
+  },
+  {
+   "jp": "風",
+   "en": "Wind"
+  },
+  {
+   "jp": "水",
+   "en": "Water"
+  },
+  {
+   "jp": "炎",
+   "en": "Fire"
+  },
+  {
+   "jp": "緑",
+   "en": "Green"
+  },
+  {
+   "jp": "鋼",
+   "en": "Steel"
+  },
+  {
+   "jp": "夢",
+   "en": "Dreams"
+  },
+  {
+   "jp": "地",
+   "en": "Earth"
+  },
+  {
+   "jp": "宇宙",
+   "en": "universe"
+  },
+  {
+   "jp": "女王陛下",
+   "en": "Your Majesty / Her Majesty the Queen"
+  },
+  {
+   "jp": "肖像画",
+   "en": "portrait"
+  },
+  {
+   "jp": "ばあや",
+   "en": "Nanny"
+  }
+ ]
+}

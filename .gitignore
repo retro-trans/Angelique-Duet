@@ -1,0 +1,15 @@
+/*.bin
+/*.cue
+/incoming/
+/work/source/
+/work/build/
+/work/output/
+/work/emulator/
+/work/ui/debug/
+/work/playtests/
+*.working.json
+*.working.jsonl
+*.working.txt
+__pycache__/
+*.log
+/work/translation/en/drafts/
