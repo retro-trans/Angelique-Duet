@@ -27,5 +27,8 @@ First complete translation. Disc SHA-1 `cb0754b88561b8b84c21b52614d8688aaeada4d5
 - The build works from a fresh copy of the repository: the extractor no longer runs out of memory in 32-bit Python, and missing
   work folders are created.
 
+### License
+- Tools under PolyForm Noncommercial 1.0.0. English text, docs and patches under CC BY-NC 4.0. See `LICENSE.md`.
+
 ### Known limits
 - Movie voices have no subtitles. Very wide names can run over a full box. Not tested on real hardware.

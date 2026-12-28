@@ -95,6 +95,7 @@ Without any changes this rebuilds the exact 0.1.0 disc above.
 | [work/ui/](work/ui) | labelled screenshots and coordinates of the interface |
 | [BASE_RULES.md](BASE_RULES.md) | general rules for a project like this |
 | [CHANGELOG.md](CHANGELOG.md) | every version and what changed |
+| [LICENSE.md](LICENSE.md) | what you may do with the tools and the translation |
 
 ## Using these tools
 
@@ -112,6 +113,10 @@ You do not need them to build.
 
 This patch is free. Do not sell it, and do not sell anything made with it: no pre-patched discs or images, no loaded memory cards or
 consoles, no paywalled downloads.
+
+You are welcome to fork it, fix it, or translate it into another language, for noncommercial use and with credit. The tools are under
+[PolyForm Noncommercial 1.0.0](LICENSE-TOOLS.md). The English text, docs and patches are under [CC BY-NC 4.0](LICENSE-TEXT.txt).
+[LICENSE.md](LICENSE.md) says what each one covers.
 
 It is an unofficial fan translation of a game owned by Koei Tecmo. This repository has no disc image and no Japanese script. You need your own copy of the game.
 
