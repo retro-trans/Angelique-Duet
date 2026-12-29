@@ -4,15 +4,15 @@
 - `python tools/psxdisc.py "Angelique Duet (Japan).bin" work/source/files` extract disc files (local only)
 - `python tools/script.py` round-trip check of all 78 banks; `python tools/units.py` export units
 - `python tools/dump.py BANK [START COUNT] [--new]` list units; `python tools/import_tr.py BANK FILE` merge + lint
-- `python tools/build.py --version 0.1.0` incremental build to work/output; `python tools/verify.py`, `python tools/patch.py`, `python tools/strip_jp.py` (before a commit); `tools/run.ps1` build + boot in private DuckStation
+- `python tools/build.py --version 0.8.0` incremental build to work/output; `python tools/verify.py`, `python tools/patch.py`, `python tools/strip_jp.py` (before a commit); `tools/run.ps1` build + boot in private DuckStation
 - `python tools/exescan.py` list EXE strings (work/source/text/exe.working.txt)
 - `python tools/mips.py dis|func|xref|words ADDR` disassembly
 
-## State of 0.1.0 (disc cb0754b8)
+## State of 0.8.0 (disc cb0754b8, same bytes as the 0.1.0 test build)
 - Translation coverage: 22,387 of 22,387 script units, 333 program strings, all image text found. `verify.py` re-extracts the build: 0 problems, 0 Japanese
   text tokens left. Skipped on purpose: the debug menu strings (not reachable) and the movie voices (no subtitle data).
 - Patch: applied to the original disc with xdelta3 3.1.0 and 3.2.0, SHA-1 equal to the build.
-- Not released.
+- First public version, v0.8.0.
 
 ## Playtest coverage (DuckStation, details in the run's report.md)
 | Seen in the running game | How |

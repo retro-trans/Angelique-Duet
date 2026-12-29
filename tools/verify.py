@@ -7,7 +7,7 @@ import sys, struct, json, re, os, hashlib, collections
 import numpy as np
 from script import *; from units import units, tag_name, INLINE
 import psxdisc, vwf, build
-def main(ver='0.1.0'):
+def main(ver='0.8.0'):
     P = os.path.join(ROOT, 'work/output/Angelique Duet (English v%s).bin' % ver); src = psxdisc.Disc(build.SRC); d = psxdisc.Disc(P); bad = []
     e0 = exe(); e = d.read(24, len(e0)); t0 = sizes(e0); t = sizes(e); s0 = starts(t0); tr = build.load_tr(); idx = {}
     rd = lambda a, n: e[a-EXE_BASE:a-EXE_BASE+n]

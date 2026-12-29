@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 (2026-12-29)
+
+First public release. The patched disc is byte for byte the tested 0.1.0 build below; only the version number and file names changed.
+
 ## 0.1.0 (2026-12-28, local build, not released)
 
 First complete translation. Disc SHA-1 `cb0754b88561b8b84c21b52614d8688aaeada4d5`.

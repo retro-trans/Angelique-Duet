@@ -1,5 +1,5 @@
 """Build the patched disc: translations -> banks -> relocated files -> VWF EXE -> BIN/CUE.
-usage: build.py [--version 0.1.0] [--strict]"""
+usage: build.py [--version 0.8.0] [--strict]"""
 import argparse, glob, json, os, re, shutil, struct, sys, time
 from script import *; from units import units, INLINE, WAIT, tag_name
 import vwf, psxdisc
@@ -97,7 +97,7 @@ def build_bank(i, t, tr, idx, stats, pairs=()):
     out += tk[p:]; return assemble(H, ent, out)
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--version', default='0.1.0'); ap.add_argument('--strict', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--version', default='0.8.0'); ap.add_argument('--strict', action='store_true'); a = ap.parse_args()
     for x in ('build', 'output'): os.makedirs(os.path.join(ROOT, 'work', x), exist_ok=True)
     t0 = time.time(); e = exe(); t = sizes(e); st = starts(t); tr = load_tr(); idx = {}
     for i in SCRIPT_IDS:

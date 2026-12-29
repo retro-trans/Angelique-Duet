@@ -14,10 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.0 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Angelique-Duet/releases) page. Until then you can [build it](#translate-it) from your own disc.
-
-Version 0.1.0 covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Angelique-Duet/releases/tag/v0.8.0)**, the first public version. It covers:
 
 - All story, event and system dialogue: 22,387 text boxes, choices and narration pages.
 - 333 strings in the program: menus, prompts, memory card titles, songs, items and places.
@@ -28,9 +25,12 @@ The voices in the movies stay in Japanese and have no subtitles.
 
 ### Apply
 
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese `.bin`, choose **Latest** and click **Patch**. Or patch it yourself:
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation | Original (SLPS-01337) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Angelique-Duet-English-v0.1.0.xdelta` (not published yet) |
+| PlayStation | Original (SLPS-01337) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Angelique-Duet-English-v0.8.0.xdelta` |
 
 The Koei the Best reissue (SLPM-86493) and the Premium Box (SLPS-01336) have not been checked. The patch refuses a disc that does not match.
 
@@ -41,12 +41,14 @@ Your `.bin` must match these values:
 | Size | 677,571,216 bytes |
 | SHA-1 | `efbc3822d8f37443e6aca3832ccb68c49bbd99fc` |
 | MD5 | `f34b92cefb8d44dcbe7ad64e47d150ae` |
+| SHA-256 | `8404d8022b7e73f1925a1633ef2ec5a51cca6840ba67e7bb3ffd6a9251a5202b` |
 
 Use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Angelique Duet (Japan).bin" Angelique-Duet-English-v0.1.0.xdelta "Angelique Duet (English v0.1.0).bin"
+    xdelta3 -d -s "Angelique Duet (Japan).bin" Angelique-Duet-English-v0.8.0.xdelta "Angelique Duet (English v0.8.0).bin"
 
-The result must have the SHA-1 `cb0754b88561b8b84c21b52614d8688aaeada4d5`. Copy the original `.cue` and change the file name inside it.
+The result must have the SHA-1 `cb0754b88561b8b84c21b52614d8688aaeada4d5`. Put the `.cue` from the release next to
+it and open the `.cue`.
 
 **Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Saves made on a memory
 card with the Japanese version have not been tested.
@@ -73,12 +75,12 @@ python tools/psxdisc.py "Angelique Duet (Japan).bin" work/source/files   # extra
 python tools/units.py                                                    # export the text
 #   write changed lines to fixes.txt, as ID|new English|reason
 python tools/review.py fix fixes.txt                                     # check and store them
-python tools/build.py --version 0.1.0 --strict                           # build the disc in work/output
+python tools/build.py --version 0.8.0 --strict                           # build the disc in work/output
 python tools/verify.py                                                   # read the disc back and check it
 python tools/patch.py                                                    # make the xdelta patch
 ```
 
-Without any changes this rebuilds the exact 0.1.0 disc above.
+Without any changes this rebuilds the exact 0.8.0 disc above.
 
 ## What is here
 
