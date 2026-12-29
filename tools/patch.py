@@ -10,11 +10,11 @@ def num(v):
     p = [v & 127]
     while v >= 128: v >>= 7; p.append(v & 127 | 128)
     return bytes(reversed(p))
-def encode(a, b):
-    out = bytearray(b'\xd6\xc3\xc4\0\0'); f, g = open(a, 'rb'), open(b, 'rb'); start = 0
+def encode(a, b, o):
+    o.write(b'\xd6\xc3\xc4\0\0'); f, g = open(a, 'rb'), open(b, 'rb'); start = 0
     while True:
         x, y = f.read(W), g.read(W)
-        if not y: return bytes(out)
+        if not y: return
         assert len(x) == len(y); data = bytearray(); ins = bytearray(); adr = bytearray(); k = 0; n = len(y)
         same = lambda o: x[o:o+S] == y[o:o+S]
         while k < n:
@@ -24,10 +24,10 @@ def encode(a, b):
             else: ins += b'\x01'+num(j-k); data += y[k:j]             # ADD, size follows
             k = j
         d = num(n)+b'\0'+num(len(data))+num(len(ins))+num(len(adr))+struct.pack('>I', adler32(y) & 0xffffffff)+data+ins+adr
-        out += b'\x05'+num(n)+num(start)+num(len(d))+d; start += n
-def decode(patch, a):
+        o.write(b'\x05'+num(n)+num(start)+num(len(d))+d); start += n
+def decode(p, a):
     """Yields target windows; reads only what the format says (RFC 3284 default code table subset + adler32 windows)."""
-    p = io.BytesIO(patch); assert p.read(5) == b'\xd6\xc3\xc4\0\0'; f = open(a, 'rb')
+    assert p.read(5) == b'\xd6\xc3\xc4\0\0'; f = open(a, 'rb')
     def rn(s):
         v = 0
         while True:
@@ -49,10 +49,12 @@ def sha(p):
     with open(p, 'rb') as f:
         for b in iter(lambda: f.read(1 << 24), b''): h.update(b)
     return h.hexdigest()
-def main(ver='0.8.0'):
+def main(ver='0.8.1'):
     t = os.path.join(ROOT, 'work/output/Angelique Duet (English v%s).bin' % ver); o = os.path.join(ROOT, 'work/output/Angelique-Duet-English-v%s.xdelta' % ver)
     assert sha(build.SRC) == 'efbc3822d8f37443e6aca3832ccb68c49bbd99fc', 'wrong source disc'
-    open(o, 'wb').write(encode(build.SRC, t)); h = hashlib.sha1()
-    for b in decode(open(o, 'rb').read(), build.SRC): h.update(b)
+    with open(o, 'wb') as f: encode(build.SRC, t, f)
+    h = hashlib.sha1()
+    with open(o, 'rb') as f:
+        for b in decode(f, build.SRC): h.update(b)
     want = sha(t); print(os.path.basename(o), os.path.getsize(o), 'bytes; disc', want, 'decoded', 'identical' if h.hexdigest() == want else 'DIFFERENT'); return h.hexdigest() != want
 if __name__ == '__main__': sys.exit(main(*sys.argv[1:]))

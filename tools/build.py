@@ -1,5 +1,5 @@
 """Build the patched disc: translations -> banks -> relocated files -> VWF EXE -> BIN/CUE.
-usage: build.py [--version 0.8.0] [--strict]"""
+usage: build.py [--version 0.8.1] [--strict]"""
 import argparse, glob, json, os, re, shutil, struct, sys, time
 from script import *; from units import units, INLINE, WAIT, tag_name
 import vwf, psxdisc
@@ -97,7 +97,7 @@ def build_bank(i, t, tr, idx, stats, pairs=()):
     out += tk[p:]; return assemble(H, ent, out)
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--version', default='0.8.0'); ap.add_argument('--strict', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--version', default='0.8.1'); ap.add_argument('--strict', action='store_true'); a = ap.parse_args()
     for x in ('build', 'output'): os.makedirs(os.path.join(ROOT, 'work', x), exist_ok=True)
     t0 = time.time(); e = exe(); t = sizes(e); st = starts(t); tr = load_tr(); idx = {}
     for i in SCRIPT_IDS:
@@ -137,6 +137,13 @@ def main():
     import images
     for f, b in images.edits().items(): store(X0+st[f], b)
     for i, s in zip(SCRIPT_IDS, new): store(X0+s, banks[i])
+    import captions
+    for lba, new_clip, _ in captions.rendered():      # subtitled movies: whole raw sectors, already with valid EDC/ECC (checked by verify.py)
+        old = src.raw(lba, len(new_clip)//2352); cur = d.raw(lba, len(new_clip)//2352); d.f.flush()
+        for k in range(0, len(old), 2352):
+            s = new_clip[k:k+2352]
+            if old[k:k+2352] != s: now.add(lba+k//2352)
+            if cur[k:k+2352] != s: d.f.seek(lba*2352+k); d.f.write(s); wr += 1
     for x in touched-now: d.f.seek(x*2352); d.f.write(src.raw(x))      # restore sectors no longer patched
     json.dump(sorted(now), open(rec, 'w')); d.f.close(); open(out+'.cue', 'w').write('FILE "%s.bin" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n' % os.path.basename(out))
     print('v%s units %d/%d errors %d; sectors written %d; ZZZ used %d; vwf free %d; %.1fs' % (a.version, stats['done'], stats['units'], len(stats['err']), wr, z-(274433-X0), vwf.END-end, time.time()-t0))

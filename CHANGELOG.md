@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.8.1 (2026-12-29)
+
+English subtitles for the movies. The game text is the same as in 0.8.0. Disc SHA-1 `452147ef8746a213a72bd32d29dcf539169a19c5`.
+
+### Movies
+- 330 subtitles in all 40 movies with speech: the opening, the introduction of the Guardians, 36 confession and love scenes, and both Queen endings.
+  Only the KOEI logo has none. White text with a dark outline, no box, in the style of our Angelique Special 2 patch.
+- 14,087 frames are re-encoded inside the sectors they already had. The sound, the other 9,032 frames and the player code are unchanged.
+- The lines come from speech recognition and have not been checked by a person who can hear them. `docs/review/movies.md` lists the doubtful ones.
+
+### Tools
+- `movies.py` (clip table, extraction) and `captions.py` (check, draw, encode, preview). `build.py` puts the movies on the disc, and `verify.py`
+  checks that only frames with a subtitle changed. `patch.py` and `verify.py` handle large patches.
+
+### Known limits
+- The patch is much larger: about 121 MB when compressed (0.8.0: 1.1 MB).
+- Not tested on real hardware.
+
 ## 0.8.0 (2026-12-29)
 
 First public release. The patched disc is byte for byte the tested 0.1.0 build below; only the version number and file names changed.

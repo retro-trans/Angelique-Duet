@@ -17,6 +17,8 @@ anything that talks to DuckStation's debugger. The running emulator locks the ou
 | images | `python tools/images.py DIR` | new art as PNG without building |
 | lettering | `python tools/lettering.py [FONT.ttf]` | smooth lettering of the cafe menu, credits and brand card -> work/ui/lettering-*.png |
 | UI map | `python tools/uimap.py work/playtests/RUN` | element coordinates and labelled screenshots in work/ui |
+| movies | `python tools/movies.py list / extract` | clip table in work/ui/movies.json; raw clips and sound to work/source/movies |
+| movie subtitles | `python tools/captions.py check / render [CLIP...] / sheet CLIP...` | check, draw and encode work/translation/en/movies.en.json; contact sheet of every subtitle |
 | playtest archive | `python tools/shots.py STAGE ROUTE N=SCREEN...` | frames of the last play.py run into the gallery |
 | build checks | `python tools/build.py --strict`, `python tools/verify.py` | lint, then re-extraction and disc checks |
 
@@ -49,6 +51,9 @@ font changes from a fresh boot with `tools/boot.py`.
 - Ending: write 47 to 0x800FFBD6, ask any Guardian who is in for power, go to bed. The check 0x8007BA20 runs on nights when power is sent.
   Then ceremony -> movie -> "Fin" (wait 10 s, Circle) -> credits -> "Will you keep the memories?".
 - Cafe terrace: write 906306809063068090630680 to 0x80011DDC, then go to the Park on a date.
+- Any movie: open Extras > Opening, put the cursor on "The Guardians" and write to 0x800C5B7C (the length of clip 0 in sectors, 4834) the value
+  4834 + start of the wanted clip - start of clip 37 (`work/ui/movies.json`), 32 bits. The game adds up the lengths to find a movie, so that entry
+  now plays the wanted clip. A wrong value hangs the game on a black screen.
 - Changing the day to 28 does not start the review scene.
 - In the room and the Park the character walks: hold a direction (80 ms is about 12 pixels) and bump into furniture or people. Cross opens the menu.
 - `!` steps of play.py run many times faster than real time and can skip a whole movie or the credits.

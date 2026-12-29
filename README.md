@@ -14,14 +14,13 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-The latest release is **[v0.8.0](https://github.com/retro-trans/Angelique-Duet/releases/tag/v0.8.0)**, the first public version. It covers:
+The latest release is **[v0.8.1](https://github.com/retro-trans/Angelique-Duet/releases/tag/v0.8.1)**, which adds English subtitles to the movies. It covers:
 
 - All story, event and system dialogue: 22,387 text boxes, choices and narration pages.
 - 333 strings in the program: menus, prompts, memory card titles, songs, items and places.
 - Text in pictures: title, menus, name entry, map labels, data cards, café menu and credits.
+- English subtitles in all 40 movies with speech, 330 in total. The voices stay in Japanese.
 - A proportional English font, and names of up to 10 letters.
-
-The voices in the movies stay in Japanese and have no subtitles.
 
 ### Apply
 
@@ -30,11 +29,12 @@ The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tool
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation | Original (SLPS-01337) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Angelique-Duet-English-v0.8.0.xdelta` |
+| PlayStation | Original (SLPS-01337) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Angelique-Duet-English-v0.8.1.xdelta` |
+| PlayStation | Upgrade from our v0.8.0 | English v0.8.0 disc as one raw `.bin` | `Angelique-Duet-English-v0.8.0-to-v0.8.1.xdelta` |
 
 The Koei the Best reissue (SLPM-86493) and the Premium Box (SLPS-01336) have not been checked. The patch refuses a disc that does not match.
 
-Your `.bin` must match these values:
+Your Japanese `.bin` must match these values. For the upgrade, the v0.8.0 `.bin` must have the SHA-1 `cb0754b88561b8b84c21b52614d8688aaeada4d5`.
 
 | | |
 | --- | --- |
@@ -45,9 +45,9 @@ Your `.bin` must match these values:
 
 Use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Angelique Duet (Japan).bin" Angelique-Duet-English-v0.8.0.xdelta "Angelique Duet (English v0.8.0).bin"
+    xdelta3 -d -s "Angelique Duet (Japan).bin" Angelique-Duet-English-v0.8.1.xdelta "Angelique Duet (English v0.8.1).bin"
 
-The result must have the SHA-1 `cb0754b88561b8b84c21b52614d8688aaeada4d5`. Put the `.cue` from the release next to
+The result must have the SHA-1 `452147ef8746a213a72bd32d29dcf539169a19c5`. Put the `.cue` from the release next to
 it and open the `.cue`.
 
 **Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Saves made on a memory
@@ -75,12 +75,14 @@ python tools/psxdisc.py "Angelique Duet (Japan).bin" work/source/files   # extra
 python tools/units.py                                                    # export the text
 #   write changed lines to fixes.txt, as ID|new English|reason
 python tools/review.py fix fixes.txt                                     # check and store them
-python tools/build.py --version 0.8.0 --strict                           # build the disc in work/output
+python tools/captions.py render                                          # draw the movie subtitles (about 15 minutes, once)
+python tools/build.py --version 0.8.1 --strict                           # build the disc in work/output
 python tools/verify.py                                                   # read the disc back and check it
 python tools/patch.py                                                    # make the xdelta patch
 ```
 
-Without any changes this rebuilds the exact 0.8.0 disc above.
+The movie subtitles are in `work/translation/en/movies.en.json`. `captions.py` needs `ffmpeg`, Java, the Windows font Tahoma Bold and
+[jPSXdec 2.1](https://github.com/m35/jpsxdec) unpacked in `work/source/tools/jpsxdec`. To rebuild the exact disc above, check out the tag `v0.8.1`.
 
 ## What is here
 
@@ -134,6 +136,8 @@ and then edited by machine passes.
 Fonts, all under the SIL Open Font License 1.1: Fusion Pixel Font by TakWolf ([12px](docs/fusion-pixel-font-license.md),
 [8px](docs/fusion-pixel-8px-font-license.md)) and [Noto Sans JP](docs/noto-sans-jp-font-license.md).
 
+The movie subtitles are encoded with [jPSXdec](https://github.com/m35/jpsxdec) by Michael Sabin.
+
 Names and terms follow our [Angelique Special 2](https://github.com/retro-trans/Angelique-Special-2) translation where the two games share them.
 
 ## Status
@@ -151,5 +155,8 @@ credits. The date with the café and the ending were reached by changing game me
 making, and anything on a real console.
 
 **Known problem:** a name made of ten very wide letters (WWWWWWWWWW) can run over the edge of a full text box.
+
+**Movie subtitles:** 330 lines in 40 movies, with one or two lines of each movie seen in DuckStation. The Japanese was
+taken down by speech recognition, so we need someone who can hear it: [docs/review/movies.md](docs/review/movies.md) lists the doubtful lines.
 
 [CHANGELOG.md](CHANGELOG.md) lists every version.

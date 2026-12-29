@@ -112,4 +112,18 @@ that range (about 2.8 KB) is free for strings.
 
 41 STR streams, 320x240, listed by scanning sector headers. Every frame of all 41 was decoded and looked at: no Japanese writing in any
 of them (letters shown on screen are an invented script; the logo movie says "KOEI PRESENTS"). The confession and ending movies carry
-spoken dialogue in the XA audio with no subtitle data, so the speech stays in Japanese and unsubtitled.
+spoken dialogue in the XA audio with no subtitle data; so do the opening and the introduction of the Guardians. Only the logo movie has
+no speech. The English subtitles are therefore drawn into the picture.
+
+| Clips | What |
+| --- | --- |
+| 0-8, 18-26 | Angelique with Julious, Clavis, Randy, Lumiale, Oscar, Marcel, Zephel, Olivie, Luva (in this order), one scene each |
+| 9-17, 27-35 | the same for Rosalia |
+| 36 | opening: the Queen, Rosalia, Angelique with two school friends |
+| 37 | the nine Guardians, then the Queen |
+| 38 / 39 | ending with Angelique / Rosalia as Queen |
+| 40 | KOEI logo |
+
+Format: STR v2, 15 frames per second, 10 sectors per frame, XA stereo 37,800 Hz in between. `tools/captions.py` re-encodes only the frames with a
+subtitle, each in the video sectors it already had (jPSXdec `-replaceframes`). Sector count, sector headers, frame numbers, frame rate and all sound
+sectors stay the same, so the drive reads the movies at the same speed as before. The code that plays them is not changed.

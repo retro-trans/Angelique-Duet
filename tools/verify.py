@@ -6,8 +6,19 @@
 import sys, struct, json, re, os, hashlib, collections
 import numpy as np
 from script import *; from units import units, tag_name, INLINE
-import psxdisc, vwf, build
-def main(ver='0.8.0'):
+import psxdisc, vwf, build, captions
+EL, FL, BL = np.array(psxdisc.E_LUT, np.uint32), np.array(psxdisc.F_LUT, np.uint8), np.array(psxdisc.B_LUT, np.uint8)
+def valid_form1(s):
+    """EDC and ECC of many raw Mode 2 Form 1 sectors at once (rows of 2352 bytes)."""
+    c = np.zeros(len(s), np.uint32)
+    for i in range(0x10, 0x818): c = (c >> 8) ^ EL[(c ^ s[:, i]) & 0xFF]
+    ok = (s[:, 0x818:0x81C].copy().view('<u4')[:, 0] == c) & ((s[:, 0x12] & 0x20) == 0); z = s[:, 0x0C:].copy(); z[:, :4] = 0
+    for major, minor, mul, inc, at in ((86, 24, 2, 86, 0x81C), (52, 43, 86, 88, 0x8C8)):
+        size = major*minor; m = np.arange(major); idx = (m >> 1)*mul+(m & 1); a = np.zeros((len(s), major), np.uint8); b = a.copy()
+        for _ in range(minor): t = z[:, idx]; idx = (idx+inc) % size; a ^= t; b ^= t; a = FL[a]
+        a = BL[FL[a] ^ b]; ok &= (s[:, at:at+2*major] == np.concatenate((a, a ^ b), 1)).all(1)
+    return ok
+def main(ver='0.8.1'):
     P = os.path.join(ROOT, 'work/output/Angelique Duet (English v%s).bin' % ver); src = psxdisc.Disc(build.SRC); d = psxdisc.Disc(P); bad = []
     e0 = exe(); e = d.read(24, len(e0)); t0 = sizes(e0); t = sizes(e); s0 = starts(t0); tr = build.load_tr(); idx = {}
     rd = lambda a, n: e[a-EXE_BASE:a-EXE_BASE+n]
@@ -70,16 +81,18 @@ def main(ver='0.8.0'):
             x = (np.frombuffer(a, np.uint8) != np.frombuffer(b, np.uint8)).reshape(-1, 2352); diff |= set((lba+np.nonzero(x.any(1))[0]).tolist())
         lba += 8192
     if diff != touched: bad.append(('sectors differ from the record', len(diff-touched), len(touched-diff)))
-    for x in sorted(diff):
-        a, b = src.raw(x), d.raw(x)
-        if a[:24] != b[:24]: bad.append((x, 'header'))
-        if bytes(psxdisc.encode_form1(bytearray(b))) != b: bad.append((x, 'EDC/ECC'))
+    D = sorted(diff)
+    for k in range(0, len(D), 4096):
+        q = D[k:k+4096]; a, b = [np.frombuffer(b''.join(z.raw(x) for x in q), np.uint8).reshape(-1, 2352) for z in (src, d)]
+        bad += [(q[j], 'header') for j in np.nonzero((a[:, :24] != b[:, :24]).any(1))[0]]; bad += [(q[j], 'EDC/ECC') for j in np.nonzero(~valid_form1(b))[0]]
+    # subtitled movies: only the frames that have a subtitle may differ, the sound never
+    cap = [captions.compare(src.raw(lba, len(c)//2352), d.raw(lba, len(c)//2352), fr) and len(fr) for lba, c, fr in captions.rendered()]
     key = lambda D: [(y['name'], y['lba'], y['size']) for y in D.walk()]
     if key(src) != key(d): bad.append('file list')
     h = hashlib.sha1()
     with open(P, 'rb') as g:
         for b in iter(lambda: g.read(1 << 24), b''): h.update(b)
-    rep = dict(version=ver, sha1=h.hexdigest(), units_total=n, units_in_build=n_ok, japanese_text_tokens_left=jp_left, unique_lines=len(idx), exe_strings=len(json.load(open(os.path.join(build.TR, 'exe.en.json'), encoding='utf-8'))), changed_sectors=len(diff), largest_bank=big, problems=len(bad), banks=per)
+    rep = dict(version=ver, sha1=h.hexdigest(), units_total=n, units_in_build=n_ok, japanese_text_tokens_left=jp_left, unique_lines=len(idx), exe_strings=len(json.load(open(os.path.join(build.TR, 'exe.en.json'), encoding='utf-8'))), subtitled_movies=len(cap), subtitled_frames=sum(cap), changed_sectors=len(diff), largest_bank=big, problems=len(bad), banks=per)
     json.dump(rep, open(os.path.join(ROOT, 'docs/coverage_%s.json' % ver), 'w'), indent=1); print({k: v for k, v in rep.items() if k != 'banks'})
     for x in bad[:25]: print('BAD', x)
     return len(bad)
