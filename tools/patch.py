@@ -49,7 +49,7 @@ def sha(p):
     with open(p, 'rb') as f:
         for b in iter(lambda: f.read(1 << 24), b''): h.update(b)
     return h.hexdigest()
-def main(ver='0.8.1'):
+def main(ver='0.8.2'):
     t = os.path.join(ROOT, 'work/output/Angelique Duet (English v%s).bin' % ver); o = os.path.join(ROOT, 'work/output/Angelique-Duet-English-v%s.xdelta' % ver)
     assert sha(build.SRC) == 'efbc3822d8f37443e6aca3832ccb68c49bbd99fc', 'wrong source disc'
     with open(o, 'wb') as f: encode(build.SRC, t, f)

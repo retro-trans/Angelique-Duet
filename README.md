@@ -14,7 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-The latest release is **[v0.8.1](https://github.com/retro-trans/Angelique-Duet/releases/tag/v0.8.1)**, which adds English subtitles to the movies. It covers:
+The latest release is **[v0.8.2](https://github.com/retro-trans/Angelique-Duet/releases/tag/v0.8.2)**, which fixes garbled dialogue on the map. It covers:
 
 - All story, event and system dialogue: 22,387 text boxes, choices and narration pages.
 - 333 strings in the program: menus, prompts, memory card titles, songs, items and places.
@@ -25,16 +25,16 @@ The latest release is **[v0.8.1](https://github.com/retro-trans/Angelique-Duet/r
 ### Apply
 
 The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
-**Refresh catalog**, select your Japanese `.bin`, choose **Latest** and click **Patch**. Or patch it yourself:
+**Refresh catalog**, select your Japanese `.bin` or an older English one, choose **Latest** and click **Patch**. Or patch it yourself:
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation | Original (SLPS-01337) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Angelique-Duet-English-v0.8.1.xdelta` |
-| PlayStation | Upgrade from our v0.8.0 | English v0.8.0 disc as one raw `.bin` | `Angelique-Duet-English-v0.8.0-to-v0.8.1.xdelta` |
+| PlayStation | Original (SLPS-01337) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Angelique-Duet-English-v0.8.2.xdelta` |
+| PlayStation | Upgrade from our v0.8.1 | English v0.8.1 disc as one raw `.bin` | `Angelique-Duet-English-v0.8.1-to-v0.8.2.xdelta` |
 
 The Koei the Best reissue (SLPM-86493) and the Premium Box (SLPS-01336) have not been checked. The patch refuses a disc that does not match.
 
-Your Japanese `.bin` must match these values. For the upgrade, the v0.8.0 `.bin` must have the SHA-1 `cb0754b88561b8b84c21b52614d8688aaeada4d5`.
+Your Japanese `.bin` must match these values. For the upgrade, the v0.8.1 `.bin` must have the SHA-1 `452147ef8746a213a72bd32d29dcf539169a19c5`.
 
 | | |
 | --- | --- |
@@ -45,9 +45,9 @@ Your Japanese `.bin` must match these values. For the upgrade, the v0.8.0 `.bin`
 
 Use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Angelique Duet (Japan).bin" Angelique-Duet-English-v0.8.1.xdelta "Angelique Duet (English v0.8.1).bin"
+    xdelta3 -d -s "Angelique Duet (Japan).bin" Angelique-Duet-English-v0.8.2.xdelta "Angelique Duet (English v0.8.2).bin"
 
-The result must have the SHA-1 `452147ef8746a213a72bd32d29dcf539169a19c5`. Put the `.cue` from the release next to
+The result must have the SHA-1 `15ca350d44ffc849632ba31dc6c5865527c533e6`. Put the `.cue` from the release next to
 it and open the `.cue`.
 
 **Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Saves made on a memory
@@ -76,13 +76,13 @@ python tools/units.py                                                    # expor
 #   write changed lines to fixes.txt, as ID|new English|reason
 python tools/review.py fix fixes.txt                                     # check and store them
 python tools/captions.py render                                          # draw the movie subtitles (about 15 minutes, once)
-python tools/build.py --version 0.8.1 --strict                           # build the disc in work/output
+python tools/build.py --version 0.8.2 --strict                           # build the disc in work/output
 python tools/verify.py                                                   # read the disc back and check it
 python tools/patch.py                                                    # make the xdelta patch
 ```
 
 The movie subtitles are in `work/translation/en/movies.en.json`. `captions.py` needs `ffmpeg`, Java, the Windows font Tahoma Bold and
-[jPSXdec 2.1](https://github.com/m35/jpsxdec) unpacked in `work/source/tools/jpsxdec`. To rebuild the exact disc above, check out the tag `v0.8.1`.
+[jPSXdec 2.1](https://github.com/m35/jpsxdec) unpacked in `work/source/tools/jpsxdec`. To rebuild the exact disc above, check out the tag `v0.8.2`.
 
 ## What is here
 

@@ -918,3 +918,8 @@
 161:053a6	1	This song is {155:0}. Number {155:1} is {155:2}.	Now playing: {155:0}./Number {155:1}: {155:2}.	playing and selected song on separate lines
 187:05555	1	This piece is {155:0}{157} Number {155:1} is {155:2}.	Now playing: {155:0}{157}/Number {155:1}: {155:2}.	playing and selected song on separate lines
 187:05598	1	This piece is {155:0}. Number {155:1} is {155:2}.	Now playing: {155:0}./Number {155:1}: {155:2}.	playing and selected song on separate lines
+161:06f30	1	It looks like he's busy today. I'll come back some other time.	It looks like she's busy today. I'll come back some other time.	shown at the rival's door (0x8005738C), so "she"
+161:06f69	1	Oh? It looks like he has a visitor. I'll come back some other time.	Oh? It looks like she has a visitor. I'll come back some other time.	shown at the rival's door, so "she"
+187:0722a	1	He seems to be busy today. I shall come back another time.	She seems to be busy today. I shall come back another time.	shown at the rival's door (0x8005738C), so "she"
+187:07263	1	Oh? He seems to have a visitor. I shall come back another time.	Oh? She seems to have a visitor. I shall come back another time.	shown at the rival's door, so "she"
+202:00f1b	1	They're all so wonderful, it makes your head spin, doesn't it? Don't you ever feel that way, {54}?	The Guardians are all so wonderful, they make your head spin, don't they? Don't you ever feel that way, {54}?	say who "they" are: the Guardians

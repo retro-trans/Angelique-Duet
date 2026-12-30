@@ -1,10 +1,10 @@
 """Build the patched disc: translations -> banks -> relocated files -> VWF EXE -> BIN/CUE.
-usage: build.py [--version 0.8.1] [--strict]"""
+usage: build.py [--version 0.8.2] [--strict]"""
 import argparse, glob, json, os, re, shutil, struct, sys, time
 from script import *; from units import units, INLINE, WAIT, tag_name
 import vwf, psxdisc
 TR = os.path.join(ROOT, 'work/translation/en'); SRC = os.path.join(ROOT, 'Angelique Duet (Japan).bin')
-X0 = 526; SAFE = {161: 0x26800, 187: 0x26800}
+X0 = 526; SAFE = {161: 0x8800, 187: 0x8800}      # map banks: stay at 0x8016F000 while another bank loads at 0x80177800
 NAMEW = {29: 62, 30: 62, 157: 13}                         # reserved pixels for run-time names
 def tagw(t): return 58 if t.endswith('_LAND') else 20 if t.endswith('_POW') else NAMEW.get(int(t.split(':')[0]), 66)
 TOK = re.compile(r'\{[^}]*\}|/|\s+|[^\s/{]+')
@@ -97,7 +97,7 @@ def build_bank(i, t, tr, idx, stats, pairs=()):
     out += tk[p:]; return assemble(H, ent, out)
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--version', default='0.8.1'); ap.add_argument('--strict', action='store_true'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--version', default='0.8.2'); ap.add_argument('--strict', action='store_true'); a = ap.parse_args()
     for x in ('build', 'output'): os.makedirs(os.path.join(ROOT, 'work', x), exist_ok=True)
     t0 = time.time(); e = exe(); t = sizes(e); st = starts(t); tr = load_tr(); idx = {}
     for i in SCRIPT_IDS:

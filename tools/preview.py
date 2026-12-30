@@ -42,7 +42,7 @@ def main():
     a = sys.argv[1:]; out = a.pop(0); tr = build.load_tr(); pages = []; ids = []; pairs = json.load(open(os.path.join(ROOT, 'work/build/pairs.json')))
     for x in a:
         m = re.match(r'(\d+):([0-9a-f]+)(?:\+(\d+))?$', x); H, ent, tk, us = units(int(m[1])); k = [u['id'] for u in us].index('%s:%s' % (m[1], m[2]))
-        for u in us[k:k+1+int(m[3] or 0)]: pages.append(page(tk, u, tr[u['id']], pairs if m[1] in ('167', '193') else ())); ids.append(u['id'])
+        for u in us[k:k+1+int(m[3] or 0)]: pages.append(page(tk, u, tr[u['id']], pairs if m[1] in ('161', '167', '187', '193') else ())); ids.append(u['id'])
     from PIL import Image
     pid = int(open(os.path.join(os.path.dirname(DUCK), 'pid')).read()); shots = []; data = b''.join(pages)+b' \0@R$\x17\0'*3
     with debugger.Debugger(pid) as d:

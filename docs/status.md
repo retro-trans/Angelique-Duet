@@ -4,9 +4,13 @@
 - `python tools/psxdisc.py "Angelique Duet (Japan).bin" work/source/files` extract disc files (local only)
 - `python tools/script.py` round-trip check of all 78 banks; `python tools/units.py` export units
 - `python tools/dump.py BANK [START COUNT] [--new]` list units; `python tools/import_tr.py BANK FILE` merge + lint
-- `python tools/build.py --version 0.8.1` incremental build to work/output; `python tools/verify.py`, `python tools/patch.py`, `python tools/strip_jp.py` (before a commit); `tools/run.ps1` build + boot in private DuckStation
+- `python tools/build.py --version 0.8.2` incremental build to work/output; `python tools/verify.py`, `python tools/patch.py`, `python tools/strip_jp.py` (before a commit); `tools/run.ps1` build + boot in private DuckStation
 - `python tools/exescan.py` list EXE strings (work/source/text/exe.working.txt)
 - `python tools/mips.py dis|func|xref|words ADDR` disassembly
+
+## State of 0.8.2 (disc 15ca350d)
+- 0.8.1 plus the map text fix and five changed lines, see CHANGELOG. `verify.py`: 0 problems. Full patch 121,369,817 bytes, decoded to the same SHA-1.
+- Third public version, v0.8.2. Its upgrade patch starts from 0.8.1.
 
 ## State of 0.8.1 (disc 452147ef; called 0.9.0 while it was a local test build)
 - 0.8.0 plus subtitles in 40 movies (330 cues, 14,087 frames). `verify.py`: 0 problems, 124,533 changed sectors.
@@ -31,6 +35,8 @@
 | Queen ending, ceremony, movie, credits, clear data | progress changed in memory |
 | 0.8.1: opening movie from start to end, start of the Queen ending movie | normal play |
 | 0.8.1: one or two subtitles of each of the 40 movies | movie position changed in memory |
+| 0.8.2: map text after a Park visit, both heroines (memory compared with the disc) | normal play |
+| 0.8.2: rival's last map lines, door lines, the "Guardians" line | line number or text changed in memory |
 
 Not seen in the running game, checked with tools only: the 28-day review, other endings (Guardian endings, losing), Rosalia after Day 1, most
 Guardian events, cake making, gifts, the second half of the exam in normal play, a real console.

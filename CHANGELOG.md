@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.8.2 (2026-12-30)
+
+Fixes garbled text on the map, a wrong pronoun in four lines and one unclear line. Disc SHA-1 `15ca350d44ffc849632ba31dc6c5865527c533e6`.
+
+### Fixed
+- Garbled or missing dialogue on the map (0.8.0 and 0.8.1). The map text (files 161 and 187) stays in memory while other scenes load right
+  behind it. The English files were about 750 to 830 bytes too long for that space, so after any visit the rival's last lines about where
+  to go were overwritten. Both files now use the letter-pair codes and are about 28,000 bytes, below the original Japanese size (limit 34,816).
+- At the rival's door, "busy" and "has a visitor" now say "she", for both heroines (4 lines; all said "he").
+- Room visit, Angelique to Rosalia: "They're all so wonderful" now says "The Guardians are all so wonderful".
+
+### Tools
+- `build.py` and `verify.py` use the real limit for files 161 and 187 and stop if a file is over it. `preview.py` knows the two files are packed.
+
 ## 0.8.1 (2026-12-29)
 
 English subtitles for the movies. The game text is the same as in 0.8.0. Disc SHA-1 `452147ef8746a213a72bd32d29dcf539169a19c5`.

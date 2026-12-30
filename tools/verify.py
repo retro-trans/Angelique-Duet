@@ -18,7 +18,7 @@ def valid_form1(s):
         for _ in range(minor): t = z[:, idx]; idx = (idx+inc) % size; a ^= t; b ^= t; a = FL[a]
         a = BL[FL[a] ^ b]; ok &= (s[:, at:at+2*major] == np.concatenate((a, a ^ b), 1)).all(1)
     return ok
-def main(ver='0.8.1'):
+def main(ver='0.8.2'):
     P = os.path.join(ROOT, 'work/output/Angelique Duet (English v%s).bin' % ver); src = psxdisc.Disc(build.SRC); d = psxdisc.Disc(P); bad = []
     e0 = exe(); e = d.read(24, len(e0)); t0 = sizes(e0); t = sizes(e); s0 = starts(t0); tr = build.load_tr(); idx = {}
     rd = lambda a, n: e[a-EXE_BASE:a-EXE_BASE+n]

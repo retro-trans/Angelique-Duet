@@ -41,8 +41,9 @@ Speakers: 56 player, 57 rival, 58 Julious, 59 Clavis, 60 Randy, 61 Lumiale, 62 O
 64 Zephel, 65 Olivie, 66 Luva, 69 Dia, 72 Queen. 67, 68, 70, 71, 74, 80, 81 still to be named.
 
 Interpreter: loop 0x80073FB4, opcode switch 0x80072428 (174 cases, table 0x800123FC).
-Script buffers end at 0x80195800: 0x1E000 bytes at 0x80177800, or 0x26800 bytes at 0x8016F000 for
-files 161 and 187 (0x800744C0). Rebuilt banks must stay under these sizes.
+Script buffers (0x80074470): files 161 and 187 (map and room) load at 0x8016F000, all others at 0x80177800, up to 0x80195800.
+161/187 stay in memory while another file loads behind them, so their real limit is 0x8800 = 34,816 bytes, not the 0x26800 that
+0x800744C0 returns. The limit for the others is 0x1E000. 0x80195800 and up is used by other code (0x800365B0, 0x8009DBD4).
 
 ## Text rendering
 
